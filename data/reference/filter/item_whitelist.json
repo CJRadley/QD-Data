@@ -1,0 +1,83 @@
+{
+  "description": "Explicit item include list for build_items.py. Add UUIDs, names, class names, source paths, or substring rules here.",
+  "entries": [
+    {
+      "contains": "FPS.Armor"
+    },
+    {
+      "contains": "FPS.Clothing"
+    },
+    {
+      "contains": "FPS.Weapon"
+    },
+    {
+      "contains": "FPS.Accessory"
+    },
+    {
+      "contains": "FPS_Consumable"
+    },
+    {
+      "contains": "Ship.Beam"
+    },
+    {
+      "contains": "Ship.Bomb"
+    },
+    {
+      "contains": "Ship.BombRack"
+    },
+    {
+      "contains": "Ship.Container.Cargo"
+    },
+    {
+      "contains": "Ship.Cooler"
+    },
+    {
+      "contains": "Ship.Flair.Flair"
+    },
+    {
+      "contains": "Ship.FlightController"
+    },
+    {
+      "contains": "Ship.FuelNozzle"
+    },
+    {
+      "contains": "Ship.JumpDrive"
+    },
+    {
+      "contains": "Ship.Mining.Gun"
+    },
+    {
+      "contains": "Ship.Missile.GroundVehicleMissile"
+    },
+    {
+      "contains": "Ship.Missile.Missile"
+    },
+    {
+      "contains": "Ship.Missile.Torpedo"
+    },
+    {
+      "contains": "Ship.PowerPlant.Power"
+    },
+    {
+      "contains": "Ship.QuantumDrive"
+    },
+    {
+      "contains": "Ship.Radar.MidRangeRadar"
+    },
+    {
+      "contains": "Ship.Salvage"
+    },
+    {
+      "contains": "Ship.Shield"
+    },
+    {
+      "contains": "Ship.Weapon.Gun"
+    },
+    {
+      "contains": "Ship.Weapon.Rocket"
+    },
+    {
+      "contains": "Ship.Utility"
+    }
+  ]
+}

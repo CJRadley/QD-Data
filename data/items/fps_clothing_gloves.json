@@ -1,0 +1,7062 @@
+[
+  {
+    "uuid": "12c2f5f9-755d-4ae4-88a8-cb974dd9149a",
+    "name": null,
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sc_marine_bdu_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d133f90d-bc69-4273-9867-6c03631f0c4b"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "d133f90d-bc69-4273-9867-6c03631f0c4b",
+      "code": "NVY",
+      "name": "UEE Navy"
+    },
+    "tags": [
+      "marine_gloves",
+      "BDU",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 715,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sc_marine_bdu_gloves_01_01_01",
+    "itemName": "sc_marine_bdu_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "35cf7ea4-166b-445e-a0c9-ec23f55651e7",
+    "name": null,
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sc_nvy_deckcrew_gloves_01_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d133f90d-bc69-4273-9867-6c03631f0c4b"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "d133f90d-bc69-4273-9867-6c03631f0c4b",
+      "code": "NVY",
+      "name": "UEE Navy"
+    },
+    "tags": [
+      "nvy_gloves",
+      "Deckcrew",
+      "Set_01",
+      "Color_04"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 715,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sc_nvy_deckcrew_gloves_01_01_04",
+    "itemName": "sc_nvy_deckcrew_gloves_01_01_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4c95ea2a-5590-4257-8f10-69196f049b16",
+    "name": null,
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_gloves_01_01_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "DMC's Gauntlet gloves feel like a hard day's work. Built with resilient GranTec composite weaves, these Gauntlets live up to their name, providing maximum protection against environments and impacts so you can work another day.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_gloves_01_01_02",
+    "itemName": "dmc_gloves_01_01_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d26e6216-d911-41b9-b798-2f8e8af3b4fb",
+    "name": null,
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sc_nvy_deckcrew_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d133f90d-bc69-4273-9867-6c03631f0c4b"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "d133f90d-bc69-4273-9867-6c03631f0c4b",
+      "code": "NVY",
+      "name": "UEE Navy"
+    },
+    "tags": [
+      "nvy_gloves",
+      "Deckcrew",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 715,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sc_nvy_deckcrew_gloves_01_01_01",
+    "itemName": "sc_nvy_deckcrew_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e8c966e7-7c71-47ce-8a32-f9f3c3725416",
+    "name": null,
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sc_marine_bdu_gloves_01_01_12.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d133f90d-bc69-4273-9867-6c03631f0c4b"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "d133f90d-bc69-4273-9867-6c03631f0c4b",
+      "code": "NVY",
+      "name": "UEE Navy"
+    },
+    "tags": [
+      "marine_gloves",
+      "BDU",
+      "Set_01",
+      "Color_12"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 715,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sc_marine_bdu_gloves_01_01_12",
+    "itemName": "sc_marine_bdu_gloves_01_01_12",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8bdbbce9-500e-4fa9-ae9e-4541670dfe27",
+    "name": "2Tuf Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "vpw_bouncer_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "7dfff1b9-2bfa-4ace-86d9-30329a2a0f30"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The 2Tuf features an ultrasoft cloth lining paired with a durable lab-grown leather exterior for comfort and unrestricted mobility. Thanks to a simple design with reinforced stitching, the glove can survive a rough night on the streets and still be ready for elegant evening out.",
+    "manufacturer": {
+      "uuid": "7dfff1b9-2bfa-4ace-86d9-30329a2a0f30",
+      "code": "VPW",
+      "name": "Vaporwear"
+    },
+    "tags": [
+      "vpw_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "vpw_bouncer_gloves_01_01_01",
+    "itemName": "vpw_bouncer_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "eb6f6b5d-9fc2-4db2-b61e-d53d829b6839",
+    "name": "Adroit Gloves CFP",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_frontier_gloves_01_02_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Lightweight, quick-drying, and durable, the Adroit fingerless gloves keep your hands warm without sacrificing agility to perform delicate work. The material on the wrist extends to meet long-sleeved apparel, cutting down on places that might be exposed to the elements.\n\nThe CFP edition is a deep fjord blue with black accents.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_frontier_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_frontier_gloves_01_02_01",
+    "itemName": "dmc_frontier_gloves_01_02_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "868f8e45-f712-48a3-95d3-a4826782ca4a",
+    "name": "Adroit Gloves Charcoal",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_frontier_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Lightweight, quick-drying, and durable, the Adroit fingerless gloves keep your hands warm while giving your fingers the freedom to perform delicate work. The material on the wrist extends to meet long-sleeved apparel, cutting down on places that might be exposed to the elements.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_frontier_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_frontier_gloves_01_01_01",
+    "itemName": "dmc_frontier_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e7bd263e-83c5-4440-a231-d070a47eb6d7",
+    "name": "Adroit Gloves Indigo",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_frontier_gloves_01_01_17.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Lightweight, quick-drying, and durable, the Adroit fingerless gloves keep your hands warm while giving your fingers the freedom to perform delicate work. The material on the wrist extends to meet long-sleeved apparel, cutting down on places that might be exposed to the elements.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_frontier_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_17"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_frontier_gloves_01_01_17",
+    "itemName": "dmc_frontier_gloves_01_01_17",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bd427a2d-81db-47be-95a4-0ab6c4224b6d",
+    "name": "Adroit Gloves Jade",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_frontier_gloves_01_01_16.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Lightweight, quick-drying, and durable, the Adroit fingerless gloves keep your hands warm while giving your fingers the freedom to perform delicate work. The material on the wrist extends to meet long-sleeved apparel, cutting down on places that might be exposed to the elements.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_frontier_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_16"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_frontier_gloves_01_01_16",
+    "itemName": "dmc_frontier_gloves_01_01_16",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ae2ccd9b-b429-44c2-9112-d4e55f6cf8ca",
+    "name": "Adroit Gloves Olive",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_frontier_gloves_01_01_20.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Lightweight, quick-drying, and durable, the Adroit fingerless gloves keep your hands warm while giving your fingers the freedom to perform delicate work. The material on the wrist extends to meet long-sleeved apparel, cutting down on places that might be exposed to the elements.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_frontier_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_20"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_frontier_gloves_01_01_20",
+    "itemName": "dmc_frontier_gloves_01_01_20",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "32d430f2-8135-491f-9b8c-1a4344269e4c",
+    "name": "Adroit Gloves Sage",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_frontier_gloves_01_01_15.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Lightweight, quick-drying, and durable, the Adroit fingerless gloves keep your hands warm while giving your fingers the freedom to perform delicate work. The material on the wrist extends to meet long-sleeved apparel, cutting down on places that might be exposed to the elements.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_frontier_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_15"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_frontier_gloves_01_01_15",
+    "itemName": "dmc_frontier_gloves_01_01_15",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "264fe967-3f63-410d-8653-36cb98cb9caa",
+    "name": "Ahmanson Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dyl_gloves_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "92b20988-dbf3-4e95-b4a9-7e5e22112516"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Ahmanson gloves achieve elegance with an edge thanks to Dyna Lei. These leather opera gloves have a sumptuous black patina that will become more spectacular with time, and are made with a comfortable cashmere lining. \n\nMen sizes are currently unavailable.",
+    "manufacturer": {
+      "uuid": "92b20988-dbf3-4e95-b4a9-7e5e22112516",
+      "code": "DYL",
+      "name": "Dyna Lei"
+    },
+    "tags": [
+      "dyl_gloves",
+      "Set_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dyl_gloves_02_01_01",
+    "itemName": "dyl_gloves_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "7703d292-d9a5-4c0a-a11a-b05ed6e7f1d1",
+    "name": "Arcus Gloves Brown",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_01_01_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_01",
+      "Color_03"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_01_01_03",
+    "itemName": "cba_gloves_01_01_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3b134baa-1125-4695-a590-4d74651646d7",
+    "name": "Arcus Gloves Gray",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_01_01_01",
+    "itemName": "cba_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3f5fe236-be87-46a9-b06e-7110cdf9d303",
+    "name": "Arcus Gloves Gray",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_doctor_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_doctor_gloves_01_01_01",
+    "itemName": "cba_doctor_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c4dc71ec-3335-422f-a309-33c68253c710",
+    "name": "Arcus Gloves Purple",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_01_01_08.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_01",
+      "Color_08"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_01_01_08",
+    "itemName": "cba_gloves_01_01_08",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0510b7db-8059-4cfa-9486-eba1542526ae",
+    "name": "Arcus Gloves Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_01_01_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_01",
+      "Color_02"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_01_01_02",
+    "itemName": "cba_gloves_01_01_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2985a5c0-9908-41d3-b125-108b95b9fa32",
+    "name": "Arcus Gloves Teal",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_01_01_07.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_01",
+      "Color_07"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_01_01_07",
+    "itemName": "cba_gloves_01_01_07",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1c824ad7-84cf-46a1-b58e-202b5cf25a3c",
+    "name": "Arcus Gloves Yellow",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_01_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Arcus gloves are thin enough to wear on everyday excursions, yet capable of keeping your hands warm in frigid conditions. Textured touch fingertips even allow you to easily access your mobi and other touch screens without removing your gloves.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_01",
+      "Color_04"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_01_01_04",
+    "itemName": "cba_gloves_01_01_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "56eca1fc-9e33-458e-b3ca-5a53e2655368",
+    "name": "Aster Gloves Moss",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "r6p_gloves_02_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+    "manufacturer": {
+      "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c",
+      "code": "R6P",
+      "name": "R6 Pro"
+    },
+    "tags": [
+      "r6p_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "r6p_gloves_02_01_04",
+    "itemName": "r6p_gloves_02_01_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5d864483-2433-4c73-981a-9cd67ae980f8",
+    "name": "Aster Gloves Sand",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "r6p_gloves_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+    "manufacturer": {
+      "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c",
+      "code": "R6P",
+      "name": "R6 Pro"
+    },
+    "tags": [
+      "r6p_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "r6p_gloves_02_01_01",
+    "itemName": "r6p_gloves_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "80ba253b-3064-4167-b156-c89feaba4ca9",
+    "name": "Aster Gloves Twilight",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "r6p_gloves_02_01_18.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Aster Gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+    "manufacturer": {
+      "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c",
+      "code": "R6P",
+      "name": "R6 Pro"
+    },
+    "tags": [
+      "r6p_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "r6p_gloves_02_01_18",
+    "itemName": "r6p_gloves_02_01_18",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "dcdd9be5-3fac-42c1-bf33-fe77c3291e63",
+    "name": "Badami Gloves Deadwood",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "clda_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "eddc1a94-7840-4855-9889-544821d4d739"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Badami Gloves are lined with an advanced cut-resistant barrier that combines with a triple-layered interior to create an advanced impact protection system that could only have been designed by Caldera.",
+    "manufacturer": {
+      "uuid": "eddc1a94-7840-4855-9889-544821d4d739",
+      "code": "CLDA",
+      "name": "Caldera"
+    },
+    "tags": [
+      "clda_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "clda_gloves_01_01_01",
+    "itemName": "clda_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "621b11aa-8e95-4536-a40a-5792e7abbc5e",
+    "name": "Badami Gloves Graphite",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "clda_gloves_01_02_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "eddc1a94-7840-4855-9889-544821d4d739"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Badami Gloves are lined with an advanced cut-resistant barrier that combines with a triple-layered interior to create an advanced impact protection system that could only have been designed by Caldera.",
+    "manufacturer": {
+      "uuid": "eddc1a94-7840-4855-9889-544821d4d739",
+      "code": "CLDA",
+      "name": "Caldera"
+    },
+    "tags": [
+      "clda_gloves",
+      "Set_01",
+      "Texture_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "clda_gloves_01_02_01",
+    "itemName": "clda_gloves_01_02_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2eb29dba-ada5-48ff-b88b-8634a64d0a63",
+    "name": "Badami Gloves Olivine",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "clda_gloves_01_03_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "eddc1a94-7840-4855-9889-544821d4d739"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Badami Gloves are lined with an advanced cut-resistant barrier that combines with a triple-layered interior to create an advanced impact protection system that could only have been designed by Caldera.",
+    "manufacturer": {
+      "uuid": "eddc1a94-7840-4855-9889-544821d4d739",
+      "code": "CLDA",
+      "name": "Caldera"
+    },
+    "tags": [
+      "clda_gloves",
+      "Set_01",
+      "Texture_03",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "clda_gloves_01_03_01",
+    "itemName": "clda_gloves_01_03_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8acb55be-2219-445b-abe9-ebc981aa8cbd",
+    "name": "Baru Gloves (Left Only)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "r6p_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+    "manufacturer": {
+      "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c",
+      "code": "R6P",
+      "name": "R6 Pro"
+    },
+    "tags": [
+      "r6p_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "r6p_gloves_01_01_01",
+    "itemName": "r6p_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a2ff68d7-d240-4e11-97ce-87ee7b9c3954",
+    "name": "Baru Gloves Brick (Left Only)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "r6p_gloves_01_01_13.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+    "manufacturer": {
+      "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c",
+      "code": "R6P",
+      "name": "R6 Pro"
+    },
+    "tags": [
+      "r6p_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "r6p_gloves_01_01_13",
+    "itemName": "r6p_gloves_01_01_13",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1394ce60-dead-4fd1-9945-ebd7c621e47d",
+    "name": "Baru Gloves Moss (Left Only)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "r6p_gloves_01_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+    "manufacturer": {
+      "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c",
+      "code": "R6P",
+      "name": "R6 Pro"
+    },
+    "tags": [
+      "r6p_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "r6p_gloves_01_01_04",
+    "itemName": "r6p_gloves_01_01_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "67d77c60-6329-4872-ab85-54e51d1fc7fe",
+    "name": "Baru Gloves Slate (Left Only)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "r6p_gloves_01_01_19.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+    "manufacturer": {
+      "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c",
+      "code": "R6P",
+      "name": "R6 Pro"
+    },
+    "tags": [
+      "r6p_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "r6p_gloves_01_01_19",
+    "itemName": "r6p_gloves_01_01_19",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ac9cf610-bde5-45a9-9f26-90b67cd76da8",
+    "name": "Baru Gloves Viridian (Left Only)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "r6p_gloves_01_01_17.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Ensure you hands are always dry and at the right temperature with the Baru gloves. An advanced sensor system protected by a metal plate on the back of the hand monitors and regulates conditions within the glove. A patented synthetic leather woven with special microfibers works with the sensors and a strap cuff provides a snug fit.",
+    "manufacturer": {
+      "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c",
+      "code": "R6P",
+      "name": "R6 Pro"
+    },
+    "tags": [
+      "r6p_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "r6p_gloves_01_01_17",
+    "itemName": "r6p_gloves_01_01_17",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4dad9426-322f-46ab-bb7c-056a4f7bd1b5",
+    "name": "Body",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "med_body_armr.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "Medical",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "med_bodyChunk"
+    ],
+    "ports": [
+      {
+        "name": "restraint_attach_cosmetic",
+        "displayName": "@Restraint Attach Cosmetic",
+        "size": 3,
+        "minSize": 0,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "med_body_armR",
+    "itemName": "med_body_armr",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6fcf184d-6751-4b1c-8a3d-d3a5810da2a8",
+    "name": "Body",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "med_skeleton_armr.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "Medical",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "med_skeleton"
+    ],
+    "ports": [
+      {
+        "name": "restraint_attach_cosmetic",
+        "displayName": "@Restraint Attach Cosmetic",
+        "size": 3,
+        "minSize": 0,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "med_skeleton_armR",
+    "itemName": "med_skeleton_armr",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "95066e6d-9470-4f70-aa0c-a6feeeff1768",
+    "name": "Body",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "med_skeleton_arml.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "Medical",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "med_skeleton"
+    ],
+    "ports": [
+      {
+        "name": "restraint_attach_cosmetic",
+        "displayName": "@Restraint Attach Cosmetic",
+        "size": 3,
+        "minSize": 0,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "med_skeleton_armL",
+    "itemName": "med_skeleton_arml",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9ff56989-a3dc-4786-b389-6feea2dea25f",
+    "name": "Body",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "med_body_arml.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "Medical",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "med_bodyChunk"
+    ],
+    "ports": [
+      {
+        "name": "restraint_attach_cosmetic",
+        "displayName": "@Restraint Attach Cosmetic",
+        "size": 3,
+        "minSize": 0,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "med_body_armL",
+    "itemName": "med_body_arml",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e3b4803a-83cf-44f5-9db9-6af06a1cfa42",
+    "name": "Chokehold Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_02_02_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_02",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_02_02_01",
+    "itemName": "alb_gloves_02_02_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e3c8d1cf-bfbf-4cfe-97c9-ae6bef0fa592",
+    "name": "Chokehold Gloves Grime Blue",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_02_02_18.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs. The Grime version is dyed a dusky blue to keep you subtle, but not unsightly.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_02",
+      "Texture_01",
+      "Color_18"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_02_02_18",
+    "itemName": "alb_gloves_02_02_18",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "dd9cd32c-7b68-4522-9d8c-493fc555db61",
+    "name": "Chokehold Gloves Molehill Brown",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_02_02_15.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs. The Molehill version is dyed a neutral brown to keep you subtle, but not unsightly.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_02",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_02_02_15",
+    "itemName": "alb_gloves_02_02_15",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "424e65a6-88da-4913-b621-67a7cdd5cb16",
+    "name": "Chokehold Gloves Molten",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_02_02_10.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs. The Molten version is dyed a deep red to keep you subtle, but not unsightly.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_02",
+      "Texture_01",
+      "Color_10"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_02_02_10",
+    "itemName": "alb_gloves_02_02_10",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2364ccda-e3fa-4d7a-a2cf-30af731705a2",
+    "name": "Chokehold Gloves Sleet",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_02_02_11.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "When you can't afford to fumble. Flexible polyweave provide excellent grip plus ablative ceramic demi-gaunt reinforcement and close-fit cuffs. The Sleet version is dyed a well-worn grey to keep you subtle, but not unsightly.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_02",
+      "Texture_01",
+      "Color_11"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_02_02_11",
+    "itemName": "alb_gloves_02_02_11",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "80e5cf8b-b704-4e2c-ad4f-daf13490ba55",
+    "name": "Cody Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "rmb_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Cody gloves are pros at keeping hands warm whether you're holding a multi-tool in a mine or an ice-cold drink at the bar. Made for frigid environments but stylish enough to be worn anywhere.",
+    "manufacturer": {
+      "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f",
+      "code": "RMB",
+      "name": "Rambler"
+    },
+    "tags": [
+      "rmb_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "rmb_gloves_01_01_01",
+    "itemName": "rmb_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4521f35f-eeba-4f82-98cc-662940b48af0",
+    "name": "Davin Work Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_01",
+    "itemName": "scu_gloves_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e2f1546d-04e1-4c5b-ad36-f995cf9df2f1",
+    "name": "Davin Work Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_microtech.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_microtech"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_microtech",
+    "itemName": "scu_gloves_02_01_microtech",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "24578cff-1bec-4d44-9b15-42638ab6a552",
+    "name": "Davin Work Gloves \"Pathfinder\"",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_imperator.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Toss out your old boring work gloves and replace them with the Davin Pathfinder edition. These special work gloves combine Stegman's classic, sturdy construction with a supremely comfortable lining and a striking silver color.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_imperator",
+    "itemName": "scu_gloves_02_01_imperator",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1da13ad2-4f9c-464a-b2ea-54734316ebbe",
+    "name": "Davin Work Gloves Aqua",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_17.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_17"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_17",
+    "itemName": "scu_gloves_02_01_17",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6e1ba640-6953-4609-b2bc-2e8002c64fcc",
+    "name": "Davin Work Gloves Black",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_12.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_12"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_12",
+    "itemName": "scu_gloves_02_01_12",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "11751f17-95f8-414f-b5e4-071cceaf568a",
+    "name": "Davin Work Gloves Blue",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_07.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_07"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_07",
+    "itemName": "scu_gloves_02_01_07",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "7f87be5e-875e-4174-8c8b-6d2d3ff8c2a3",
+    "name": "Davin Work Gloves Dark Green",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_16.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_16"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_16",
+    "itemName": "scu_gloves_02_01_16",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "74d6db6e-8847-402b-bb4e-54b2d2fee164",
+    "name": "Davin Work Gloves Dark Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_13.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_13"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_13",
+    "itemName": "scu_gloves_02_01_13",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4c9243b7-c464-46a3-8b83-53d8ae6d9726",
+    "name": "Davin Work Gloves Green",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_05.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_05"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_05",
+    "itemName": "scu_gloves_02_01_05",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e414eb17-bc8c-45f4-ac36-daf2ac606383",
+    "name": "Davin Work Gloves Grey",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_11.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_11"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_11",
+    "itemName": "scu_gloves_02_01_11",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "489147fe-ea6f-4bfc-825d-d49ad7a1b374",
+    "name": "Davin Work Gloves Imperial",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_19.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_19"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_19",
+    "itemName": "scu_gloves_02_01_19",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5affd21e-97eb-4c79-a3d6-3a59a5069788",
+    "name": "Davin Work Gloves Olive",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_20.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_20"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_20",
+    "itemName": "scu_gloves_02_01_20",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ab2bb0f4-e868-4df0-aeb1-b27099fdef22",
+    "name": "Davin Work Gloves Orange",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_03"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_03",
+    "itemName": "scu_gloves_02_01_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c748ae44-143b-4673-b87e-d4e47fc83147",
+    "name": "Davin Work Gloves Purple",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_08.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_08"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_08",
+    "itemName": "scu_gloves_02_01_08",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "15e4ed95-27fc-40f4-9809-6b75f79a5247",
+    "name": "Davin Work Gloves Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_02"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_02",
+    "itemName": "scu_gloves_02_01_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4db78881-0a98-45d9-bfd2-5071fbb49cfa",
+    "name": "Davin Work Gloves Seagreen",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_06.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_06"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_06",
+    "itemName": "scu_gloves_02_01_06",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a521a843-3068-4160-a5cb-772501b751bc",
+    "name": "Davin Work Gloves Sienna",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_14.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_14"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_14",
+    "itemName": "scu_gloves_02_01_14",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1db2bfce-918b-4e66-b9d5-8819d2003128",
+    "name": "Davin Work Gloves Tan",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_15.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_15"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_15",
+    "itemName": "scu_gloves_02_01_15",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "14a85a12-6635-45d2-a7aa-cf9a52ad2a1c",
+    "name": "Davin Work Gloves Twilight",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_18.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_18"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_18",
+    "itemName": "scu_gloves_02_01_18",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ca371bf3-e9cd-4469-bf69-bc9b297c859a",
+    "name": "Davin Work Gloves Violet",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_09.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_09"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_09",
+    "itemName": "scu_gloves_02_01_09",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "30c53751-2056-49c8-aa8c-2684809e530a",
+    "name": "Davin Work Gloves White",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_10.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_10"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_10",
+    "itemName": "scu_gloves_02_01_10",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "31a2094c-7849-4836-b52d-169cfe1b4a12",
+    "name": "Davin Work Gloves Yellow",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_gloves_02_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Field-tested for over fifty years, you can find Davin work gloves at numerous sites and ships around the Empire. Stegman's rugged construction and comfort lining have made them a customer favorite.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_gloves",
+      "Set_02",
+      "Color_04"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_gloves_02_01_04",
+    "itemName": "scu_gloves_02_01_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "05fee1e8-7a26-42a7-8462-f497fa9ddf7c",
+    "name": "Debnam Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_01",
+    "itemName": "drn_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "334d3f18-e18c-45dd-9209-aaa7c6f1f23a",
+    "name": "Debnam Gloves (Modified)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_9tails01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "This version of Derion's Debnam gloves has been modified from its original form. Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_9tails01",
+    "itemName": "drn_gloves_01_01_9tails01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "65d8cbde-ba26-45c1-8da3-5bc5dc199e20",
+    "name": "Debnam Gloves Aqua",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_17.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_17"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_17",
+    "itemName": "drn_gloves_01_01_17",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "257b1282-0d72-4795-8f32-fe05a8fd7f4a",
+    "name": "Debnam Gloves Black",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_12.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_12"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_12",
+    "itemName": "drn_gloves_01_01_12",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "81719bc1-39d2-4343-9d62-cd0c10b7aecc",
+    "name": "Debnam Gloves Blue",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_07.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_07"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_07",
+    "itemName": "drn_gloves_01_01_07",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b1a5da75-67bb-417f-85bd-7f97102afa68",
+    "name": "Debnam Gloves Dark Green",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_16.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_16"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_16",
+    "itemName": "drn_gloves_01_01_16",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a22fde95-6b3e-44b5-8bb1-ccebe8916ad3",
+    "name": "Debnam Gloves Dark Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_13.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_13"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_13",
+    "itemName": "drn_gloves_01_01_13",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e1ed489d-ece8-4b2f-b44f-37654fbc2ca7",
+    "name": "Debnam Gloves Green",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_05.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_05"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_05",
+    "itemName": "drn_gloves_01_01_05",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5513c5e9-b4e8-47d8-831f-97f35b7d7c2b",
+    "name": "Debnam Gloves Grey",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_11.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_11"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_11",
+    "itemName": "drn_gloves_01_01_11",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d218b2b0-a4ba-47c1-9ebc-9ff87032cb55",
+    "name": "Debnam Gloves Imperial",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_19.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_19"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_19",
+    "itemName": "drn_gloves_01_01_19",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2d1536b0-1757-45af-b1a9-d82e854a97b9",
+    "name": "Debnam Gloves Olive",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_20.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_20"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_20",
+    "itemName": "drn_gloves_01_01_20",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b702cb56-c153-4d3d-bd1f-919bc4e908e7",
+    "name": "Debnam Gloves Orange",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_03"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_03",
+    "itemName": "drn_gloves_01_01_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f7c53896-fc72-4c78-bc84-6a5916cfdcf1",
+    "name": "Debnam Gloves Purple",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_08.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_08"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_08",
+    "itemName": "drn_gloves_01_01_08",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b60125c7-ce19-4f38-92d3-e39300642510",
+    "name": "Debnam Gloves Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_02"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_02",
+    "itemName": "drn_gloves_01_01_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "852a72e1-d37d-4845-8960-94a74758a58d",
+    "name": "Debnam Gloves Seagreen",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_06.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_06"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_06",
+    "itemName": "drn_gloves_01_01_06",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "565946ca-0722-4545-b882-0b6563eea3f8",
+    "name": "Debnam Gloves Sienna",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_14.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_14"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_14",
+    "itemName": "drn_gloves_01_01_14",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "dd14f975-4b73-4551-80d5-f1aa32babcd0",
+    "name": "Debnam Gloves Tan",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_15.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_15"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_15",
+    "itemName": "drn_gloves_01_01_15",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "af97fead-bd65-4aff-b43d-7622bdb71945",
+    "name": "Debnam Gloves Twilight",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_18.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_18"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_18",
+    "itemName": "drn_gloves_01_01_18",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9c6305c4-cff5-4b65-b4ff-2c699c481e25",
+    "name": "Debnam Gloves Violet",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_09.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_09"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_09",
+    "itemName": "drn_gloves_01_01_09",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "99352ead-13f6-4c87-a27c-79835077989d",
+    "name": "Debnam Gloves White",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_10.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_10"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_10",
+    "itemName": "drn_gloves_01_01_10",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "913ec563-307f-4e5a-88f5-05fe04a4dd6b",
+    "name": "Debnam Gloves Yellow",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "drn_gloves_01_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Named after the influential Terran tailor, Debnam gloves incorporate that famous tailor's classic design to keep your hands comfortable in colder temperatures.",
+    "manufacturer": {
+      "uuid": "2ab62815-6273-44b9-bbc6-28d36fed6fd8",
+      "code": "DRN",
+      "name": "Derion"
+    },
+    "tags": [
+      "drn_gloves",
+      "Set_01",
+      "Color_04"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "drn_gloves_01_01_04",
+    "itemName": "drn_gloves_01_01_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e10688f1-e657-4583-a08d-4679f88a17c5",
+    "name": "Deri Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "frontier_desert",
+      "alb_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_01_01_01",
+    "itemName": "alb_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4a202cdb-394a-471b-a772-dc46cd33541e",
+    "name": "Deri Gloves Arctic",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_01_01_15.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_15"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_01_01_15",
+    "itemName": "alb_gloves_01_01_15",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4f5f518e-1438-43a8-9feb-0fae2d2b48f7",
+    "name": "Deri Gloves Ash",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_01_01_11.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_11"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_01_01_11",
+    "itemName": "alb_gloves_01_01_11",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3a9c9fac-d4d4-47a6-b268-bc71f3cf6cfe",
+    "name": "Deri Gloves Crimson",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_01_01_13.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_13"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_01_01_13",
+    "itemName": "alb_gloves_01_01_13",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9d3bcfe2-80c3-4ed1-a864-3f5100a6bd73",
+    "name": "Deri Gloves Tactical",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_01_01_12.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Maintain a tactile sense of the world while also keeping your hands safe and dry with the Deri fingerless gloves. Featuring a comfortable inner lining, lightweight plating on the back of the hand and slip resistant palm padding, the Deri gloves are an ideal choice for a wide variety of tasks.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_12"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_01_01_12",
+    "itemName": "alb_gloves_01_01_12",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "78faee2d-53cc-42b5-be99-678ac6b33864",
+    "name": "Fractus Gloves Brown",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_02_01_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_02",
+      "Color_03"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_02_01_03",
+    "itemName": "cba_gloves_02_01_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "270e1803-7753-49ab-a6ac-9db7cb959c3c",
+    "name": "Fractus Gloves Green",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_02_01_05.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_02",
+      "Color_05"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_02_01_05",
+    "itemName": "cba_gloves_02_01_05",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "413c4a13-81fe-4a47-bc02-86909a9ecbe4",
+    "name": "Fractus Gloves Maroon",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_02_01_01",
+    "itemName": "cba_gloves_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "482d8bd9-9eba-46b9-bdc8-a2387b6ddb6d",
+    "name": "Fractus Gloves Purple",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_02_01_08.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_02",
+      "Color_08"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_02_01_08",
+    "itemName": "cba_gloves_02_01_08",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "62173a57-ce47-465a-bc03-e83dfbc2a4eb",
+    "name": "Fractus Gloves Teal",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_02_01_07.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_02",
+      "Color_07"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_02_01_07",
+    "itemName": "cba_gloves_02_01_07",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "15b3b18c-6370-4fa1-9a05-458b76f00f46",
+    "name": "Fractus Gloves Yellow",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_gloves_02_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Developed for work sites, but refined enough for everyday use, the Fractus gloves layer StretchStrong fabric for a tight yet breathable fit. Reinforced knuckle plating and scaled fingertips provide extra durability and a stylish flourish.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_gloves",
+      "Set_02",
+      "Color_04"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_gloves_02_01_04",
+    "itemName": "cba_gloves_02_01_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "20eceede-2f6b-426b-93a6-1ddb71ff21ad",
+    "name": "Gauntlet Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "DMC's Gauntlet gloves feel like a hard day's work. Built with resilient GranTec composite weaves, these Gauntlets live up to their name, providing maximum protection against environments and impacts so you can work another day.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_gloves_01_01_01",
+    "itemName": "dmc_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d0a4e9f2-b2f4-496d-8f81-3ac4b3e4d5d6",
+    "name": "Good Gift Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "banu_lum_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Good Gift gloves are made to match the festive sweater of the same name. These comfortable holiday hand warmers not only look good but are fingerless to make interacting with items a breeze.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "tags": [
+      "banu_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0298,
+        "SCUConverted": 29809,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "banu_lum_gloves_01_01_01",
+    "itemName": "banu_lum_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4ec71867-d197-4047-8d20-e6b32328c48e",
+    "name": "Grappler Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cbd_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "64eef2d9-5d3d-431d-a83b-ae077a16b4e2"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Originally made for open-canopy racers, the Grappler gloves became beloved for their versatility and durability. Their mix of leather and synthetic fabrics make for a lightweight and warm wear. They also feature an adjustable strap to guarantee the perfect fit, and a special tactile fingertip design so wearers don't have to remove the gloves to interact with screens.",
+    "manufacturer": {
+      "uuid": "64eef2d9-5d3d-431d-a83b-ae077a16b4e2",
+      "code": "CBD",
+      "name": "CBD"
+    },
+    "tags": [
+      "cbd_gloves_01",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cbd_gloves_01_01_01",
+    "itemName": "cbd_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a81af902-320b-4668-813e-47d76474b901",
+    "name": "Grappler Gloves Bone",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cbd_gloves_01_01_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "64eef2d9-5d3d-431d-a83b-ae077a16b4e2"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Originally made for open-canopy racers, the Grappler gloves became beloved for their versatility and durability. Their mix of leather and synthetic fabrics make for a lightweight and warm wear. They also feature an adjustable strap to guarantee the perfect fit, and a special tactile fingertip design so wearers don't have to remove the gloves to interact with screens.",
+    "manufacturer": {
+      "uuid": "64eef2d9-5d3d-431d-a83b-ae077a16b4e2",
+      "code": "CBD",
+      "name": "CBD"
+    },
+    "tags": [
+      "cbd_gloves_01",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cbd_gloves_01_01_03",
+    "itemName": "cbd_gloves_01_01_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9e7b253c-f2c4-4923-9cec-246a97fe6dbc",
+    "name": "Grappler Gloves Smoke",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cbd_gloves_01_01_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "64eef2d9-5d3d-431d-a83b-ae077a16b4e2"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Originally made for open-canopy racers, the Grappler gloves became beloved for their versatility and durability. Their mix of leather and synthetic fabrics make for a lightweight and warm wear. They also feature an adjustable strap to guarantee the perfect fit, and a special tactile fingertip design so wearers don't have to remove the gloves to interact with screens.",
+    "manufacturer": {
+      "uuid": "64eef2d9-5d3d-431d-a83b-ae077a16b4e2",
+      "code": "CBD",
+      "name": "CBD"
+    },
+    "tags": [
+      "cbd_gloves_01",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cbd_gloves_01_01_02",
+    "itemName": "cbd_gloves_01_01_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "691717bf-8019-4d69-8bf7-092f3d92439b",
+    "name": "Grappler Gloves Veritas",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cbd_gloves_01_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "64eef2d9-5d3d-431d-a83b-ae077a16b4e2"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Originally made for open-canopy racers, the Grappler gloves became beloved for their versatility and durability. Their mix of leather and synthetic fabrics make for a lightweight and warm wear. They also feature an adjustable strap to guarantee the perfect fit, and a special tactile fingertip design so wearers don't have to remove the gloves to interact with screens.\n\nThe Veritas edition is a bloody red, with black belts and leather straps.",
+    "manufacturer": {
+      "uuid": "64eef2d9-5d3d-431d-a83b-ae077a16b4e2",
+      "code": "CBD",
+      "name": "CBD"
+    },
+    "tags": [
+      "cbd_gloves_01",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cbd_gloves_01_01_04",
+    "itemName": "cbd_gloves_01_01_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "99c2ef40-b340-4337-8254-7cab8f758bae",
+    "name": "Ignaz Surgical Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "cba_surgeon_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The Ignaz surgical gloves are sterile and strong without sacrifice the manual dexterity necessary for delicate surgeries. Made with a special anti-puncture material and featuring a beaded cuff that guarantees a snug fit, the inside of the glove is also coated with a special gel to keep your hands from drying and cracking.",
+    "manufacturer": {
+      "uuid": "d9179d05-55be-4eed-8b1b-93bb8450ff04",
+      "code": "CBA",
+      "name": "CBA"
+    },
+    "tags": [
+      "cba_surgeon_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "cba_surgeon_gloves_01_01_01",
+    "itemName": "cba_surgeon_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "17502f4f-6f15-459d-a754-13eefec83e2c",
+    "name": "Ixonia Gloves Coal",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "thp_gloves_01_02_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "c0bc7b2d-9c1a-4029-9715-f28b81122863"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "When you're preparing for the tough day ahead, don't leave your hands ungarded. These gloves feature built-in knuckle plates, secured to the durable synthetic leather and cotton fabric with a strong polymer-reinforced thread.",
+    "manufacturer": {
+      "uuid": "c0bc7b2d-9c1a-4029-9715-f28b81122863",
+      "code": "THP",
+      "name": "Tehachapi"
+    },
+    "tags": [
+      "thp_gloves",
+      "Set_01",
+      "Texture_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "thp_gloves_01_02_01",
+    "itemName": "thp_gloves_01_02_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2dc9b3be-a908-4c84-8301-854f97f70d0b",
+    "name": "Ixonia Gloves Green",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "thp_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "c0bc7b2d-9c1a-4029-9715-f28b81122863"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "When you're preparing for the tough day ahead, don't leave your hands ungarded. These gloves feature built-in knuckle plates, secured to the durable synthetic leather and cotton fabric with a strong polymer-reinforced thread.",
+    "manufacturer": {
+      "uuid": "c0bc7b2d-9c1a-4029-9715-f28b81122863",
+      "code": "THP",
+      "name": "Tehachapi"
+    },
+    "tags": [
+      "thp_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "thp_gloves_01_01_01",
+    "itemName": "thp_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c6d373f8-359c-448d-b82f-8acb7e86e1b0",
+    "name": "Mercury Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_gloves_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Designed to provide warmth to your hands while still allowing you to precisely manipulate things, the Mercury gloves from DMC are perfect for outdoor activities or colder work environments.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_gloves",
+      "Set_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_gloves_02_01_01",
+    "itemName": "dmc_gloves_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c128176f-b971-45e0-a314-6c11b1e4d3ab",
+    "name": "Mercury Gloves \"Voyager\"",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_gloves_02_01_centurion.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and fingers nimble with Mercury gloves from DMC. Ideal for outdoor activities or colder work environments, the special Voyager edition comes in red with gold trim.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_gloves",
+      "Set_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_gloves_02_01_centurion",
+    "itemName": "dmc_gloves_02_01_centurion",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9c8ac38c-3614-4711-9c30-74f91abf6057",
+    "name": "Mercury Gloves (Modified)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_gloves_02_01_9tails01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "This version of DMC's Mercury gloves has been modified from its original form. Keep your hands warm and fingers nimble with Mercury gloves from DMC. Ideal for outdoor activities or colder work environments.",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_gloves",
+      "Set_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_gloves_02_01_9tails01",
+    "itemName": "dmc_gloves_02_01_9tails01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8a180042-12e3-47f3-9220-69ad5ec072cd",
+    "name": "Montara Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Simple style meets exquisite execution with the Montara gloves. A chic outer material and ultra-soft lining make the gloves ideal for both bad weather and elegant events.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_02_01_01",
+    "itemName": "fio_gloves_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "24439606-8c70-40a5-87ed-51a9fef0dcfa",
+    "name": "Opus Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dyl_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "92b20988-dbf3-4e95-b4a9-7e5e22112516"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Give any outfit that final elegant touch with the Opus opera gloves from Dyna Lei. Contrasting black velvet and rich leather impeccably trimmed with gold satin to create an understated impact that's sure to liven any evening.\n\nMen sizes are currently unavailable.",
+    "manufacturer": {
+      "uuid": "92b20988-dbf3-4e95-b4a9-7e5e22112516",
+      "code": "DYL",
+      "name": "Dyna Lei"
+    },
+    "tags": [
+      "dyl_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dyl_gloves_01_01_01",
+    "itemName": "dyl_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "964b3a81-4724-451f-ab9d-56da37ad03da",
+    "name": "PLACEHOLDER",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "dmc_frontier_gloves_01_02_11.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "manufacturer": {
+      "uuid": "a53bbc2b-aa43-483d-967e-0cebc5600c04",
+      "code": "DMC",
+      "name": "DMC"
+    },
+    "tags": [
+      "dmc_frontier_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "dmc_frontier_gloves_01_02_11",
+    "itemName": "dmc_frontier_gloves_01_02_11",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "31e87ff5-9256-41c7-91ff-d0471b93b2fa",
+    "name": "Parway Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "alb_gloves_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Whether engaged in work or play, the Parway gloves provide protection and the perfect fit. Synthetic leather cuffs overlap with a lightweight metal plate to offer protection from impacts. The fingers and palm mix fleece and a special perforated polymer to keep your hands dry and cool while still being able to interact with touchscreens.",
+    "manufacturer": {
+      "uuid": "dd14fd7f-eead-4f7d-8057-2d95405a0183",
+      "code": "ALB",
+      "name": "Alejo Brothers"
+    },
+    "tags": [
+      "alb_gloves",
+      "Set_02",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "alb_gloves_02_01_01",
+    "itemName": "alb_gloves_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "36a3827f-37cf-4938-8281-b25ba0197753",
+    "name": "Sootho Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "hdh_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Sootho gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+    "manufacturer": {
+      "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc",
+      "code": "HDH",
+      "name": "Habidash"
+    },
+    "tags": [
+      "hdh_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "hdh_gloves_01_01_01",
+    "itemName": "hdh_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6431cb6e-d3aa-4d8f-a4ac-570441d9b2c8",
+    "name": "Sootho Gloves Calypso",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "hdh_gloves_01_01_07.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Sootho gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+    "manufacturer": {
+      "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc",
+      "code": "HDH",
+      "name": "Habidash"
+    },
+    "tags": [
+      "hdh_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_07"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "hdh_gloves_01_01_07",
+    "itemName": "hdh_gloves_01_01_07",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d2d58fb0-47ce-4f80-948d-675f1168f298",
+    "name": "Sootho Gloves Mandalay",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "hdh_gloves_01_01_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Sootho gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+    "manufacturer": {
+      "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc",
+      "code": "HDH",
+      "name": "Habidash"
+    },
+    "tags": [
+      "hdh_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_03"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "hdh_gloves_01_01_03",
+    "itemName": "hdh_gloves_01_01_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "27b1ba89-4098-443e-b96b-4fa435489bfc",
+    "name": "Sootho Gloves Silvertusk",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "hdh_gloves_01_01_10.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Sootho gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+    "manufacturer": {
+      "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc",
+      "code": "HDH",
+      "name": "Habidash"
+    },
+    "tags": [
+      "hdh_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_10"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "hdh_gloves_01_01_10",
+    "itemName": "hdh_gloves_01_01_10",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "49d20d03-6404-4005-9b4b-08fc6a2c077f",
+    "name": "Sootho Gloves Vineland",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "hdh_gloves_01_01_16.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Pros at keeping your hands safe without sacrificing dexterity, the slip-resistant Sootho gloves deliver solid protection and lasting warmth during chilly or hostile conditions. The tough synthetic leather breaks in well and will stand up to years of frequent use.",
+    "manufacturer": {
+      "uuid": "70ce6432-3a1e-45a1-8179-fe30a3ee54dc",
+      "code": "HDH",
+      "name": "Habidash"
+    },
+    "tags": [
+      "hdh_gloves",
+      "Set_01",
+      "Texture_01",
+      "Color_16"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "hdh_gloves_01_01_16",
+    "itemName": "hdh_gloves_01_01_16",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a1fcf0eb-4770-4026-8daa-227891624656",
+    "name": "ThermoWeave Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_refinery_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The ThermoWeave gloves were designed with a special multilayer weave and extra insulated padding on the palm and fingers for additional protection when touching hot objects.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_refinery_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_refinery_gloves_01_01_01",
+    "itemName": "grin_refinery_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0673155b-2b19-4e2a-ad79-e6a42305b6f8",
+    "name": "ThermoWeave Gloves ASD Edition",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_refinery_gloves_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "The ThermoWeave gloves were designed with a special multilayer weave and extra insulated padding on the palm and fingers for additional protection when touching hot objects.\n\nWorn by employees who require an extra level of protection in their field, the ASD Edition showcases the reds and greens of the ASD branding.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_refinery_gloves",
+      "Set_02",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_refinery_gloves_02_01_01",
+    "itemName": "grin_refinery_gloves_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3a5b0afb-1106-4e7b-8e36-aa666a9f1a1c",
+    "name": "Tigo Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "spv_bioticorp_rep_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e7c9f9ee-a1db-40ee-bfa8-a8ffead4ac1d"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Make a statement without saying a word. Spar Van Miles' Tigo gloves made headlines in the fashion world with their open-finger design.",
+    "manufacturer": {
+      "uuid": "e7c9f9ee-a1db-40ee-bfa8-a8ffead4ac1d",
+      "code": "SPV",
+      "name": "Spar Van Miles"
+    },
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "spv_bioticorp_rep_gloves_01_01_01",
+    "itemName": "spv_bioticorp_rep_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "df914121-324f-4e45-9eb1-24bb838472d2",
+    "name": "Ventra Gloves",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_01"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_01",
+    "itemName": "fio_gloves_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d46bdb78-6e0a-49d2-aeb0-4b90ae6de4a6",
+    "name": "Ventra Gloves Aqua",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_17.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_17"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_17",
+    "itemName": "fio_gloves_01_01_17",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2fd2a3ae-e74c-4dd5-8513-8192887f1d22",
+    "name": "Ventra Gloves Black",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_12.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_12"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_12",
+    "itemName": "fio_gloves_01_01_12",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "022b7d7e-85a4-4be2-b00e-c412f8e79921",
+    "name": "Ventra Gloves Blue",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_07.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_07"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_07",
+    "itemName": "fio_gloves_01_01_07",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a3ab9174-82c5-4251-9d38-ecc4d60029b0",
+    "name": "Ventra Gloves Dark Green",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_16.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_16"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_16",
+    "itemName": "fio_gloves_01_01_16",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "7aa2a9fb-839a-45e0-b8ba-6f510a363597",
+    "name": "Ventra Gloves Dark Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_13.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_13"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_13",
+    "itemName": "fio_gloves_01_01_13",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b896c933-d555-4091-8ce2-61b497444b00",
+    "name": "Ventra Gloves Green",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_05.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_05"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_05",
+    "itemName": "fio_gloves_01_01_05",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0a78e20c-f62d-424a-9f49-2445d5c1bb8f",
+    "name": "Ventra Gloves Grey",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_11.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_11"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_11",
+    "itemName": "fio_gloves_01_01_11",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bf71167b-debd-4252-96de-0c24ccdd6acd",
+    "name": "Ventra Gloves Imperial",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_19.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_19"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_19",
+    "itemName": "fio_gloves_01_01_19",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0d46bcd1-94f0-4685-9cfa-47a115ef7ea1",
+    "name": "Ventra Gloves Olive",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_20.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_20"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_20",
+    "itemName": "fio_gloves_01_01_20",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bd1c4014-649f-49c9-846e-a4500e914d34",
+    "name": "Ventra Gloves Orange",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_03"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_03",
+    "itemName": "fio_gloves_01_01_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "7057fde4-8b64-4899-b762-e146ccfeae26",
+    "name": "Ventra Gloves Purple",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_08.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_08"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_08",
+    "itemName": "fio_gloves_01_01_08",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "eb0b6443-b5e7-4a8b-95d1-b1b7d96f472d",
+    "name": "Ventra Gloves Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_02"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_02",
+    "itemName": "fio_gloves_01_01_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "cc5026ba-dd1b-4538-a8de-0b1ce21ff09a",
+    "name": "Ventra Gloves Seagreen",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_06.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_06"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_06",
+    "itemName": "fio_gloves_01_01_06",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "118b43e3-3007-4fe6-a4d3-b02d65eecaa0",
+    "name": "Ventra Gloves Sienna",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_14.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_14"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_14",
+    "itemName": "fio_gloves_01_01_14",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a27edb06-852d-42d9-badd-0a903579b824",
+    "name": "Ventra Gloves Tan",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_15.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_15"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_15",
+    "itemName": "fio_gloves_01_01_15",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bfe9a4fb-b273-4d04-a327-e4670793678a",
+    "name": "Ventra Gloves Twilight",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_18.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_18"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_18",
+    "itemName": "fio_gloves_01_01_18",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "001a34eb-b3a0-4c39-807a-63e43dc467b0",
+    "name": "Ventra Gloves Violet",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_09.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_09"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_09",
+    "itemName": "fio_gloves_01_01_09",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0df281eb-15d8-48b8-861f-1c5e6e9f2f23",
+    "name": "Ventra Gloves White",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_10.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_10"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_10",
+    "itemName": "fio_gloves_01_01_10",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8d74f8a5-75a3-4968-8fc6-45c5ffd537f0",
+    "name": "Ventra Gloves Yellow",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_gloves_01_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Clothing_Hands",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Gloves",
+    "description": "Keep your hands warm and dry with Fiore's Ventra gloves. Microstitching creates a snug, tailored fit to keep you looking stylish and warm.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_gloves",
+      "Set_01",
+      "Color_04"
+    ],
+    "ports": [
+      {
+        "name": "Material_Variant",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0015,
+        "SCUConverted": 1500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_gloves_01_01_04",
+    "itemName": "fio_gloves_01_01_04",
+    "size": 1,
+    "grade": 1
+  }
+]

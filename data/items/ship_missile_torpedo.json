@@ -1,0 +1,858 @@
+[
+  {
+    "uuid": "5bdd509f-93eb-4638-83a9-dfcaae0c91ad",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s09_cs_taln_argos_2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S09_CS_TALN_Argos_2",
+    "itemName": "misl_s09_cs_taln_argos_2",
+    "size": 9,
+    "grade": 1
+  },
+  {
+    "uuid": "c01675d6-ad02-4c2d-b4a8-53b4a0b145dd",
+    "name": "Argos IX Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s09_cs_taln_argos.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "The Talon Argos strike torpedo features a classic, straightforward design that relies on exacting manufacturing standards and a classic cross section targeting system.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S09_CS_TALN_Argos",
+    "itemName": "misl_s09_cs_taln_argos",
+    "size": 9,
+    "grade": 1
+  },
+  {
+    "uuid": "610b44d6-7ad5-4ea8-a1f3-f1f60d220588",
+    "name": "Calamity XII-CS Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s12_cs_taln_calamity.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Designed by Talon, the Calamity heat seeking strike torpedo delivers a heavy payload sure to serve as a deterrent from any further hostile actions.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S12_CS_TALN_Calamity",
+    "itemName": "misl_s12_cs_taln_calamity",
+    "size": 12,
+    "grade": 1
+  },
+  {
+    "uuid": "f253a14d-26a1-4087-9b4a-2b2d96a179fc",
+    "name": "Calamity XII-EM Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s12_em_taln_calamity.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Designed by Talon, the Calamity heat seeking strike torpedo delivers a heavy payload sure to serve as a deterrent from any further hostile actions.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S12_EM_TALN_Calamity",
+    "itemName": "misl_s12_em_taln_calamity",
+    "size": 12,
+    "grade": 1
+  },
+  {
+    "uuid": "6f012007-659b-4746-917f-e6effa713804",
+    "name": "Calamity XII-IR Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s12_ir_taln_calamity.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Designed by Talon, the Calamity heat seeking strike torpedo delivers a heavy payload sure to serve as a deterrent from any further hostile actions.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S12_IR_TALN_Calamity",
+    "itemName": "misl_s12_ir_taln_calamity",
+    "size": 12,
+    "grade": 1
+  },
+  {
+    "uuid": "7c23b548-bf60-42ca-a377-b8afa1a6763c",
+    "name": "EX-T10-CS \"Executor\" Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s10_cs_behr_executor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Behring prides itself on crafting ordnance that is as dependable as it is powerful and the EX-T10 \"Executor\" is no exception. Designed as an anti-ship and anti-installation weapon, Behring engineers worked tirelessly to ensure this torpedo was a bold strategic statement.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S10_CS_BEHR_Executor",
+    "itemName": "misl_s10_cs_behr_executor",
+    "size": 10,
+    "grade": 1
+  },
+  {
+    "uuid": "2745623e-6ff5-4191-b95b-46c1dfbce795",
+    "name": "EX-T10-EM \"Executor\" Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s10_em_behr_executor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Behring prides itself on crafting ordnance that is as dependable as it is powerful and the EX-T10 \"Executor\" is no exception. Designed as an anti-ship and anti-installation weapon, Behring engineers worked tirelessly to ensure this torpedo was a bold strategic statement.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S10_EM_BEHR_Executor",
+    "itemName": "misl_s10_em_behr_executor",
+    "size": 10,
+    "grade": 1
+  },
+  {
+    "uuid": "ad1356d1-384d-4368-916c-5af6b8ec91a3",
+    "name": "EX-T10-IR \"Executor\" Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s10_ir_behr_executor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Behring prides itself on crafting ordnance that is as dependable as it is powerful and the EX-T10 \"Executor\" is no exception. Designed as an anti-ship and anti-installation weapon, Behring engineers worked tirelessly to ensure this torpedo was a bold strategic statement.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S10_IR_BEHR_Executor",
+    "itemName": "misl_s10_ir_behr_executor",
+    "size": 10,
+    "grade": 1
+  },
+  {
+    "uuid": "39ac8279-45af-4f67-9156-169ff51b0e10",
+    "name": "EX-T12-CS \"Executor\" Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s12_cs_behr_executor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Behring prides itself on crafting ordnance that is as dependable as it is powerful and the EX-T12 \"Executor\" is no exception. Designed as an anti-ship and anti-installation weapon, Behring engineers worked tirelessly to ensure this torpedo was a bold strategic statement.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S12_CS_BEHR_Executor",
+    "itemName": "misl_s12_cs_behr_executor",
+    "size": 12,
+    "grade": 1
+  },
+  {
+    "uuid": "f3a369d7-b39a-4ab0-9265-224d994bb5bd",
+    "name": "EX-T12-EM \"Executor\" Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s12_em_behr_executor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Behring prides itself on crafting ordnance that is as dependable as it is powerful and the EX-T12 \"Executor\" is no exception. Designed as an anti-ship and anti-installation weapon, Behring engineers worked tirelessly to ensure this torpedo was a bold strategic statement.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S12_EM_BEHR_Executor",
+    "itemName": "misl_s12_em_behr_executor",
+    "size": 12,
+    "grade": 1
+  },
+  {
+    "uuid": "eda2bcfa-58cf-4225-af77-bc2b1ba0a8d7",
+    "name": "EX-T12-IR \"Executor\" Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s12_ir_behr_executor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Behring prides itself on crafting ordnance that is as dependable as it is powerful and the EX-T12 \"Executor\" is no exception. Designed as an anti-ship and anti-installation weapon, Behring engineers worked tirelessly to ensure this torpedo was a bold strategic statement.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S12_IR_BEHR_Executor",
+    "itemName": "misl_s12_ir_behr_executor",
+    "size": 12,
+    "grade": 1
+  },
+  {
+    "uuid": "918ad61c-ea99-4040-b05a-a42cd5436aed",
+    "name": "Reaper V Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s05_em_taln_reaper.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "The Reaper strike torpedo features a favorable destructive yield-to-expense ratio and a proven Talon EM tracking suite.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0781,
+        "SCUConverted": 78125,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S05_EM_TALN_Reaper",
+    "itemName": "misl_s05_em_taln_reaper",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "a53527ab-3c28-460d-bc96-dcfac76f1463",
+    "name": "Seeker IX Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s09_em_taln_seeker.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Talon's Seeker torpedo is a precision, EM-targeting torpedo capable of delivering a massive payload quickly and accurately.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S09_EM_TALN_Seeker",
+    "itemName": "misl_s09_em_taln_seeker",
+    "size": 9,
+    "grade": 1
+  },
+  {
+    "uuid": "9d2d7b0d-9f54-4fe1-8bff-c6ea2a5af5d3",
+    "name": "Stalker V Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s05_cs_taln_stalker.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "With dedicated cross section tracking, the Talon Stalker has endured over the years as a precision strike torpedo with maximum stopping power.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0781,
+        "SCUConverted": 78125,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S05_CS_TALN_Stalker",
+    "itemName": "misl_s05_cs_taln_stalker",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "e26d0f6d-4ada-4eb0-9843-1b4d03178f90",
+    "name": "Typhoon IX Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s09_ir_taln_typhoon.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Designed by Talon, the Typhoon heat seeking strike torpedo delivers a heavy payload sure to serve as a deterrent from any further hostile actions.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S09_IR_TALN_Typhoon",
+    "itemName": "misl_s09_ir_taln_typhoon",
+    "size": 9,
+    "grade": 1
+  },
+  {
+    "uuid": "bcdd8022-c2f4-49d0-8528-e4a3a7a01a03",
+    "name": "VT-T10 \"Veritas\" Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s10_ir_behr_torpedo.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Bring Behring's expert engineering to bear with the VT-T10 \"Veritas\" Torpedo. Originally designed for the Polaris, this size 10 torpedo has earned a reputation as a dependable and incredibly powerful ordnance.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "IR",
+      "Torpedo",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S10_IR_BEHR_Torpedo",
+    "itemName": "misl_s10_ir_behr_torpedo",
+    "size": 10,
+    "grade": 1
+  },
+  {
+    "uuid": "b74c05cb-0f60-403a-92cf-663a12268830",
+    "name": "Valkyrie V Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s05_ir_taln_valkyrie.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Talon's torpedo design team pulled out all the stops for their latest Valkyrie strike torpedo by creating a multitiered thrust solution with state of the art infrared tracking capabilities.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0781,
+        "SCUConverted": 78125,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S05_IR_TALN_Valkyrie",
+    "itemName": "misl_s05_ir_taln_valkyrie",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "3be04d51-971d-42e3-b741-a5b28e177e38",
+    "name": "Vanduul Cleaver",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s10_ir_vncl_cleaver.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "4668760a-d8a1-48d0-be4d-42304b702de0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Vanduul Cleaver",
+    "manufacturer": {
+      "uuid": "4668760a-d8a1-48d0-be4d-42304b702de0",
+      "code": "VNC",
+      "name": "Vanduul"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.1875,
+        "SCUConverted": 187500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S10_IR_VNCL_Cleaver",
+    "itemName": "misl_s10_ir_vncl_cleaver",
+    "size": 10,
+    "grade": 1
+  },
+  {
+    "uuid": "3e1b8bfb-07d1-49b8-8f6a-834f0be6f320",
+    "name": "Vanquisher X-CS Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s10_cs_taln_vanquisher.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Designed by Talon, the Vanquisher heat seeking strike torpedo delivers a heavy payload sure to serve as a deterrent from any further hostile actions.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S10_CS_TALN_Vanquisher",
+    "itemName": "misl_s10_cs_taln_vanquisher",
+    "size": 10,
+    "grade": 1
+  },
+  {
+    "uuid": "c9c196a4-f0ec-4400-912f-4682b87f6dd4",
+    "name": "Vanquisher X-EM Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s10_em_taln_vanquisher.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Designed by Talon, the Vanquisher heat seeking strike torpedo delivers a heavy payload sure to serve as a deterrent from any further hostile actions.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S10_EM_TALN_Vanquisher",
+    "itemName": "misl_s10_em_taln_vanquisher",
+    "size": 10,
+    "grade": 1
+  },
+  {
+    "uuid": "f513c4cc-964b-429f-b245-f89c6154ad79",
+    "name": "Vanquisher X-IR Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s10_ir_taln_vanquisher.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Torpedo",
+    "classification": "Ship.Missile.Torpedo",
+    "description": "Designed by Talon, the Vanquisher heat seeking strike torpedo delivers a heavy payload sure to serve as a deterrent from any further hostile actions.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S10_IR_TALN_Vanquisher",
+    "itemName": "misl_s10_ir_taln_vanquisher",
+    "size": 10,
+    "grade": 1
+  }
+]

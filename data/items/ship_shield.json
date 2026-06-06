@@ -1,0 +1,2414 @@
+[
+  {
+    "uuid": "51bf9a6e-0ad7-49d2-8d41-d1d5e69669e6",
+    "name": "5CA 'Akura'",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_behr_s03_5ca_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Behring's belief in balanced shield design is evident with the 5CA. This large shield generator is equally focused on providing acceptable shield health along with decent damage absorption.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BEHR_S03_5CA_SCItem",
+    "itemName": "shld_behr_s03_5ca_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "8c2b0c60-881b-4163-9d72-b6b74806735a",
+    "name": "5MA 'Chimalli'",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_behr_s02_5ma_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Thanks to Behring's expert engineers, the 5MA 'Chimalli' shield generator balances the need for a solid regeneration rate with dependable damage absorption.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BEHR_S02_5MA_SCItem",
+    "itemName": "shld_behr_s02_5ma_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "9d309719-800c-4d42-946e-fa6c240bc2df",
+    "name": "5SA 'Rhada'",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_behr_s01_5sa_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The 5SA 'Rhada' delivers Behring's expert engineering and trusted performance to make it a worthy shield generator for any commercial ship.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BEHR_S01_5SA_SCItem",
+    "itemName": "shld_behr_s01_5sa_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "6534d6d3-85dc-4c29-aa3d-80cab37c4fa5",
+    "name": "6CA 'Bila'",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_behr_s03_6ca_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "\"Built by Behring\" is a phrase synonymous with quality. That's why so many around the Empire trust their 6CA 'Bila' large shield generator to provide them with solid performance, impressive durable, and an acceptable degree of stealth.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BEHR_S03_6CA_SCItem",
+    "itemName": "shld_behr_s03_6ca_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "39424912-de99-46d1-87a6-0f59696ca60b",
+    "name": "6MA 'Kozane'",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_behr_s02_6ma_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Behring's ironclad reputation is almost as impenetrable as the shield produced by the 6MA 'Kozane'. If it's good enough for Behring, it's good enough for you.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BEHR_S02_6MA_SCItem",
+    "itemName": "shld_behr_s02_6ma_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "69eab676-9cc1-4e42-bacd-3fa9a78081ee",
+    "name": "6SA 'Arbiter'",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_behr_s01_6sa_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Providing above average shield health and damage absorption, the 6SA 'Arbiter' has been a trusted component for centuries. Experience the Behring advantage by installing this small shield generator today.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BEHR_S01_6SA_SCItem",
+    "itemName": "shld_behr_s01_6sa_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "9bf5b169-b3cb-4c34-bbad-6faf1bfc2e29",
+    "name": "7CA 'Nargun'",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_behr_s03_7ca_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Commercial-grade shield generators don't get any better than the 7CA 'Nargun'. The component utilizes Behring's patented 'Freeze Flow' tech to keep its heat signature in check while increasing both its overall performance and durability.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BEHR_S03_7CA_SCItem",
+    "itemName": "shld_behr_s03_7ca_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "fb145cc4-2e30-44a0-865d-b9ea0e40fae1",
+    "name": "7MA 'Lorica'",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_behr_s02_7ma_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Trust a component that has been equipped on crafts for centuries - the 7MA 'Lorica'. Experience Behring's top-of-the-line shield generator on your ship today.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BEHR_S02_7MA_SCItem",
+    "itemName": "shld_behr_s02_7ma_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "b1e490ef-86d6-466a-afb1-3875028b7a8a",
+    "name": "7SA 'Concord'",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_behr_s01_7sa_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "A top-of-the-line shield generator that runs loud and proud. What it sacrifices in stealth it more than makes up for with supreme durability and excellent performance. So, even if enemies see you coming, they'll have a hard time disabling Behring's 7SA 'Concord'.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BEHR_S01_7SA_SCItem",
+    "itemName": "shld_behr_s01_7sa_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "324e5ee4-12b4-4f41-bccc-b3b001398a74",
+    "name": "ARMOR",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s03_armor_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "ARMOR is Seal Corps' top-of-the-line shield generator. It was used extensively by the military prior to its shield tech being declassified for civilian use.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S03_ARMOR_SCItem",
+    "itemName": "shld_seco_s03_armor_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "339bd641-8dfb-4bc1-b273-5ffc5f702fbb",
+    "name": "AllStop",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s01_allstop_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Gorgon Defender Industries first created the AllStop shield generator to hold off the Vanduul. They worked so well that many military crafts were known to prefer the AllStop. Just one of the many reasons to have one on your ship.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S01_AllStop_SCItem",
+    "itemName": "shld_godi_s01_allstop_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "bbd925a4-2699-4d8c-b513-5a97d4f9ca7c",
+    "name": "AllStop",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s01_allstop_scitem_resistgasclouds.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Gorgon Defender Industries first created the AllStop shield generator to hold off the Vanduul. They worked so well that many military crafts were known to prefer the AllStop. Just one of the many reasons to have one on your ship.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S01_AllStop_SCItem_ResistGasclouds",
+    "itemName": "shld_godi_s01_allstop_scitem_resistgasclouds",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "7ff2c313-51c7-459b-91e5-8afd089df32f",
+    "name": "Armada",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s02_armada_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Basilisk started by making cutting edge hull plating that was renowned for being durable and dependable. Today they carry on that proud legacy with industrial shield generators like the Armada.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S02_Armada_SCItem",
+    "itemName": "shld_basl_s02_armada_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "37ae6971-46d1-4021-bb9f-353813df8e9f",
+    "name": "Aspis",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s02_aspis_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Basilisk's Aspis industrial shield generator features durable design and reliable performance, earning it a place on Whitley's Guide 'Best Buy' list.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S02_Aspis_SCItem",
+    "itemName": "shld_basl_s02_aspis_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "cd1ed528-ce0f-4aaa-8ae3-370c48f97d9f",
+    "name": "BLOC",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s02_bloc_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Seal Corporation's BLOC shield generator was the first to use the company's revolutionary quantum core semiconductor to reduce the component's power draw without compromising performance.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S02_BLOC_SCItem",
+    "itemName": "shld_seco_s02_bloc_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "e2dc5036-24ea-4b85-ab00-34c179ac2e04",
+    "name": "Bamoty",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_yorm_s02_bamoty_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The Bamoty is Yorm's take on a commercial style shield generator. This medium-sized component has won the company a wider fanbase because it expertly balances performance, durability, and stealth.",
+    "manufacturer": {
+      "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d",
+      "code": "YORM",
+      "name": "Yorm"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_YORM_S02_Bamoty_SCItem",
+    "itemName": "shld_yorm_s02_bamoty_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "e538a97f-d9cd-4997-9f43-11450e364af1",
+    "name": "Barbican",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s03_barbican_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Barricade your ship against external forces with the Basilisk Barbican. Originally fabricated for large industrial vessels, this shield generator has became quite popular due to its high damage absorption.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S03_Barbican_SCItem",
+    "itemName": "shld_basl_s03_barbican_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "624e6c75-afd8-4606-a10e-45d12cb3c882",
+    "name": "Bulwark",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s01_bulwark_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The Bulwark shield generator provides industrial-grade durability and increased performance, but at the expense of a higher emission level.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S01_Bulwark_SCItem",
+    "itemName": "shld_basl_s01_bulwark_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "e11f94ed-6a41-4960-b895-4a604ec98e97",
+    "name": "Castra",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s00_castra_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "When performance meets price for vehicle shield generators, the Castra is the clear winner. It has been a Whitley's Guide \"Best Buy\" for five consecutive years.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S00_Castra_SCItem",
+    "itemName": "shld_basl_s00_castra_scitem",
+    "size": 0,
+    "grade": 3
+  },
+  {
+    "uuid": "a7dd60d3-10bf-473d-9de5-747071885573",
+    "name": "Citadel",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s02_citadel_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Fortify your ship with Basilisk's Citadel shield generator. Tailored toward industrial vessels, the component emits a robust and reliable shield.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S02_Citadel_SCItem",
+    "itemName": "shld_basl_s02_citadel_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "48e2b865-a936-4346-a621-582568ebd008",
+    "name": "Cloak",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_asas_s01_cloak_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Discreet security is within your reach thanks to this small shield generator from Ascension Astro. With a lower signature then many other generators in its class, the Cloak provides protection without drawing unnecessary attention.",
+    "manufacturer": {
+      "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf",
+      "code": "ASAS",
+      "name": "Ascension Astro"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_ASAS_S01_Cloak_SCItem",
+    "itemName": "shld_asas_s01_cloak_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "b14fb966-10f0-4207-8a41-2317798deccc",
+    "name": "CoverAll",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s02_coverall_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Don't sacrifice performance for durability. Get both with Gorgon Defender Industries' CoverAll shield generator.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S02_CoverAll_SCItem",
+    "itemName": "shld_godi_s02_coverall_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "0baaf20a-460e-4668-84f2-d09f9d31b492",
+    "name": "FR-66",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s01_fr66_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The FR-66 is one of the most versatile small shield generator currently on the market. Get military strength protection and performance from Gorgon Defender Industries to ensure your ship can survive any onslaught.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S01_FR66_SCItem",
+    "itemName": "shld_godi_s01_fr66_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "be9729fb-c973-4c49-93cb-6a6f7c877408",
+    "name": "FR-76",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s02_fr76_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Refined by years of extensive, real world testing by the military, Gorgon Defender Industries FR-76 is the ultimate shield generator. Perfect for everyone from folks defending the frontline to those exploring the frontier.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S02_FR76_SCItem",
+    "itemName": "shld_godi_s02_fr76_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "5fa67088-9677-40c4-b552-46c16bd7162e",
+    "name": "FR-86",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s03_fr86_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Gorgon's FR-86 is tried, tested, and trusted. No other large shield generator delivers both exceptional performance and durability to this degree.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S03_FR86_SCItem",
+    "itemName": "shld_godi_s03_fr86_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "b64ab3f3-4b44-418c-a438-57a04a1cf1b2",
+    "name": "Falco",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_yorm_s01_falco_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Falco is the perfect shield generator for those always on the go. Its lightweight build won't hurt your top speed, while still being able to absorb enough damage for you to make your escape.",
+    "manufacturer": {
+      "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d",
+      "code": "YORM",
+      "name": "Yorm"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_YORM_S01_Falco_SCItem",
+    "itemName": "shld_yorm_s01_falco_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "b66a64ca-9c53-40e7-8618-3b66b10a021c",
+    "name": "ForceWall",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s01_forcewall_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Want to stay in the thick of battle a bit longer? Gorgon's ForceWall is a military-grade shield generator that's able to absorb more damage, providing a notable uptick to your shield's durability.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S01_ForceWall_SCItem",
+    "itemName": "shld_godi_s01_forcewall_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "6a4d4eb2-dacd-4b04-b17f-e7a02ea7e744",
+    "name": "FullBlock",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s03_fullblock_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Crafted by former residents of Caliban, Gorgon's FullBlock large shield generator has been repeatedly put to the test by members of the military and public. That means you can count on it regardless of what you come up against.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S03_FullBlock_SCItem",
+    "itemName": "shld_godi_s03_fullblock_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "924e275a-d449-44f5-a8a8-6e0e93a9661e",
+    "name": "FullStop",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s02_fullstop_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Featuring proprietary recoil tech, the FullStop shield generator was built to better absorb attacks from a multitude of damage types.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S02_FullStop_SCItem",
+    "itemName": "shld_godi_s02_fullstop_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "87710dba-dd06-41b4-974e-475ee7d36055",
+    "name": "GUARD",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s03_guard_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Don't be afraid to go up against the unknown with Seal Corp's GUARD. This shield generator balances performance, durability, and stealth to allow the user to utilize the shield in whatever way suits them best.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S03_GUARD_SCItem",
+    "itemName": "shld_seco_s03_guard_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "6fc982c0-2747-42b7-a628-7c76ecedf732",
+    "name": "Glacis",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_orig_s04_890j_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1e47a9ec-a3f0-431d-be0e-377712e1ed84"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Origin turned to the experts at Basilisk to build a bespoke shield generator for the 890 Jump. The Glacis blends centuries of cutting edge innovation to produce a strong and stable shield capable of defending the valuable ship and passengers aboard.",
+    "manufacturer": {
+      "uuid": "1e47a9ec-a3f0-431d-be0e-377712e1ed84",
+      "code": "ORIG",
+      "name": "Origin Jumpworks"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_ORIG_S04_890J_SCItem",
+    "itemName": "shld_orig_s04_890j_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "d9870a05-1a66-4a9a-bec6-30eb67e3a3ce",
+    "name": "Glacis",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_rsi_s04_polaris_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Origin turned to the experts at Basilisk to build a bespoke shield generator for the 890 Jump. The Glacis blends centuries of cutting edge innovation to produce a strong and stable shield capable of defending the valuable ship and passengers aboard.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_RSI_S04_Polaris_SCItem",
+    "itemName": "shld_rsi_s04_polaris_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "f8cd46b2-2db9-4252-adf0-c44ad36bdf7c",
+    "name": "Guardian",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s01_guardian_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Upgrade to the Guardian for increased absorption of ballistic, energy, and distortion damage. Making this industrial shield generator one of the most durable in its class.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S01_Guardian_SCItem",
+    "itemName": "shld_basl_s01_guardian_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "aebbc33c-5a32-43c7-8646-f3373466c68f",
+    "name": "HAVEN",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s03_haven_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The HAVEN is an admired shield generator for large ships. Seal Corp's simple, clean design makes repairing the component an easy and affordable task, and has only increased its popularity over the years.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S03_HAVEN_SCItem",
+    "itemName": "shld_seco_s03_haven_scitem",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "2de33b34-afaf-40ec-ab30-0a5039946866",
+    "name": "HEX",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s01_hex_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Prepare your ship for any circumstance by installing a HEX from Seal Corporation. Balanced performance and durability make this an ideal, versatile choice for those who don't know where their next adventure may take them.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S01_HEX_SCItem",
+    "itemName": "shld_seco_s01_hex_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "78f47f2b-6680-4b08-a50a-e0b902ad4d9e",
+    "name": "Haltur",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_yorm_s02_haltur_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Strong shield health and an exceptional generation rate gives the Haltur the best performance ranking of any shield in its class. Beloved by racers and those who prefer to navigate away from danger instead of soaking it up.",
+    "manufacturer": {
+      "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d",
+      "code": "YORM",
+      "name": "Yorm"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_YORM_S02_Haltur_SCItem",
+    "itemName": "shld_yorm_s02_haltur_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "84f07b24-342d-4956-8928-25832eb4e999",
+    "name": "Holdstrong",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s04_idris_pirate_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "This capital-class shield generator was designed specifically for the Idris frigate.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S04_Idris_Pirate_SCItem",
+    "itemName": "shld_godi_s04_idris_pirate_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "dfe6794e-80e7-4d2b-9dbc-6c2f8eb0018c",
+    "name": "Holdstrong",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s04_idris_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "This capital-class shield generator was designed specifically for the Idris frigate.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S04_Idris_SCItem",
+    "itemName": "shld_godi_s04_idris_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "4323ef0d-778f-4e8f-89e8-bbe3d33f5f08",
+    "name": "INK",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s01_ink_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "When you're looking for a dependable shield, why not trust the company that's been doing it longer than anyone else? Seal Corporation's original INK shield generator has been a staple around the Empire for generations.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S01_INK_SCItem",
+    "itemName": "shld_seco_s01_ink_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "0eae2a8c-8bc9-4b32-af70-a06e667b0165",
+    "name": "Jaghte",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_yorm_s01_jaghte_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Built with performance in mind, Yorm's Jaghte competition shield generator prioritizes shield health and generation rate over strength and stealth.",
+    "manufacturer": {
+      "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d",
+      "code": "YORM",
+      "name": "Yorm"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_YORM_S01_Jaghte_SCItem",
+    "itemName": "shld_yorm_s01_jaghte_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "7775ba87-03ef-4df0-84ca-7222848ceac3",
+    "name": "Mauler Shield Generator",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_vncl_s04_mauler.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The Mauler's shield generator provides defensive coverage against incoming fire and other threats to the ship.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_VNCL_S04_Mauler",
+    "itemName": "shld_vncl_s04_mauler",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "94807046-b89e-422d-8bbc-f914b1cbc08d",
+    "name": "Mirage",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_asas_s01_mirage_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "By boasting a signature so faint most won't believe it's there, Ascension Astro's top of the line small shield generator lives up to its name - Mirage. It's the ultimate component for those who want to go unnoticed.",
+    "manufacturer": {
+      "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf",
+      "code": "ASAS",
+      "name": "Ascension Astro"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_ASAS_S01_Mirage_SCItem",
+    "itemName": "shld_asas_s01_mirage_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5f3fced2-3c4a-4a50-8a3e-4ba36064854c",
+    "name": "Obscura",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_asas_s02_obscura_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Respected for its lower emissions, the Obscura shield generator uses an advanced signature dispersal system to help give your ship a quieter signature while still remaining shielded.",
+    "manufacturer": {
+      "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf",
+      "code": "ASAS",
+      "name": "Ascension Astro"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_ASAS_S02_Obscura_SCItem",
+    "itemName": "shld_asas_s02_obscura_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "ffede9a8-3c50-4b9e-be0f-9d93e5a26f29",
+    "name": "PIN",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s00_pin_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "With the PIN vehicle shield generator you can now trust Seal Corp to protect you whether you're in space or atmosphere.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S00_PIN_SCItem",
+    "itemName": "shld_seco_s00_pin_scitem",
+    "size": 0,
+    "grade": 3
+  },
+  {
+    "uuid": "15ebdff2-2724-4fb3-abbf-db20e150da77",
+    "name": "Palisade",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s01_palisade_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "No other small shield generator can match the durability of the Basilisk Palisade. This top-of-the-line industrial component forfeits stealth for the ability to absorb an unrivaled amount of damage.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S01_Palisade_SCItem",
+    "itemName": "shld_basl_s01_palisade_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8d0556f4-b325-4a00-b901-9835f8ee163d",
+    "name": "Parapet",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s03_parapet_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "As the peak of Basilisk's large industrial shield generators, it's easy to see why the Parapet is so beloved. With one of the industry's best shield generation to damage ratio, it's difficult to degrade the shield and expose the hull.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S03_Parapet_SCItem",
+    "itemName": "shld_basl_s03_parapet_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "0d335e5f-94ea-4d27-a608-6024e588e131",
+    "name": "RPEL",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s02_rpel_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "See why more people trust Seal Corporation to protect their ship than any other company. With the RPEL shield generator you can be certain you'll be sealed off from danger.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S02_RPEL_SCItem",
+    "itemName": "shld_seco_s02_rpel_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "6ed772d7-ba17-4bf1-ae49-0a6ff82be1a9",
+    "name": "RS-Barrier",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_aegs_s04_reclaimer_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Designed to defend against the debris common during large-scale salvage projects, Aegis Dynamics developed this bespoke industrial shield generator in-house for the Reclaimer.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_AEGS_S04_Reclaimer_SCItem",
+    "itemName": "shld_aegs_s04_reclaimer_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "a4ce7916-5eeb-4b40-af71-8558f246e5e5",
+    "name": "Rampart",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s02_rampart_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Basilisk understands that escape isn't always an option. That's why they built the Rampart industrial shield generator to take an incredible amount of damage before it's depleted.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S02_Rampart_SCItem",
+    "itemName": "shld_basl_s02_rampart_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "86bfeaef-e0e2-4373-9dca-47e193c0b203",
+    "name": "STOP",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s02_stop_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Utilizing a design that has proven itself time and again, the STOP shield generator by Seal Corporation has featured the same classic design for years due to its consistent, stellar performance.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S02_STOP_SCItem",
+    "itemName": "shld_seco_s02_stop_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "334e6cb2-5e77-4bc8-bd92-d756848f050b",
+    "name": "SecureHyde",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s01_securehyde_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Get extra protection with the SecureHyde shield generator. This military-grade component provides superior durability over every other shield generator in its class.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S01_SecureHyde_SCItem",
+    "itemName": "shld_godi_s01_securehyde_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "2fefe4af-48ca-4044-bb89-11cbdab74bbb",
+    "name": "SecureScreen",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s03_securescreen_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Gorgon Defender Industries brings military might to their entry-level, large shield generator. Featuring best-in-class durability, the SecureScreen was built to take a beating and survive.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S03_SecureScreen_SCItem",
+    "itemName": "shld_godi_s03_securescreen_scitem",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "c8b42a1b-2000-4d7e-8888-208480c739b6",
+    "name": "SecureShield",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s02_secureshield_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Get military-grade protection for your ship with the SecureShield from Gorgon Defender Industries. Their cutting edge emitter tech allows for superior shield absorption across the spectrum of damage types.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S02_SecureShield_SCItem",
+    "itemName": "shld_godi_s02_secureshield_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "d8c15fce-d188-4ce4-b303-196bc733b5d7",
+    "name": "Sheut",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_asas_s02_sheut_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Keep your shield's heat from giving you away by using a Sheut. Another outstanding stealth shield generator from Ascension Astro.",
+    "manufacturer": {
+      "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf",
+      "code": "ASAS",
+      "name": "Ascension Astro"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_ASAS_S02_Sheut_SCItem",
+    "itemName": "shld_asas_s02_sheut_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "ecc8d200-548c-4de0-a60e-d1e316515170",
+    "name": "Shimmer",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_asas_s01_shimmer_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Ascension Astro is known for one thing - quality stealth components. Their Shimmer shield generator was built not only to help avoid detection, but also provide protection when needed most.",
+    "manufacturer": {
+      "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf",
+      "code": "ASAS",
+      "name": "Ascension Astro"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_ASAS_S01_Shimmer_SCItem",
+    "itemName": "shld_asas_s01_shimmer_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "b097ed3e-ee5e-4f18-ae79-dcf49687e27d",
+    "name": "Shroud",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_asas_s02_shroud_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The Shroud shield generator from Ascension Astro provides a layer of protection for your vessel while still helping you maintain emission levels to provide a lower signature.",
+    "manufacturer": {
+      "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf",
+      "code": "ASAS",
+      "name": "Ascension Astro"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_ASAS_S02_Shroud_SCItem",
+    "itemName": "shld_asas_s02_shroud_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "b1454c7b-859d-4e78-9429-e05391242ca7",
+    "name": "Steward",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s01_steward_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The Steward is Basilisk's entry-level industrial shield generator. Its reinforced housing adds an extra level of durability to an already robust system, guaranteeing that your shield will be projecting even in the harshest conditions.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S01_Steward_SCItem",
+    "itemName": "shld_basl_s01_steward_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "3a2e37f0-dc95-4082-b74d-fe968ed64eb3",
+    "name": "Stronghold",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s03_stronghold_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The Stronghold shield generator uses patented hull plating techniques to reinforce the generator's body to make it one of the sturdiest on the market. That means the shield and component are both built to last.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S03_Stronghold_SCItem",
+    "itemName": "shld_basl_s03_stronghold_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "39e7e5bf-27ba-4e45-914f-3fcc79a8886c",
+    "name": "Sukoran",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_banu_s02_placeholder_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Good design always survives with the Banu. The Sukoran shield generator updates Tevarin technology in a number of interesting ways. Its efficient design draws less power, while still effectively producing a robust shield capable of absorbing most ballistic and energy attacks until it's fully depleted. However, this greater efficiency comes with a price as the Sukoran's slower regen rate may temporarily render the shield offline.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BANU_S02_Placeholder_SCItem",
+    "itemName": "shld_banu_s02_placeholder_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "f8d44a06-9b5e-49c1-a578-8e45386c2539",
+    "name": "Suldrath",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_banu_s01_placeholder_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Classic Tevarin tech melds with modern design for the Suldrath shield generator. The Banu beautifully blend the best parts of historic Tevarin shield tech with contemporary upgrades and conveniences expected of this component generation. The result is an effective and unique xeno-crafted shield ready to shroud your ship and protect you from whatever dangers come your way.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BANU_S01_Placeholder_SCItem",
+    "itemName": "shld_banu_s01_placeholder_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "925ec9df-cd0d-4c40-a5ad-6d22bdbfdeaa",
+    "name": "SureStop",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_godi_s03_surestop_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Gorgon's SureStop shield generator was initially developed for military applications, aiming for a middle-of-the-road alternative for circumstances that are anything but. Featuring new Envelop projection technology, the SureStop emphasizes performance and dependability over lower signature.",
+    "manufacturer": {
+      "uuid": "57bfcf3d-13f6-4c2c-b7c7-6bf8eacb8a24",
+      "code": "GODI",
+      "name": "Gorgon Defender Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_GODI_S03_SureStop_SCItem",
+    "itemName": "shld_godi_s03_surestop_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "d0669062-2e64-41d4-beb2-d510588ca593",
+    "name": "Targa",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_yorm_s01_targa_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Based on Gotlieb Yorm's original design, the Targa is a light, high performance, competition-grade generator that revolutionized racing.",
+    "manufacturer": {
+      "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d",
+      "code": "YORM",
+      "name": "Yorm"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_YORM_S01_Targa_SCItem",
+    "itemName": "shld_yorm_s01_targa_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "33c31f29-03e7-4a23-a26c-5d625d48c1bc",
+    "name": "Trenta",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_yorm_s02_trenta_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "An ideal choice for racers looking for a shield generator that provides above average shield performance and durability. As a bonus, the Trenta's casing is constructed out of a magnesium infused alloy which makes the component both sturdy yet lightweight.",
+    "manufacturer": {
+      "uuid": "435366d8-8b47-4cbc-b0cf-688a95a0847d",
+      "code": "YORM",
+      "name": "Yorm"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_YORM_S02_Trenta_SCItem",
+    "itemName": "shld_yorm_s02_trenta_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "6bec0a0a-9214-448c-96ea-272fc9302a27",
+    "name": "Umbra",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_asas_s02_umbra_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Slip through the darkness of space like a phantom with the Umbra stealth shield generator. Best when used in conjunction with other low signature components from Ascension Astro.",
+    "manufacturer": {
+      "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf",
+      "code": "ASAS",
+      "name": "Ascension Astro"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_ASAS_S02_Umbra_SCItem",
+    "itemName": "shld_asas_s02_umbra_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "32e241cf-130e-4b00-8752-0da67e98a40f",
+    "name": "Veil",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_asas_s01_veil_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "An advanced cooling system significantly reduces the heat produced by the Veil stealth shield generator. No other component in its class even comes close to rivaling its heat suppression technology.",
+    "manufacturer": {
+      "uuid": "abca0ae0-a819-4aeb-a1a7-f8f1d7e277cf",
+      "code": "ASAS",
+      "name": "Ascension Astro"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_ASAS_S01_Veil_SCItem",
+    "itemName": "shld_asas_s01_veil_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "6be9c02c-ff32-483f-a6f8-d984dcb97c40",
+    "name": "WEB",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_seco_s01_web_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "Tried, tested, and refined for centuries, the WEB shield generator balances sleek design with stellar performance to keep your ship safe under a wide variety of circumstances.",
+    "manufacturer": {
+      "uuid": "f91beb30-915c-42f6-9b1f-f5bd74633fd6",
+      "code": "SECO",
+      "name": "Seal Corporation"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_SECO_S01_WEB_SCItem",
+    "itemName": "shld_seco_s01_web_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "2a0bcc2c-769a-4689-a9bc-dde5516c6d1b",
+    "name": "Ward",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "shld_basl_s03_ward_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981"
+      }
+    ],
+    "type": "Shield",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Shield",
+    "description": "The Ward is Basilisk's basic industrial-grade shield generator for large ships. It provides decent performance and durability while also keeping its signature respectable.",
+    "manufacturer": {
+      "uuid": "2948496b-45d2-41f8-bdff-97587f1e6981",
+      "code": "BASL",
+      "name": "Basilisk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "SHLD_BASL_S03_Ward_SCItem",
+    "itemName": "shld_basl_s03_ward_scitem",
+    "size": 3,
+    "grade": 4
+  }
+]

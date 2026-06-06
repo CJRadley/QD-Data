@@ -1,0 +1,74 @@
+[
+  {
+    "uuid": "34364d4d-98df-4c9a-91a7-b60d04eb6420",
+    "name": "Liquor Cabinet",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_liquorcabinet.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Interaction",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Interaction",
+    "description": "(PH) Liquor Cabinet Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_LiquorCabinet",
+    "itemName": "flair_liquorcabinet",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "afc5ec24-4aa5-485e-b1e1-1565d4ccc7e8",
+    "name": "UEE Towel",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_towel_42.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Interaction",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Interaction",
+    "description": "(PH) S42 Towel Rod",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Towel_42",
+    "itemName": "flair_towel_42",
+    "size": 2,
+    "grade": 1
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "uuid": "98e0e5ac-3a76-4f3f-be2f-7fabf65a8826",
+    "name": "Abrade Scraper Module",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "salvage_modifier_scraper_medium.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageModifier",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Modifier",
+    "description": "It's easy to see why the Abrade from Greycat Industrial is one of the most used scraper module in the 'verse. Its design delivers both a sizable area of effect and respectable extraction rate, creating a reliable beam that can scrape hulls quickly and efficiently.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "salvageMount"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 510,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Salvage_Modifier_Scraper_Medium",
+    "itemName": "salvage_modifier_scraper_medium",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "089f7dc6-8ff1-415b-832d-7a96b92afdfc",
+    "name": "Cinch Scraper Module",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "salvage_modifier_scraper_salvation_medium.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageModifier",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Modifier",
+    "description": "The Cinch is a precision scraper module that produces a small, focused beam perfect for extracting resources from every nook and cranny on a hull. While the beam's relatively small size requires more time to remove Recycled Material Composite (RMC), its excellent extraction rate will make the added effort worth it.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "salvageMount"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 510,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Salvage_Modifier_Scraper_Salvation_Medium",
+    "itemName": "salvage_modifier_scraper_salvation_medium",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1743f1e2-0558-45f6-bc80-d604daf97123",
+    "name": "Cinch Scraper Module",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "salvage_modifier_scraper_salvation_small.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageModifier",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Modifier",
+    "description": "The Cinch is a precision scraper module that produces a small, focused beam perfect for extracting resources from every nook and cranny on a hull. While the beam's relatively small size requires more time to remove Recycled Material Composite (RMC), its excellent extraction rate will make the added effort worth it.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "salvageMount"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 510,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Salvage_Modifier_Scraper_Salvation_Small",
+    "itemName": "salvage_modifier_scraper_salvation_small",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "81d7c828-42b2-46e8-b2e3-6798bdc32c23",
+    "name": "Cinch Scraper Module",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "salvage_modifier_scraper_small.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageModifier",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Modifier",
+    "description": "The Cinch is a precision scraper module that produces a small, focused beam perfect for extracting resources from every nook and cranny on a hull. While the beam's relatively small size requires more time to remove Recycled Material Composite (RMC), its excellent extraction rate will make the added effort worth it.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "salvageMount"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 510,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Salvage_Modifier_Scraper_Small",
+    "itemName": "salvage_modifier_scraper_small",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "cdcddccb-247c-4fcb-ab5b-915822159c87",
+    "name": "ReadyGrip Tractor Module",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "salvage_modifier_tractor_small.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "SalvageModifier",
+    "subType": "SalvageModifier_TractorBeam",
+    "classification": "Ship.Salvage.Modifier",
+    "description": "The Ready Grip Tractor Module compresses the dependability and power of Greycat's signature tractor beam technology into a smaller sub-component that can be attached to a salvaging laser head.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "salvageMount"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 510,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Salvage_Modifier_Tractor_Small",
+    "itemName": "salvage_modifier_tractor_small",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9dd4d8a5-49ab-493f-93cb-0536050cd9b4",
+    "name": "Trawler Scraper Module",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "salvage_modifier_scraper_large.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageModifier",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Modifier",
+    "description": "Scrape more of a hull in one pass with the Trawler scraper module. While the area of effect is larger than other modules, it is less efficient due to intense heat generating more burn off. Making the Trawler the ideal module to use when a job necessitates speed over efficiency.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "salvageMount"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 510,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Salvage_Modifier_Scraper_Large",
+    "itemName": "salvage_modifier_scraper_large",
+    "size": 1,
+    "grade": 1
+  }
+]

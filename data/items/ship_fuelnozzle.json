@@ -1,0 +1,235 @@
+[
+  {
+    "uuid": "7f66aad7-5f59-45a6-9925-fc23a0c9f3d1",
+    "name": "Harkin",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "nozzle_fuelgiver_grin_nozzleverysecure.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "DockingCollar",
+    "subType": "UNDEFINED",
+    "classification": "Ship.FuelNozzle",
+    "description": "By maintaining a higher working pressure, the Harkin fuel nozzle from Greycat not only boasts a secure build, but allows the attached storage to hold additional fuel albeit at a slower overall transfer speed.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "MISC_Starfarer_Base"
+    ],
+    "ports": [
+      {
+        "name": "itemport_vehicle_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 8,
+        "minSize": 0,
+        "maxSize": 8,
+        "uneditable": false
+      },
+      {
+        "name": "itemport_camera_test",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 41.0744,
+        "SCUConverted": 41074432,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Nozzle_FuelGiver_GRIN_NozzleVerySecure",
+    "itemName": "nozzle_fuelgiver_grin_nozzleverysecure",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "b46eae55-2ed3-4008-9635-8fe26a1a3a4c",
+    "name": "Norfield",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "nozzle_fuelgiver_grin_nozzlefast.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "DockingCollar",
+    "subType": "UNDEFINED",
+    "classification": "Ship.FuelNozzle",
+    "description": "Allowing for a greatly increased overall flow rate, the Norfield fuel nozzle from Greycat prioritizes the fast and efficient transfer of fuel while only sacrificing some pod storage capacity.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "MISC_Starfarer_Base"
+    ],
+    "ports": [
+      {
+        "name": "itemport_vehicle_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 8,
+        "minSize": 0,
+        "maxSize": 8,
+        "uneditable": false
+      },
+      {
+        "name": "itemport_camera_test",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 41.0744,
+        "SCUConverted": 41074432,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Nozzle_FuelGiver_GRIN_NozzleFast",
+    "itemName": "nozzle_fuelgiver_grin_nozzlefast",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "67abb173-723f-40bd-a88d-76dc72805d85",
+    "name": "RN-7s",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "nozzle_fuelgiver_misc_starlite_nozzlestandard.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a"
+      }
+    ],
+    "type": "DockingCollar",
+    "subType": "UNDEFINED",
+    "classification": "Ship.FuelNozzle",
+    "description": "The nozzle of choice for the acclaimed MISC Starfarer, the RN-7s was designed to be a flexible fuel transfer option suited for a variety of situations.",
+    "manufacturer": {
+      "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a",
+      "code": "MIS",
+      "name": "Musashi Industrial & Starflight Concern"
+    },
+    "ports": [
+      {
+        "name": "itemport_vehicle_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 8,
+        "minSize": 0,
+        "maxSize": 8,
+        "uneditable": false
+      },
+      {
+        "name": "itemport_camera_test",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "itemport_nozzle",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 41.0744,
+        "SCUConverted": 41074432,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Nozzle_FuelGiver_MISC_Starlite_NozzleStandard",
+    "itemName": "nozzle_fuelgiver_misc_starlite_nozzlestandard",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "8b1915bf-22ce-473d-9c1d-727423d59c0e",
+    "name": "RN-7s",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "nozzle_fuelgiver_misc_nozzlestandard.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a"
+      }
+    ],
+    "type": "DockingCollar",
+    "subType": "UNDEFINED",
+    "classification": "Ship.FuelNozzle",
+    "description": "The nozzle of choice for the acclaimed MISC Starfarer, the RN-7s was designed to be a flexible fuel transfer option suited for a variety of situations.",
+    "manufacturer": {
+      "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a",
+      "code": "MIS",
+      "name": "Musashi Industrial & Starflight Concern"
+    },
+    "tags": [
+      "MISC_Starfarer_Base"
+    ],
+    "ports": [
+      {
+        "name": "itemport_vehicle_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 8,
+        "minSize": 0,
+        "maxSize": 8,
+        "uneditable": false
+      },
+      {
+        "name": "itemport_camera_test",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 41.0744,
+        "SCUConverted": 41074432,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Nozzle_FuelGiver_MISC_NozzleStandard",
+    "itemName": "nozzle_fuelgiver_misc_nozzlestandard",
+    "size": 2,
+    "grade": 1
+  }
+]

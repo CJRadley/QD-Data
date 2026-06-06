@@ -1,0 +1,2043 @@
+[
+  {
+    "uuid": "005126e9-6067-4f05-9933-ad6a0cc28fd0",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s03_aegs_retaliator_rear.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "flightReady",
+      "$Retaliator_BombRack_Rear"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_03_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_04_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_05_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_06_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_07_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_08_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_09_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_10_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_11_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_12_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_13_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_14_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_15_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_16_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_17_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_18_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_19_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_20_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_21_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_22_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_23_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_24_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_25_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_26_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_27_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_28_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_29_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_30_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_31_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_32_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_33_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_34_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_35_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_36_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_37_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_38_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_39_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_40_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_41_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_42_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_43_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_44_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_45_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_46_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_47_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_48_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 120,
+        "SCUConverted": 120000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S03_AEGS_Retaliator_Rear",
+    "itemName": "bmbrck_s03_aegs_retaliator_rear",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "3c4d48e6-49dd-4b1a-b9fe-b10c9ced8f65",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s03_aegs_retaliator_front.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "flightReady",
+      "$Retaliator_BombRack_Front"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_03_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_04_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_05_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_06_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_07_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_08_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_09_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_10_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_11_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_12_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_13_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_14_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_15_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_16_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_17_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_18_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_19_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_20_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_21_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_22_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_23_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_24_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_25_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_26_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_27_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_28_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_29_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_30_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_31_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_32_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_33_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_34_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_35_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_36_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_37_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_38_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_39_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_40_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_41_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_42_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_43_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_44_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_45_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_46_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_47_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_48_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_49_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_50_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_51_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_52_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_53_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_54_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_55_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_56_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_57_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_58_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_59_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_60_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_61_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_62_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_63_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_64_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 120,
+        "SCUConverted": 120000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S03_AEGS_Retaliator_Front",
+    "itemName": "bmbrck_s03_aegs_retaliator_front",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "627a12eb-3be1-4e2e-8008-cbe502d52b8c",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s05_aegs_retaliator_rear.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "flightReady",
+      "$Retaliator_BombRack_Rear"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_03_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_04_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_05_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_06_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_07_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_08_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 120,
+        "SCUConverted": 120000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S05_AEGS_Retaliator_Rear",
+    "itemName": "bmbrck_s05_aegs_retaliator_rear",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "99835689-e405-4e03-9e1d-d460c1c377c7",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s03_aegs_eclipse.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "manufacturer": {
+      "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7",
+      "code": "ANVL",
+      "name": "Anvil Aerospace"
+    },
+    "tags": [
+      "flightReady",
+      "Eclipse_BombRack"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_03_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_04_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_05_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_06_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_07_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_08_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_09_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_10_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_11_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_12_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_13_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_14_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_15_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_16_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_17_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_18_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_19_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_20_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 120,
+        "SCUConverted": 120000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S03_AEGS_Eclipse",
+    "itemName": "bmbrck_s03_aegs_eclipse",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "a1a64d9f-3d18-4dcb-b0a1-a5c424ff7475",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s10_aegs_eclipse.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "manufacturer": {
+      "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7",
+      "code": "ANVL",
+      "name": "Anvil Aerospace"
+    },
+    "tags": [
+      "flightReady",
+      "Eclipse_BombRack"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 10,
+        "minSize": 10,
+        "maxSize": 10,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 120,
+        "SCUConverted": 120000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S10_AEGS_Eclipse",
+    "itemName": "bmbrck_s10_aegs_eclipse",
+    "size": 10,
+    "grade": 1
+  },
+  {
+    "uuid": "a59e4b9a-66d1-43f2-bbb1-4eb50c9bf489",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s03_anvl_gladiator.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "manufacturer": {
+      "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7",
+      "code": "ANVL",
+      "name": "Anvil Aerospace"
+    },
+    "tags": [
+      "flightReady",
+      "Gladiator_BombRack"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_03_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_04_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_05_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_06_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_07_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_08_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_09_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_10_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_11_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      },
+      {
+        "name": "missile_12_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 4.2,
+        "SCUConverted": 4200000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S03_ANVL_Gladiator",
+    "itemName": "bmbrck_s03_anvl_gladiator",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "e14daa17-8663-4e8f-8a5b-983b2530b1c6",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s05_aegs_eclipse.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "manufacturer": {
+      "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7",
+      "code": "ANVL",
+      "name": "Anvil Aerospace"
+    },
+    "tags": [
+      "flightReady",
+      "Eclipse_BombRack"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_03_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_04_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 120,
+        "SCUConverted": 120000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S05_AEGS_Eclipse",
+    "itemName": "bmbrck_s05_aegs_eclipse",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "ed3435e9-8caf-44d6-a327-051e61c88d64",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s05_anvl_gladiator.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "manufacturer": {
+      "uuid": "b922abdb-0634-4358-9eee-60118f3cf3a7",
+      "code": "ANVL",
+      "name": "Anvil Aerospace"
+    },
+    "tags": [
+      "flightReady",
+      "Gladiator_BombRack"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 4.2,
+        "SCUConverted": 4200000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S05_ANVL_Gladiator",
+    "itemName": "bmbrck_s05_anvl_gladiator",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "f9538502-dd71-48f7-8ee7-fa7f4492c7bf",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s05_aegs_retaliator_front.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "flightReady",
+      "$Retaliator_BombRack_Front"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_03_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_04_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_05_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_06_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_07_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_08_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 120,
+        "SCUConverted": 120000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S05_AEGS_Retaliator_Front",
+    "itemName": "bmbrck_s05_aegs_retaliator_front",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "c9686715-884f-456a-afbe-054107c8c54a",
+    "name": "CST-313 \"Castillo\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_s03_behr_single_s03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "description": "Designed to fit a wide variety of ships, the CST-313 \"Castillo\" bomb rack is able to store a single S3 bomb and makes for a good alternative on ships that can support a S3 missile rack.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_S03_BEHR_Single_S03",
+    "itemName": "bmbrck_s03_behr_single_s03",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "4394a178-7e74-4943-9538-2139f65839fd",
+    "name": "MSD-313 Missile Rack",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_crus_starl_left.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "description": "Behring's MSD-313 \"Marsden\" is a complete ordnance storage and deployment system that can be mounted on any compatible size 3 hardpoint for the reliable and effective launch of one S3 missile.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "flightReady",
+      "$Starlifter_A2_Bomb_Rack_Left"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 10,
+        "minSize": 10,
+        "maxSize": 10,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 10,
+        "minSize": 10,
+        "maxSize": 10,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_CRUS_STARL_Left",
+    "itemName": "bmbrck_crus_starl_left",
+    "size": 10,
+    "grade": 1
+  },
+  {
+    "uuid": "549964bb-a674-41ba-86d5-55a6d3c25931",
+    "name": "MSD-313 Missile Rack",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "mrck_s03_temp_bomb.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "description": "Behring's MSD-313 \"Marsden\" is a complete ordnance storage and deployment system that can be mounted on any compatible size 3 hardpoint for the reliable and effective launch of one S3 missile.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Missile Slot 1",
+        "size": 10,
+        "minSize": 1,
+        "maxSize": 10,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MRCK_S03_TEMP_BOMB",
+    "itemName": "mrck_s03_temp_bomb",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "7a8d5207-e203-4bbc-8cec-6956b4129a7e",
+    "name": "MSD-313 Missile Rack",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_crus_spirit_a1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "description": "Behring's MSD-313 \"Marsden\" is a complete ordnance storage and deployment system that can be mounted on any compatible size 3 hardpoint for the reliable and effective launch of one S3 missile.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "flightReady",
+      "$Spirit_Bomb_Rack"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_03_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_04_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_05_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_06_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_07_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_08_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_09_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      },
+      {
+        "name": "missile_10_attach",
+        "displayName": "Bomb Slot",
+        "size": 5,
+        "minSize": 5,
+        "maxSize": 5,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_CRUS_Spirit_A1",
+    "itemName": "bmbrck_crus_spirit_a1",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "8352da44-4b63-4a4b-8397-734dfb11698b",
+    "name": "MSD-313 Missile Rack",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "bmbrck_crus_starl_right.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "BombLauncher",
+    "subType": "BombRack",
+    "classification": "Ship.BombRack",
+    "description": "Behring's MSD-313 \"Marsden\" is a complete ordnance storage and deployment system that can be mounted on any compatible size 3 hardpoint for the reliable and effective launch of one S3 missile.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "flightReady",
+      "$Starlifter_A2_Bomb_Rack_Right"
+    ],
+    "ports": [
+      {
+        "name": "missile_01_attach",
+        "displayName": "Bomb Slot",
+        "size": 10,
+        "minSize": 10,
+        "maxSize": 10,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02_attach",
+        "displayName": "Bomb Slot",
+        "size": 10,
+        "minSize": 10,
+        "maxSize": 10,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "BMBRCK_CRUS_STARL_Right",
+    "itemName": "bmbrck_crus_starl_right",
+    "size": 10,
+    "grade": 1
+  }
+]

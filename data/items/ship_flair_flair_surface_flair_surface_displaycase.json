@@ -1,0 +1,1395 @@
+[
+  {
+    "uuid": "36643992-12b6-4108-a89c-1e99ef801d57",
+    "name": "350r Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_350r.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: 350r Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_350r",
+    "itemName": "flair_model_350r",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "521f2b0a-b799-43a9-a5de-41f1aa04d89c",
+    "name": "Altrucia Lacus (Revenant Tree) Plant",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_dead_tree.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "SpacePlant"
+    ],
+    "ports": [
+      {
+        "name": "$IP_plant",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Dead_Tree",
+    "itemName": "flair_dead_tree",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "acb522a3-6104-402f-ad4e-8053cca4619d",
+    "name": "Aurora ES Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_auroraln.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Aurora ES Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_AuroraLN",
+    "itemName": "flair_model_auroraln",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "3be4c0cb-67a6-4e96-85cb-0508bd0cfb86",
+    "name": "Aurora Model \"Gold\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_aurora_gold.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Gold Aurora Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel",
+      "GoldReferral"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Aurora_Gold",
+    "itemName": "flair_model_aurora_gold",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "4fdc198e-6a53-4478-ae49-0506855b483d",
+    "name": "Avenger Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_aegis_avenger.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Aegis Avenger Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Aegis_Avenger",
+    "itemName": "flair_model_aegis_avenger",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "5f0ab3dc-91c6-4428-879b-b460f5bdaa6e",
+    "name": "Avenger Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_avenger_gold.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Aegis Avenger Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel",
+      "GoldReferral"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Avenger_Gold",
+    "itemName": "flair_model_avenger_gold",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "aaa63a4b-32ea-48b6-89aa-ed4e682793a9",
+    "name": "Caterpillar Model \"2949 Best in Show\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_caterpillar_bis_2019.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "This Caterpillar model celebrates the venerated hauler being voted Best in Show at the 2949 Intergalactic Aerospace Expo. Now your hangar can display this highly detailed scale replica of the popular mercantile vessel adorned with the 2949 IAE logo and accompanying pink accent line across the top of the ship.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Caterpillar_BIS_2019",
+    "itemName": "flair_model_caterpillar_bis_2019",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "d2c4d4b2-5d1a-4d03-a3ac-ebf70f60c55d",
+    "name": "Centennial Bloom Plant",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_xian_plant.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "SpacePlant"
+    ],
+    "ports": [
+      {
+        "name": "$IP_plant",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Xian_Plant",
+    "itemName": "flair_xian_plant",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "32b92e51-bd05-4fb2-833f-0fb93491e82b",
+    "name": "Cereus Rubra (Kavische) Plant",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_space_cactus.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "SpacePlant"
+    ],
+    "ports": [
+      {
+        "name": "$IP_plant",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Space_Cactus",
+    "itemName": "flair_space_cactus",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "142ee4a3-ab0e-4447-9c4e-e9fe32f1020d",
+    "name": "CitizenCon 2018 Knife Display",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_weapon_knife_citizencon2018.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) CitizenCon 2018 Knife Display Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Weapon_Knife_CitizenCon2018",
+    "itemName": "flair_weapon_knife_citizencon2018",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b3c7731e-8971-4ff9-86d3-014270802d95",
+    "name": "Conner\u2019s Beard Moss Plant",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_moss_head.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "SpacePlant"
+    ],
+    "ports": [
+      {
+        "name": "$IP_plant",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Moss_Head",
+    "itemName": "flair_moss_head",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3296de72-9024-4522-a4f7-38f16dd6b6fe",
+    "name": "Constellation Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_constellation.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Constellation Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Constellation",
+    "itemName": "flair_model_constellation",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "1a483876-2227-4ac5-8635-42d38cca434d",
+    "name": "Constellation Model \"Gold\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_constellation_gold.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Gold Constellation Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel",
+      "GoldReferral"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Constellation_Gold",
+    "itemName": "flair_model_constellation_gold",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "1b68fedd-b0e8-4ae6-a2eb-9a71b1cf5845",
+    "name": "Freelancer Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_freelancer.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Freelancer Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Freelancer",
+    "itemName": "flair_model_freelancer",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "0fbc6d72-c870-4cfc-ba1a-dae1b1d26bef",
+    "name": "Freelancer Model \"Gold\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_freelancer_gold.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Gold Freelancer Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel",
+      "GoldReferral"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Freelancer_Gold",
+    "itemName": "flair_model_freelancer_gold",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "653f1f14-10fa-49f2-876b-8a3e7f1005fc",
+    "name": "Gladius Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_aegis_gladius.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Aegis Gladius Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Aegis_Gladius",
+    "itemName": "flair_model_aegis_gladius",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "e0451bb3-d171-43e9-b96e-b047d7b89bb0",
+    "name": "Herald Model \"Gold\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_herald_gold.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Gold Herald Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel",
+      "GoldReferral"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Herald_Gold",
+    "itemName": "flair_model_herald_gold",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "1d4d4ca9-454f-46ae-b3a7-d52a85f3c68d",
+    "name": "Hornet F7C-R Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_hornet_f7c-r.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Hornet F7C-R Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Hornet_F7C-R",
+    "itemName": "flair_model_hornet_f7c-r",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "ae28ede8-ddc5-4d26-8148-32d7247b2416",
+    "name": "Hornet Model \"Gold\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_hornet_gold.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Gold Hornet Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel",
+      "GoldReferral"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Hornet_Gold",
+    "itemName": "flair_model_hornet_gold",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "b5228f8a-dcf7-46c1-b4fe-6c308bba95c7",
+    "name": "Khartu-al Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_khartu-al.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Khartu-al Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Khartu-Al",
+    "itemName": "flair_model_khartu-al",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "2e7deda8-d30e-4b9f-9027-c073fac9d916",
+    "name": "M50 Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_m50.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: M50 Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_M50",
+    "itemName": "flair_model_m50",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "30085b6c-ce1e-4a85-9833-fce74914133d",
+    "name": "Mustang Alpha Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_mustang_alpha.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Mustang Alpha Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Mustang_Alpha",
+    "itemName": "flair_model_mustang_alpha",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "d81d4b27-d077-462d-bd8d-24fe5ca4d9ca",
+    "name": "Mustang Beta Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_mustang_beta.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Mustang Beta Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Mustang_Beta",
+    "itemName": "flair_model_mustang_beta",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "389ec43e-3ef9-42e7-bdbc-33dcf7a10b85",
+    "name": "Mustang Delta Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_mustang_delta.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Mustang Delta Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Mustang_Delta",
+    "itemName": "flair_model_mustang_delta",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "e1cef684-a786-4782-97e7-9bcfb0e847b0",
+    "name": "Mustang Gamma Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_mustang_gamma.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model Mustang Gamma Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Mustang_Gamma",
+    "itemName": "flair_model_mustang_gamma",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "503de749-36bf-4d79-a161-f83b748a2f2b",
+    "name": "Ophelia Vine Plant",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_glowing_vine.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "SpacePlant"
+    ],
+    "ports": [
+      {
+        "name": "$IP_plant",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Glowing_Vine",
+    "itemName": "flair_glowing_vine",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8e77037b-078f-4e0d-a84e-c2dd195b9871",
+    "name": "Pleurotus Cornusymphonia (Opera Mushroom) Plant",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_space_mushroom.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "Created by a team of genetic researchers at the University of Rhetor, the opera mushroom is unique in the fungus genus for the various audible tones that it produces. The hollow central chamber of the cap acts as a reverberation chamber amplifying the sounds caused by it's unique cell structure stretching and compressing as water moves through its mycelium.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "SpacePlant"
+    ],
+    "ports": [
+      {
+        "name": "$IP_plant",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Space_Mushroom",
+    "itemName": "flair_space_mushroom",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5101d82d-f89d-4f67-9231-76037b6eef81",
+    "name": "Reliant Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_reliant.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Reliant Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Reliant",
+    "itemName": "flair_model_reliant",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "9dd3fc05-1870-43fd-a413-6d4b1d4d5f71",
+    "name": "Sabre Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_sabre.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Sabre Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Sabre",
+    "itemName": "flair_model_sabre",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "864fc590-3aa8-48fa-81e5-16ebef1d7dde",
+    "name": "Starfarer Model",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_starfarer.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Model: Starfarer Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Starfarer",
+    "itemName": "flair_model_starfarer",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "849873ac-6506-4783-8238-2ac0136532ad",
+    "name": "Tumbril Nova Model \"Badland\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_tmbl_nova_dsrt.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Description for Model: Tumbril Nova Badlands",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Tmbl_Nova_Dsrt",
+    "itemName": "flair_model_tmbl_nova_dsrt",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "3b2fab51-19ed-4d7c-b9bf-c088d73994d9",
+    "name": "Tumbril Nova Model \"Snowblind\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_tmbl_nova_snow.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Description for Model: Tumbril Nova Snowblind",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Tmbl_Nova_Snow",
+    "itemName": "flair_model_tmbl_nova_snow",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "d0528baa-faa1-43da-972f-acd9046e46a2",
+    "name": "Tumbril Nova Model \"UEE Army\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_tmbl_nova_green.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "description": "(PH) Description for Model: Tumbril Nova UEE Army",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Tmbl_Nova_Green",
+    "itemName": "flair_model_tmbl_nova_green",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "219e6d47-9a2d-49a1-ba5f-d49496875215",
+    "name": "Tuserac Plena (Emperor Blossom) Plant",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_space_flower.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_DisplayCase",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_DisplayCase",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "SpacePlant"
+    ],
+    "ports": [
+      {
+        "name": "$IP_plant",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Space_Flower",
+    "itemName": "flair_space_flower",
+    "size": 1,
+    "grade": 1
+  }
+]

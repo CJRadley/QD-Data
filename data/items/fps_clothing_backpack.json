@@ -1,0 +1,44 @@
+[
+  {
+    "uuid": "a03c4c8e-e555-448a-a916-53c3af014635",
+    "name": "ThermoWeave Breathing Apparatus",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_refinery_backpack_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "Char_Clothing_Backpack",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Clothing.Backpack",
+    "description": "The ThermoWeave breathing apparatus integrates with the hood to ensure a constant flow of breathable oxygen regardless of air quality conditions.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "backpack",
+      "Set_01",
+      "Color_01",
+      "SM_RestrictedArm"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.089,
+        "SCUConverted": 89000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_refinery_backpack_01_01_01",
+    "itemName": "grin_refinery_backpack_01_01_01",
+    "size": 1,
+    "grade": 1
+  }
+]

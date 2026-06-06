@@ -1,0 +1,921 @@
+[
+  {
+    "uuid": "ace7d6e1-63d3-484a-a707-a88f240d40e5",
+    "name": "Argos IX-G Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s03_cs_fski_arrester.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "The Talon Argos strike torpedo features a classic, straightforward design that relies on exacting manufacturing standards and a classic cross section targeting system. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 1,
+        "SCUConverted": 1000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S03_CS_FSKI_Arrester",
+    "itemName": "gmisl_s03_cs_fski_arrester",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "e7676087-425d-453e-932c-aaae73932dfd",
+    "name": "Argos IX-G Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s09_cs_taln_argos.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "The Talon Argos strike torpedo features a classic, straightforward design that relies on exacting manufacturing standards and a classic cross section targeting system. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S09_CS_TALN_Argos",
+    "itemName": "gmisl_s09_cs_taln_argos",
+    "size": 9,
+    "grade": 1
+  },
+  {
+    "uuid": "8814fe40-39c1-43c0-8ad4-5bad1c2a2c5c",
+    "name": "Assailant IV-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s04_cs_taln_assailant.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "The Assailant missile from Talon is a perfect weapon solution for precision strikes against motivated opponents. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0625,
+        "SCUConverted": 62500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S04_CS_TALN_Assailant",
+    "itemName": "gmisl_s04_cs_taln_assailant",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "5bf375c8-d4b8-4bb1-91e7-b6350fea4ad9",
+    "name": "Dominator II-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s02_em_taln_dominator.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Designed to track an opponent's electromagnetic signature, the Dominator strike missile is a precision ordnance package designed to establish tactical battlefield dominance. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S02_EM_TALN_Dominator",
+    "itemName": "gmisl_s02_em_taln_dominator",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "8cad8989-85f5-4a86-b074-9cbc516afb44",
+    "name": "Hellion VII-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s07_ir_taln_hellion.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Carrying a sizable payload and an advanced heat-seeking sensor suite, the Hellion missile from Talon can be effective against aggressors of all sizes. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1094,
+        "SCUConverted": 109375,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S07_IR_TALN_Hellion",
+    "itemName": "gmisl_s07_ir_taln_hellion",
+    "size": 7,
+    "grade": 1
+  },
+  {
+    "uuid": "7e12039d-f782-4d14-ac78-6a83ce8a0bf1",
+    "name": "Ignite II-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s02_ir_fski_ignite.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "The Ignite is Firestorm's premier brand of heat-seeking strike missile that is the definition of Fire and Forget. Simply let it fly and enjoy the show. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "FSKI",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S02_IR_FSKI_Ignite",
+    "itemName": "gmisl_s02_ir_fski_ignite",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "5af848a3-a8e4-487e-8e40-58dc012d97ad",
+    "name": "Marksman I-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s01_ir_behr_marksman.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Behring's Marksman series of proximity missiles has earned as much of a reputation for its ability to track a wide range of heat signatures as it has for its area-effect proximity damage. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0156,
+        "SCUConverted": 15625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S01_IR_BEHR_Marksman",
+    "itemName": "gmisl_s01_ir_behr_marksman",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4359f338-ee1c-47e3-8607-1613bb35dac5",
+    "name": "Pathfinder IV-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s04_ir_behr_pathfinder.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "The Pathfinder proximity missile has been a consistent member of Behring's already robust arsenal thanks to its tried and tested propulsion system and heat seeking guidance array. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0625,
+        "SCUConverted": 62500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S04_IR_BEHR_Pathfinder",
+    "itemName": "gmisl_s04_ir_behr_pathfinder",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "8c28d7a1-c09c-4718-aa5e-bb23821c04db",
+    "name": "Pioneer I-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s01_em_behr_pioneer.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Behring prides itself on dependability and the Pioneer is no exception. The updated Oracle EM tracking system has proven itself time and again in numerous consumer-testing reports against similarly classed proximity missiles. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0156,
+        "SCUConverted": 15625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S01_EM_BEHR_Pioneer",
+    "itemName": "gmisl_s01_em_behr_pioneer",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a5ea02e9-fb08-498e-9598-55224dfa4b9c",
+    "name": "Reaper V-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s05_em_taln_reaper.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "The Reaper strike torpedo features a favorable destructive yield-to-expense ratio and a proven Talon EM tracking suite. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0781,
+        "SCUConverted": 78125,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S05_EM_TALN_Reaper",
+    "itemName": "gmisl_s05_em_taln_reaper",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "e191151d-bb78-401d-8a3d-7b3406155245",
+    "name": "Scimitar V-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s05_em_taln_scimitar.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "The Scimitar missile tracks targets via their EM signature to deliver a devastating size five payload. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0781,
+        "SCUConverted": 78125,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S05_EM_TALN_Scimitar",
+    "itemName": "gmisl_s05_em_taln_scimitar",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "d2cd6b43-5787-41a2-a581-4817b7155b22",
+    "name": "Seeker IX-G Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s09_em_taln_seeker.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Talon's Seeker torpedo is a precision, EM-targeting torpedo capable of delivering a massive payload quickly and accurately. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S09_EM_TALN_Seeker",
+    "itemName": "gmisl_s09_em_taln_seeker",
+    "size": 9,
+    "grade": 1
+  },
+  {
+    "uuid": "dd3a17c3-cfac-49b4-990a-64ac2efa22e1",
+    "name": "Spark I-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s01_cs_fski_spark.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Those that believe size doesn't matter would do well to stay clear of the Firestorm Kinetics Spark. Using cross section targeting, this lightweight proximity missile packs a considerable punch. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "FSKI",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0156,
+        "SCUConverted": 15625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S01_CS_FSKI_Spark",
+    "itemName": "gmisl_s01_cs_fski_spark",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1928b138-e521-4cec-8791-183f6c6c93ec",
+    "name": "Stalker V-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s05_cs_taln_stalker.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "With dedicated cross section tracking, the Talon Stalker has endured over the years as a precision strike torpedo with maximum stopping power. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0781,
+        "SCUConverted": 78125,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S05_CS_TALN_Stalker",
+    "itemName": "gmisl_s05_cs_taln_stalker",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "e768a935-97f7-45fc-9201-79ba2c5802da",
+    "name": "StrikeForce II-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s02_cs_thcn_strikeforce.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "The StrikeForce is the latest culmination of Thermyte Concern's expansion into the missile industry, showcasing notable design and cross-section targeting improvements. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f",
+      "code": "THCN",
+      "name": "Thermyte Concern"
+    },
+    "tags": [
+      "THCN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S02_CS_THCN_StrikeForce",
+    "itemName": "gmisl_s02_cs_thcn_strikeforce",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "ff25aeea-8b13-4502-80c5-7f065ab9a313",
+    "name": "TaskForce I-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s01_em_thcn_taskforce.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Venturing into the weapons market, Thermyte Concern have pooled their extensive knowledge of demolition explosives to create the TaskForce. A lightweight EM tracking strike missile with a top-in-class propulsion system provides an efficient mixture of speed and firepower to establish battlefield dominance. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f",
+      "code": "THCN",
+      "name": "Thermyte Concern"
+    },
+    "tags": [
+      "THCN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0156,
+        "SCUConverted": 15625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S01_EM_THCN_TaskForce",
+    "itemName": "gmisl_s01_em_thcn_taskforce",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "609ef22a-dfa4-4695-93ec-80019ce2242a",
+    "name": "Tempest II-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s02_cs_fski_tempest.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "The Tempest was designed with nothing but annihilation in mind. Utilizing FireStorm Kinetics' targeting technology, this proximity missile locks onto a target's cross section to draw conflicts to a swift conclusion. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "FSKI",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S02_CS_FSKI_Tempest",
+    "itemName": "gmisl_s02_cs_fski_tempest",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "074f4cd7-67f3-4c33-83d9-45050205cfe0",
+    "name": "Thunderbolt III-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s03_em_fski_thunderbolt.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Thanks to the Firestorm Thunderbolt's agile frame and EM targeting system, this proximity missile is a solid choice for a wide variety of combat scenarios. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 1,
+        "SCUConverted": 1000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S03_EM_FSKI_Thunderbolt",
+    "itemName": "gmisl_s03_em_fski_thunderbolt",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "61c18fe9-bd26-4a92-a764-823746fb98c1",
+    "name": "Typhoon IX-G Torpedo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s09_ir_taln_typhoon.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Designed by Talon, the Typhoon heat seeking strike torpedo delivers a heavy payload sure to serve as a deterrent from any further hostile actions. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1406,
+        "SCUConverted": 140625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S09_IR_TALN_Typhoon",
+    "itemName": "gmisl_s09_ir_taln_typhoon",
+    "size": 9,
+    "grade": 1
+  },
+  {
+    "uuid": "c87e69f1-f860-431f-8739-78f938ce4be0",
+    "name": "Valkyrie V-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s05_ir_taln_valkyrie.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Talon's torpedo design team pulled out all the stops for their latest Valkyrie strike torpedo by creating a multitiered thrust solution with state of the art infrared tracking capabilities. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0781,
+        "SCUConverted": 78125,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S05_IR_TALN_Valkyrie",
+    "itemName": "gmisl_s05_ir_taln_valkyrie",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "69c9701d-53e2-4377-ac94-f65edfe4c63f",
+    "name": "Viper III-G Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "gmisl_s03_ir_novp_viper.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "67fd3077-ee8c-4a7c-8bad-91500b2a9509"
+      }
+    ],
+    "type": "Missile",
+    "subType": "GroundVehicleMissile",
+    "classification": "Ship.Missile.GroundVehicleMissile",
+    "description": "Nova has worked hard to insure that their infrared tracking Viper strike missile lives up to its name by delivering agile and lethal attacks against hostile targets. Note: This missile may only be launched by ground vehicles.",
+    "manufacturer": {
+      "uuid": "67fd3077-ee8c-4a7c-8bad-91500b2a9509",
+      "code": "NOVP",
+      "name": "Nova Pyrotechnica"
+    },
+    "tags": [
+      "NOVP",
+      "IR",
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "cluster1",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster2",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster3",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster4",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster5",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster6",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster7",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GMISL_S03_IR_NOVP_Viper",
+    "itemName": "gmisl_s03_ir_novp_viper",
+    "size": 3,
+    "grade": 1
+  }
+]

@@ -1,0 +1,353 @@
+[
+  {
+    "uuid": "679d7f26-7539-4414-976d-0c809ba89933",
+    "name": "Jericho",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "rpod_s1_hrst_6x_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ee8b7bb3-d420-435c-924f-561e67e64588"
+      }
+    ],
+    "type": "WeaponGun",
+    "subType": "Rocket",
+    "classification": "Ship.Weapon.Rocket",
+    "description": "The Jericho rocket pod from Hurston Dynamics is compatible with any size one hardpoint and capable of carrying six S1 rockets.",
+    "manufacturer": {
+      "uuid": "ee8b7bb3-d420-435c-924f-561e67e64588",
+      "code": "HRST",
+      "name": "Hurston Dynamics"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RPOD_S1_HRST_6x_S1",
+    "itemName": "rpod_s1_hrst_6x_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "06c3eecf-c6e5-4f63-91ab-158103f04e4a",
+    "name": "Jericho X",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "rpod_s2_hrst_12x_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ee8b7bb3-d420-435c-924f-561e67e64588"
+      }
+    ],
+    "type": "WeaponGun",
+    "subType": "Rocket",
+    "classification": "Ship.Weapon.Rocket",
+    "description": "The Jericho X rocket pod from Hurston Dynamics is compatible with any size two hardpoint and capable of carrying twelve S1 rockets.",
+    "manufacturer": {
+      "uuid": "ee8b7bb3-d420-435c-924f-561e67e64588",
+      "code": "HRST",
+      "name": "Hurston Dynamics"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RPOD_S2_HRST_12x_S1",
+    "itemName": "rpod_s2_hrst_12x_s1",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "4312c1a5-f575-4e06-9892-2c5270982e9e",
+    "name": "Jericho XL",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "rpod_s3_fski_9x_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "WeaponGun",
+    "subType": "Rocket",
+    "classification": "Ship.Weapon.Rocket",
+    "description": "The Jericho XL rocket pod from Hurston Dynamics is compatible with any size three hardpoint and capable of carrying eighteen S1 rockets.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RPOD_S3_FSKI_9x_S3",
+    "itemName": "rpod_s3_fski_9x_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "501a4017-d754-43d7-933b-72773d761303",
+    "name": "Jericho XL",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "rpod_s3_hrst_18x_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ee8b7bb3-d420-435c-924f-561e67e64588"
+      }
+    ],
+    "type": "WeaponGun",
+    "subType": "Rocket",
+    "classification": "Ship.Weapon.Rocket",
+    "description": "The Jericho XL rocket pod from Hurston Dynamics is compatible with any size three hardpoint and capable of carrying eighteen S1 rockets.",
+    "manufacturer": {
+      "uuid": "ee8b7bb3-d420-435c-924f-561e67e64588",
+      "code": "HRST",
+      "name": "Hurston Dynamics"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RPOD_S3_HRST_18x_S1",
+    "itemName": "rpod_s3_hrst_18x_s1",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "065e4a72-1226-42d7-8be0-62865c8b6ebc",
+    "name": "Liberator",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "rpod_s1_thcn_4x_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f"
+      }
+    ],
+    "type": "WeaponGun",
+    "subType": "Rocket",
+    "classification": "Ship.Weapon.Rocket",
+    "description": "Thermyte Concern's Liberator rocket pod carries four S2 rockets and can be attached to any size one hardpoint.",
+    "manufacturer": {
+      "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f",
+      "code": "THCN",
+      "name": "Thermyte Concern"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RPOD_S1_THCN_4x_S2",
+    "itemName": "rpod_s1_thcn_4x_s2",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5ed1f1ec-6ebc-463b-9529-83382e20624d",
+    "name": "Liberator Prime",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "rpod_s2_thcn_8x_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f"
+      }
+    ],
+    "type": "WeaponGun",
+    "subType": "Rocket",
+    "classification": "Ship.Weapon.Rocket",
+    "description": "Thermyte Concern's Liberator Prime rocket pod carries eight S2 rockets and can be attached to any size two hardpoint.",
+    "manufacturer": {
+      "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f",
+      "code": "THCN",
+      "name": "Thermyte Concern"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RPOD_S2_THCN_8x_S2",
+    "itemName": "rpod_s2_thcn_8x_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "de76d4a8-c71c-4368-8b57-1474b4a4a3a6",
+    "name": "Liberator Ultra",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "rpod_s3_thcn_12x_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f"
+      }
+    ],
+    "type": "WeaponGun",
+    "subType": "Rocket",
+    "classification": "Ship.Weapon.Rocket",
+    "description": "Thermyte Concern's Liberator Ultra rocket pod carries twelve S2 rockets and can be attached to any size three hardpoint.",
+    "manufacturer": {
+      "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f",
+      "code": "THCN",
+      "name": "Thermyte Concern"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RPOD_S3_THCN_12x_S2",
+    "itemName": "rpod_s3_thcn_12x_s2",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "4d3e0757-eec3-44ec-b603-5eaafa6c80ac",
+    "name": "Yebira I",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "rpod_s1_fski_3x_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "WeaponGun",
+    "subType": "Rocket",
+    "classification": "Ship.Weapon.Rocket",
+    "description": "The Yebira I rocket pod is the perfect system for efficient deployment of S3 ordnance. Manufactured by Firestorm Kinetics, this rocket pod carries three rockets and attaches to any size one hardpoint.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RPOD_S1_FSKI_3x_S3",
+    "itemName": "rpod_s1_fski_3x_s3",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2f525576-8894-4bc6-baf1-d08a8c21cabc",
+    "name": "Yebira II",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "rpod_s2_fski_6x_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "WeaponGun",
+    "subType": "Rocket",
+    "classification": "Ship.Weapon.Rocket",
+    "description": "The Yebira II rocket pod is the perfect system for efficient deployment of S3 ordnance. Manufactured by Firestorm Kinetics, this rocket pod carries six rockets and attaches to any size two hardpoint.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RPOD_S2_FSKI_6x_S3",
+    "itemName": "rpod_s2_fski_6x_s3",
+    "size": 2,
+    "grade": 1
+  }
+]

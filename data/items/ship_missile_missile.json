@@ -1,0 +1,962 @@
+[
+  {
+    "uuid": "082c2ffb-1c54-45e5-90bf-f411d9a06425",
+    "name": "'Arrow' I Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s01_ir_vncl_arrow.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "4668760a-d8a1-48d0-be4d-42304b702de0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Commonly known by its military designation, the Arrow is a small infrared strike missile that has become a mainstay of the Vanduul armory.",
+    "manufacturer": {
+      "uuid": "4668760a-d8a1-48d0-be4d-42304b702de0",
+      "code": "VNC",
+      "name": "Vanduul"
+    },
+    "tags": [
+      "VNCL",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0156,
+        "SCUConverted": 15625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S01_IR_VNCL_Arrow",
+    "itemName": "misl_s01_ir_vncl_arrow",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1754a3d4-4aa9-469d-8fb7-d8611bd3e9a1",
+    "name": "'Bullet' II Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s02_ir_vncl_bullet.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "4668760a-d8a1-48d0-be4d-42304b702de0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Pilots in the Navy have developed a healthy respect for this infrared targeting Vanduul strike missile, formally designated Bullet.",
+    "manufacturer": {
+      "uuid": "4668760a-d8a1-48d0-be4d-42304b702de0",
+      "code": "VNC",
+      "name": "Vanduul"
+    },
+    "tags": [
+      "VNCL",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S02_IR_VNCL_Bullet",
+    "itemName": "misl_s02_ir_vncl_bullet",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "d4408421-e939-4e34-9902-0644fa6934be",
+    "name": "'Chaos' III Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s03_ir_vncl_chaos.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "4668760a-d8a1-48d0-be4d-42304b702de0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Naval flight instructors often include the heat seeking Chaos strike missile in Vanduul attack simulations citing that its speed and strength gives new recruits the proper respect for the enemy they will be facing.",
+    "manufacturer": {
+      "uuid": "4668760a-d8a1-48d0-be4d-42304b702de0",
+      "code": "VNC",
+      "name": "Vanduul"
+    },
+    "tags": [
+      "VNCL",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0469,
+        "SCUConverted": 46875,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S03_IR_VNCL_Chaos",
+    "itemName": "misl_s03_ir_vncl_chaos",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "bc9adaf0-90a2-45e8-ba1d-5e0b56a76c92",
+    "name": "'Dragon' IV Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s04_ir_vncl_dragon.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Designated the Dragon, this Vanduul infrared tracking strike missile has a fearful reputation earned the number of destroyed Naval ships attributed to its destructive power.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "VNCL",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0625,
+        "SCUConverted": 62500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S04_IR_VNCL_Dragon",
+    "itemName": "misl_s04_ir_vncl_dragon",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "dee6efca-71ef-438c-b762-624f9ce649f3",
+    "name": "Arrester III Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s03_cs_fski_arrester.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Using cross section targeting to hunt for its prey, the Firestorm Arrester proximity missile makes quick work of enemies caught in the crosshairs.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "FSKI",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0469,
+        "SCUConverted": 46875,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S03_CS_FSKI_Arrester",
+    "itemName": "misl_s03_cs_fski_arrester",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "ce8ef95e-edd9-45d7-8c21-5e644a8ba75e",
+    "name": "Assailant IV Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s04_cs_taln_assailant.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "The Assailant missile from Talon is a perfect weapon solution for precision strikes against motivated opponents.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0625,
+        "SCUConverted": 62500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S04_CS_TALN_Assailant",
+    "itemName": "misl_s04_cs_taln_assailant",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "67d6efbd-6b65-49d9-b319-041dc6a2675a",
+    "name": "Dominator II Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s02_em_taln_dominator.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Designed to track an opponent's electromagnetic signature, the Dominator strike missile is a precision ordnance package designed to establish tactical battlefield dominance.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S02_EM_TALN_Dominator",
+    "itemName": "misl_s02_em_taln_dominator",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "05f82726-6339-46e0-b8d4-c6b81a1db51c",
+    "name": "Hellion VII Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s07_ir_taln_hellion.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Carrying a sizable payload and an advanced heat-seeking sensor suite, the Hellion missile from Talon can be effective against aggressors of all sizes.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "ANVL_Ballista"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.1094,
+        "SCUConverted": 109375,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S07_IR_TALN_Hellion",
+    "itemName": "misl_s07_ir_taln_hellion",
+    "size": 7,
+    "grade": 1
+  },
+  {
+    "uuid": "d358cf84-9c78-4929-a2ad-b9caade81962",
+    "name": "Ignite II Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s02_ir_fski_ignite.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "The Ignite is Firestorm's premier brand of heat-seeking strike missile that is the definition of Fire and Forget. Simply let it fly and enjoy the show.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "FSKI",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S02_IR_FSKI_Ignite",
+    "itemName": "misl_s02_ir_fski_ignite",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "37a5512d-e5c2-4b41-869d-44cd91d80eeb",
+    "name": "Marksman I Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s01_ir_behr_marksman.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Behring's Marksman series of proximity missiles has earned as much of a reputation for its ability to track a wide range of heat signatures as it has for its area-effect proximity damage.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0156,
+        "SCUConverted": 15625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S01_IR_BEHR_Marksman",
+    "itemName": "misl_s01_ir_behr_marksman",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "77dc28bf-0742-490f-ac49-1d430cb6b48f",
+    "name": "Pathfinder IV Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s04_ir_behr_pathfinder.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "The Pathfinder proximity missile has been a consistent member of Behring's already robust arsenal thanks to its tried and tested propulsion system and heat seeking guidance array.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0625,
+        "SCUConverted": 62500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S04_IR_BEHR_Pathfinder",
+    "itemName": "misl_s04_ir_behr_pathfinder",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "1fcc8a40-af4a-4446-8a7a-354d9244b5d1",
+    "name": "Pioneer I Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s01_em_behr_pioneer.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Behring prides itself on dependability and the Pioneer is no exception. The updated Oracle EM tracking system has proven itself time and again in numerous consumer-testing reports against similarly classed proximity missiles.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "BEHR",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0156,
+        "SCUConverted": 15625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S01_EM_BEHR_Pioneer",
+    "itemName": "misl_s01_em_behr_pioneer",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e1659bcf-0595-43ad-9376-386e4ca875e0",
+    "name": "Raptor IV Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s04_em_taln_raptor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Utilizing advanced electromagnetic tracking and balanced precision flight, the Talon Raptor strike missile is a fierce addition to any ship's arsenal.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0625,
+        "SCUConverted": 62500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S04_EM_TALN_Raptor",
+    "itemName": "misl_s04_em_taln_raptor",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "8acc8f1f-47cb-46e4-bf58-bea2ac5ff52e",
+    "name": "Rattler II Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s02_ir_novp_rattler.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "67fd3077-ee8c-4a7c-8bad-91500b2a9509"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "The Rattler is a cost-effective cluster missile that will no doubt appeal to a wide variety of pilots. When fired, the Rattler will track the opponent's IR signature and create an opening barrage that weakens the armor or shields, leaving the target vulnerable to the full payload that follows.",
+    "manufacturer": {
+      "uuid": "67fd3077-ee8c-4a7c-8bad-91500b2a9509",
+      "code": "NOVP",
+      "name": "Nova Pyrotechnica"
+    },
+    "tags": [
+      "NOVP",
+      "IR",
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "cluster1",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster2",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster3",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster4",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster5",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster6",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      },
+      {
+        "name": "cluster7",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S02_IR_NOVP_Rattler",
+    "itemName": "misl_s02_ir_novp_rattler",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "ffcf3d55-bc12-4244-b3c9-ebd709c5cd2e",
+    "name": "Scimitar V Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s05_em_taln_scimitar.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "The Scimitar missile tracks targets via their EM signature to deliver a devastating size five payload.",
+    "manufacturer": {
+      "uuid": "587fcede-4fe9-4fb4-85ec-124abc8542b0",
+      "code": "TALN",
+      "name": "Talon"
+    },
+    "tags": [
+      "TALN",
+      "IR",
+      "ANVL_Ballista"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0781,
+        "SCUConverted": 78125,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S05_EM_TALN_Scimitar",
+    "itemName": "misl_s05_em_taln_scimitar",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "b86bd2f2-1f5e-4731-a286-74faa8cde646",
+    "name": "Spark I Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s01_cs_fski_spark.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Those that believe size doesn't matter would do well to stay clear of the Firestorm Kinetics Spark. Using cross section targeting, this lightweight proximity missile packs a considerable punch.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "FSKI",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0156,
+        "SCUConverted": 15625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S01_CS_FSKI_Spark",
+    "itemName": "misl_s01_cs_fski_spark",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9b2c25cb-fc57-42b5-95cd-1ae89a622bd7",
+    "name": "StrikeForce II Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s02_cs_thcn_strikeforce.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "The StrikeForce is the latest culmination of Thermyte Concern's expansion into the missile industry, showcasing notable design and cross-section targeting improvements.",
+    "manufacturer": {
+      "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f",
+      "code": "THCN",
+      "name": "Thermyte Concern"
+    },
+    "tags": [
+      "THCN",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S02_CS_THCN_StrikeForce",
+    "itemName": "misl_s02_cs_thcn_strikeforce",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "7561e67e-bb85-4dbc-a386-0555b67b02cc",
+    "name": "TaskForce I Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s01_em_thcn_taskforce.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Venturing into the weapons market, Thermyte Concern have pooled their extensive knowledge of demolition explosives to create the TaskForce. A lightweight EM tracking strike missile with a top-in-class propulsion system provides an efficient mixture of speed and firepower to establish battlefield dominance.",
+    "manufacturer": {
+      "uuid": "d1a1bf03-89d9-4eae-ac34-11eeb8e45d8f",
+      "code": "THCN",
+      "name": "Thermyte Concern"
+    },
+    "tags": [
+      "THCN",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0156,
+        "SCUConverted": 15625,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S01_EM_THCN_TaskForce",
+    "itemName": "misl_s01_em_thcn_taskforce",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4317f2fc-4044-454e-8400-25c2e3c65136",
+    "name": "Tempest II Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s02_cs_fski_tempest.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "The Tempest was designed with nothing but annihilation in mind. Utilizing FireStorm Kinetics' targeting technology, this proximity missile locks onto a target's cross section to draw conflicts to a swift conclusion.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "FSKI",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S02_CS_FSKI_Tempest",
+    "itemName": "misl_s02_cs_fski_tempest",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "a655616b-772f-4760-b6a1-404497eb10ec",
+    "name": "Tempest II Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s02_cs_fski_tempest_citcon.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "The Tempest was designed with nothing but annihilation in mind. Utilizing FireStorm Kinetics' targeting technology, this proximity missile locks onto a target's cross section to draw conflicts to a swift conclusion.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "FSKI",
+      "CS",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0313,
+        "SCUConverted": 31250,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S02_CS_FSKI_Tempest_CitCon",
+    "itemName": "misl_s02_cs_fski_tempest_citcon",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "9a741b0a-200d-4f1a-92a8-f917510804e1",
+    "name": "Thunderbolt III Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s03_em_fski_thunderbolt.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5f81335d-44e6-4104-841e-c5af9df06829"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Thanks to the Firestorm Thunderbolt's agile frame and EM targeting system, this proximity missile is a solid choice for a wide variety of combat scenarios.",
+    "manufacturer": {
+      "uuid": "5f81335d-44e6-4104-841e-c5af9df06829",
+      "code": "FSKI",
+      "name": "Aegis Dynamics"
+    },
+    "tags": [
+      "FSKI",
+      "EM",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0469,
+        "SCUConverted": 46875,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S03_EM_FSKI_Thunderbolt",
+    "itemName": "misl_s03_em_fski_thunderbolt",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "e5aa84b6-9b14-4eb3-949f-10e1cc8cd6cf",
+    "name": "Viper III Missile",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "misl_s03_ir_novp_viper.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "67fd3077-ee8c-4a7c-8bad-91500b2a9509"
+      }
+    ],
+    "type": "Missile",
+    "subType": "Missile",
+    "classification": "Ship.Missile.Missile",
+    "description": "Nova has worked hard to insure that their infrared tracking Viper strike missile lives up to its name by delivering agile and lethal attacks against hostile targets.",
+    "manufacturer": {
+      "uuid": "67fd3077-ee8c-4a7c-8bad-91500b2a9509",
+      "code": "NOVP",
+      "name": "Nova Pyrotechnica"
+    },
+    "tags": [
+      "NOVP",
+      "IR",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0469,
+        "SCUConverted": 46875,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "MISL_S03_IR_NOVP_Viper",
+    "itemName": "misl_s03_ir_novp_viper",
+    "size": 3,
+    "grade": 1
+  }
+]

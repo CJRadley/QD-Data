@@ -1,0 +1,302 @@
+[
+  {
+    "uuid": "f4aebc6d-ab66-4b7a-93ce-69bdd928ca99",
+    "name": "Argo Ore Pod",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cargo_shipmining_pod_mole.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "9e1f5a35-edcc-4d19-bede-08e2730043c5"
+      }
+    ],
+    "type": "Container",
+    "subType": "Cargo",
+    "classification": "Ship.Container.Cargo",
+    "description": "Featuring a simple yet sturdy construction that ensures the easy flow of materials into and out of the container, the Argo Ore Pod is an industry standard designed to work with any compatible mining ship.",
+    "manufacturer": {
+      "uuid": "9e1f5a35-edcc-4d19-bede-08e2730043c5",
+      "code": "ARGO",
+      "name": "Argo Astronautics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 8,
+        "SCUConverted": 8000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Cargo_ShipMining_Pod_Mole",
+    "itemName": "cargo_shipmining_pod_mole",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4c2d5e75-598a-4854-a301-7bbffeb9794e",
+    "name": "Drake Ore Pod",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cargo_shipmining_pod_golem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6116471c-891d-4830-8968-650b6deafc00"
+      }
+    ],
+    "type": "Container",
+    "subType": "Cargo",
+    "classification": "Ship.Container.Cargo",
+    "description": "Durable and designed to work with any compatible mining ship, the Drake ore pod holds an impressive 16 SCU. Providing miners with the space to hold more ore than standard containers.",
+    "manufacturer": {
+      "uuid": "6116471c-891d-4830-8968-650b6deafc00",
+      "code": "DRAK",
+      "name": "Drake Interplanetary"
+    },
+    "tags": [
+      "$DRAK_Golem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 16,
+        "SCUConverted": 16000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Cargo_ShipMining_Pod_Golem",
+    "itemName": "cargo_shipmining_pod_golem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d867b41f-23ad-44dc-b0ea-686d287b1f9a",
+    "name": "GEO Resource Pod",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "carryable_2h_fl_05x05x05_inventory_argogeo.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "9e1f5a35-edcc-4d19-bede-08e2730043c5"
+      }
+    ],
+    "type": "Container",
+    "subType": "Cargo",
+    "classification": "Ship.Container.Cargo",
+    "description": "Lightweight yet durable, the GEO Resource Pod was constructed to extend the function of your ATLS by providing additional storage for mined ores as well as a convenient way to transport resources to their final destination.",
+    "manufacturer": {
+      "uuid": "9e1f5a35-edcc-4d19-bede-08e2730043c5",
+      "code": "ARGO",
+      "name": "Argo Astronautics"
+    },
+    "tags": [
+      "ATLSgeo"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.135,
+        "SCUConverted": 135000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_2H_FL_05x05x05_inventory_argoGeo",
+    "itemName": "carryable_2h_fl_05x05x05_inventory_argogeo",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "eb6fc98d-83c6-4633-bcc4-bfc7a3c91cfe",
+    "name": "Greycat ROC Ore Pod",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cargo_groundvehiclemining_pod_roc.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "Container",
+    "subType": "Cargo",
+    "classification": "Ship.Container.Cargo",
+    "description": "Produced by Greycat for their ROC mining vehicle, this ore pod features tough construction able to withstand the rigors of the job.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "GRIN_ROC"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 2.5,
+        "SCUConverted": 2500000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Cargo_GroundVehicleMining_Pod_ROC",
+    "itemName": "cargo_groundvehiclemining_pod_roc",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e8265869-5ca5-4cbc-8821-7fe0742b2c48",
+    "name": "Greycat ROC-DS Ore Pod",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cargo_groundvehiclemining_pod_roc_ds.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "Container",
+    "subType": "Cargo",
+    "classification": "Ship.Container.Cargo",
+    "description": "Produced by Greycat for their ROC-DS mining vehicle, this ore pod features tough construction able to withstand the rigors of the job.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "GRIN_ROC_DS"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 3,
+        "SCUConverted": 3000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Cargo_GroundVehicleMining_Pod_ROC_DS",
+    "itemName": "cargo_groundvehiclemining_pod_roc_ds",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "be59463e-669b-41f2-99fb-ed13f8b70b5d",
+    "name": "MISC Ore Pod",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cargo_shipmining_pod_mole_collapsed.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a"
+      }
+    ],
+    "type": "Container",
+    "subType": "Cargo",
+    "classification": "Ship.Container.Cargo",
+    "description": "Made to work with any compatible mining ship, the MISC Ore Pod boasts several unique features, including anti-abrasion paint inside the pod that ensures it can withstand hefty payloads for years to come.",
+    "manufacturer": {
+      "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a",
+      "code": "MIS",
+      "name": "Musashi Industrial & Starflight Concern"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2,
+        "SCUConverted": 2000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Cargo_ShipMining_Pod_Mole_Collapsed",
+    "itemName": "cargo_shipmining_pod_mole_collapsed",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ca23670c-f690-4027-af9a-a5d6dda74c79",
+    "name": "MISC Ore Pod",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cargo_shipmining_pod_prospector.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a"
+      }
+    ],
+    "type": "Container",
+    "subType": "Cargo",
+    "classification": "Ship.Container.Cargo",
+    "description": "Made to work with any compatible mining ship, the MISC Ore Pod boasts several unique features, including anti-abrasion paint inside the pod that ensures it can withstand hefty payloads for years to come.",
+    "manufacturer": {
+      "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a",
+      "code": "MIS",
+      "name": "Musashi Industrial & Starflight Concern"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 8,
+        "SCUConverted": 8000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Cargo_ShipMining_Pod_Prospector",
+    "itemName": "cargo_shipmining_pod_prospector",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e4ed9d11-9a8e-4e08-83d4-a877eca31464",
+    "name": "MISC Ore Pod",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cargo_shipmining_pod_prospector_collapsed.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a"
+      }
+    ],
+    "type": "Container",
+    "subType": "Cargo",
+    "classification": "Ship.Container.Cargo",
+    "description": "Made to work with any compatible mining ship, the MISC Ore Pod boasts several unique features, including anti-abrasion paint inside the pod that ensures it can withstand hefty payloads for years to come.",
+    "manufacturer": {
+      "uuid": "b28a5c61-63a4-478b-8047-5fba545d5b8a",
+      "code": "MIS",
+      "name": "Musashi Industrial & Starflight Concern"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2,
+        "SCUConverted": 2000000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Cargo_ShipMining_Pod_Prospector_Collapsed",
+    "itemName": "cargo_shipmining_pod_prospector_collapsed",
+    "size": 1,
+    "grade": 1
+  }
+]

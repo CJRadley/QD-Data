@@ -1,0 +1,110 @@
+[
+  {
+    "uuid": "2cc9682d-9f5f-454b-8826-7493b5926235",
+    "name": "Tumbril Nova Model \"Badland\" Box",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_tmbl_nova_dsrt_box.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_Clutter",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_Clutter",
+    "description": "(PH) Description for Model: Tumbril Nova Badlands",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Tmbl_Nova_Dsrt_Box",
+    "itemName": "flair_model_tmbl_nova_dsrt_box",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "58bd6c4f-b0cf-47a2-83fe-1ba4e0b9d7f3",
+    "name": "Tumbril Nova Model \"Snowblind\" Box",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_tmbl_nova_snow_box.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_Clutter",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_Clutter",
+    "description": "(PH) Description for Model: Tumbril Nova Snowblind",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Tmbl_Nova_Snow_Box",
+    "itemName": "flair_model_tmbl_nova_snow_box",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "c7ebd9b4-6229-442e-9ce5-352600517b03",
+    "name": "Tumbril Nova Model \"UEE Army\" Box",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_tmbl_nova_green_box.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Flair_Surface_Clutter",
+    "classification": "Ship.Flair.Flair_Surface.Flair_Surface_Clutter",
+    "description": "(PH) Description for Model: Tumbril Nova UEE Army",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Tmbl_Nova_Green_Box",
+    "itemName": "flair_model_tmbl_nova_green_box",
+    "size": 2,
+    "grade": 1
+  }
+]

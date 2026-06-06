@@ -1,0 +1,253 @@
+[
+  {
+    "uuid": "5a1f00f7-91f8-42ca-bbc2-4fe836e31844",
+    "name": "Hat and Monocle",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_hat_monocle.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Surface.Default",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Hat_Monocle",
+    "itemName": "flair_hat_monocle",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a2b885fc-13d2-483d-a09a-a4f7d3d57b02",
+    "name": "ICC Probe - Stanton",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_station_icc_probe_a.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Surface.Default",
+    "description": "(PH) Holographic representation of the ICC Probe Station.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Station_ICC_Probe_a",
+    "itemName": "flair_model_station_icc_probe_a",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "2699a1f8-60c6-4df8-b3ee-0348a39c73d9",
+    "name": "IMS Bolliver - Sol",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_station_ims_bolliver_a.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Surface.Default",
+    "description": "(PH) Holographic representation of the IMS Bolliver Station.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Station_IMS_Bolliver_a",
+    "itemName": "flair_model_station_ims_bolliver_a",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "512a5b36-8b3f-4060-82e7-cfbc11f9137f",
+    "name": "Icarus-One - Sol",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_station_icarus-one_a.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Surface.Default",
+    "description": "(PH) Holographic representation of the Icarus-One Station.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Station_Icarus-One_a",
+    "itemName": "flair_model_station_icarus-one_a",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "c43b15a1-45ba-4715-8c1b-8dcd2a0b67fa",
+    "name": "Lamp",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_lamp_001.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Surface.Default",
+    "description": "Get your own Lamp from the original 24 hour livestream!",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Lamp_001",
+    "itemName": "flair_lamp_001",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3b14e482-1587-4480-ac0f-af4ccf098c50",
+    "name": "One Empire 200th Anniversary Coin",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_medal_200m_1_a.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Surface.Default",
+    "description": "A coin commemorating the 200th anniversary for One Empire, a community-based government initiative.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_medal_200m_1_a",
+    "itemName": "flair_medal_200m_1_a",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5e44e773-d2ec-425c-82b3-e88f0d39ff6f",
+    "name": "Port Olisar - Stanton",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_station_port_olisar_a.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Surface.Default",
+    "description": "(PH) Holographic representation of the Port Olisar Station.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Station_Port_Olisar_a",
+    "itemName": "flair_model_station_port_olisar_a",
+    "size": 3,
+    "grade": 1
+  }
+]

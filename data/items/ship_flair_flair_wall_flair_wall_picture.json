@@ -1,0 +1,788 @@
+[
+  {
+    "uuid": "31c8dbf7-3a1f-433d-a3a4-8652dafd99c3",
+    "name": "2942 Bond Plaque",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_bond-2942.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "(PH) Plaque: Bond-2942 Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Bond-2942",
+    "itemName": "flair_bond-2942",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "d6156212-2ba5-465b-b27e-d8eaeacae085",
+    "name": "2943 Bond Plaque",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_bond-2943.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "(PH) Plaque: Bond-2943 Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Bond-2943",
+    "itemName": "flair_bond-2943",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "d4e43e52-0d8e-4675-9494-967425bb600e",
+    "name": "2944 Bond Plaque",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_bond-2944.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "(PH) Plaque: Bond-2944 Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Bond-2944",
+    "itemName": "flair_bond-2944",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "c510bee5-bb69-4eae-9466-4fdb9664561e",
+    "name": "2945 Bond Plaque",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_bond-2945.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "(PH) Plaque: Bond-2945 Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Bond-2945",
+    "itemName": "flair_bond-2945",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "0b8040e6-1fae-48b5-9e23-597c5949baf5",
+    "name": "Aegis Hammerhead Schematic \"Best in Show Finalist 2949\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_aegs_hammerhead.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Aegs_Hammerhead",
+    "itemName": "flair_schematic_aegs_hammerhead",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "05b6c076-0e6e-4fe8-9ec7-336c7671878f",
+    "name": "Aegis Reclaimer Schematic \"Best in Show Finalist 2949\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_aegs_reclaimer.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Aegs_Reclaimer",
+    "itemName": "flair_schematic_aegs_reclaimer",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "066d0236-8894-411e-bbb1-1eb301fd78e4",
+    "name": "Aegis Sabre Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_aegs_vindicator.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Aegs_Vindicator",
+    "itemName": "flair_schematic_aegs_vindicator",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "6cacdf9c-2fb0-457d-ac7f-4f9eee580f3c",
+    "name": "Aegis Vanguard Hoplite Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_aegs_vanguard_hoplite.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "Thanks to Esperia's \"Masters of Design\" series, you can examine the schematics for the Vanguard Hoplite to see what Aegis did to convert this deep space fighter into a dedicated boarding ship.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Aegs_Vanguard_Hoplite",
+    "itemName": "flair_schematic_aegs_vanguard_hoplite",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "75ce606e-4407-46a1-bed2-06adad2766b0",
+    "name": "Anvil Hurricane Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_anvl_hurricane.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "See how Anvil engineers modernized the Hurricane's classic design by Casse Aerospace with this official schematic generously donated by Anvil Aerospace, which is a part of Esperia's \"Masters of Design\" series.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Anvl_Hurricane",
+    "itemName": "flair_schematic_anvl_hurricane",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "0ce42122-6d95-4890-816b-cba4192d43ea",
+    "name": "Anvil Terrapin Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_argo_mpuv.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "This schematic penetrates the layers of armor protecting the Terrapin to show what makes this scanning ship one tough nut to crack. This is thanks to Esperia's \"Masters of Design\" series, which shares classic ship schematics from their extensive archive.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Argo_Mpuv",
+    "itemName": "flair_schematic_argo_mpuv",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "b9d4f1b4-e8a7-4567-b520-659896f610db",
+    "name": "Anvil Terrapin Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_anvl_terrapin.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "This schematic penetrates the layers of armor protecting the Terrapin to show what makes this scanning ship one tough nut to crack. This is thanks to Esperia's \"Masters of Design\" series, which shares classic ship schematics from their extensive archive.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Anvl_Terrapin",
+    "itemName": "flair_schematic_anvl_terrapin",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "634e5457-ef2d-4fda-9767-e7b6b59f8284",
+    "name": "Donation Plaque",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_donation_plaque.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "(PH) Plaque: Donation Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Donation_Plaque",
+    "itemName": "flair_donation_plaque",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "0d913a94-17c0-4309-9e92-bad80dfb593f",
+    "name": "Drake Caterpillar Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_drak_caterpillar.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "Try not to get lost in the detailed schematic for Drake's massive cargo ship, the Caterpillar. These blueprints are a part of Esperia's \"Masters of Design\" series, which shares classic ship schematics from their massive archive.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Drak_Caterpillar",
+    "itemName": "flair_schematic_drak_caterpillar",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "a039ab20-5484-4211-972b-facfa59f5233",
+    "name": "Drake Caterpillar Schematic \"Best in Show Champion 2949\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_drak_caterpillar_2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Drak_Caterpillar_2",
+    "itemName": "flair_schematic_drak_caterpillar_2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "867024e7-5448-458e-8b2d-af09ab78fb02",
+    "name": "Drake Cutlass Schematic \"Best in Show Finalist 2949\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_drak_cutlass.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Drak_Cutlass",
+    "itemName": "flair_schematic_drak_cutlass",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "c1052271-934d-469f-83de-220de01ec8d5",
+    "name": "Drake Dragonfly Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_drak_dragonfly.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "Check out how Drake packed everything into the compact, open-canopy Dragonfly space bike with this schematic, which is the final entry into Esperia's \"Masters of Design\" series.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Drak_Dragonfly",
+    "itemName": "flair_schematic_drak_dragonfly",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "1e24792f-7f27-47b5-bced-2b6fda637dc4",
+    "name": "Drake Herald Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_drak_herald.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "This schematic, faithfully restored and displayed as part of Esperia's \"Masters of Design\" series, exposes the secrets that make the speedy Drake Herald an excellent data runner.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Drak_Herald",
+    "itemName": "flair_schematic_drak_herald",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "3193a3ba-d500-41b1-8f13-675bea310955",
+    "name": "Holiday Wreath",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_holiday_wreath.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "(PH) Holiday Wreath Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Holiday_Wreath",
+    "itemName": "flair_holiday_wreath",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "cfbe828e-a85a-4fc8-8230-2451029278d6",
+    "name": "MISC Prospector Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_misc_prospector.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "Dig behind the hull of the MISC Prospector, one of the UEE's preeminent solo mining vessels, with this detailed schematic. Esperia's \"Masters of Design\" official blueprint, faithfully reproduced from the original MISC archive, goes under the panels to show all the systems of this durable worker.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Misc_Prospector",
+    "itemName": "flair_schematic_misc_prospector",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "891bd240-88e9-4dbf-9b50-743cf7c2c5b1",
+    "name": "Mirai Razor Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_misc_razor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "The schematic for this endurance racer shows off the distinctly Xi'an engines and thrusters used by the Mirai Razor. It's a welcome addition to Esperia's \"Masters of Design\" series, as the ship beautifully blends both Human and Xi'an technology.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Misc_Razor",
+    "itemName": "flair_schematic_misc_razor",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "9f12be0e-97a6-4596-9c4e-e9f995b50e36",
+    "name": "Origin 85X Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_orig_85x.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Orig_85X",
+    "itemName": "flair_schematic_orig_85x",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "ddfe03ee-7235-45ea-a413-1ab77ca5000a",
+    "name": "RSI Polaris Schematic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_schematic_rsi_polaris.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "Flair_Wall_Picture",
+    "classification": "Ship.Flair.Flair_Wall.Flair_Wall_Picture",
+    "description": "Next in the \"Masters of Design\" series from Esperia are schematics for RSI's latest Corvette-class capital ship which has quickly become popular with both the military and militias for its aggressive torpedo loadout.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Schematic_Rsi_Polaris",
+    "itemName": "flair_schematic_rsi_polaris",
+    "size": 2,
+    "grade": 1
+  }
+]

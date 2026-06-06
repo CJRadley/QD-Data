@@ -1,0 +1,90 @@
+[
+  {
+    "uuid": "4b9f0f38-6fe6-4614-a919-64830f026cb5",
+    "name": "Deactivated Tephra Mine",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_tephra_mine.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Floor",
+    "description": "Aegis Dynamics decommissioned this former weapon of war and turned it into a work of art to celebrate 400 years of service for the UEE's most celebrated minelayer, the Nautilus. Now this Tephra homing mine from Firestorm Kinetics can be safely displayed in hangars across the UEE, allowing you to get up close and personal with this big, bold beast without being blown to bits.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Tephra_Mine",
+    "itemName": "flair_tephra_mine",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "accc901f-9cfa-4798-9cba-da09c32cb1da",
+    "name": "Hartwell Music Sentinel 88G",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_piano_phoenix.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Floor",
+    "description": "The Sentinel 88G from Hartwell Music features a full 88-key digital piano in a molded grand piano frame. The 88G features fully responsive, real hammer weighted action on the keys with a variety of customizable sounds based on actual recordings of classic instruments creating a classical experience for the modern age.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "Phoenix_Flair"
+    ],
+    "ports": [
+      {
+        "name": "hardpoint_seat_piano",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Piano_Phoenix",
+    "itemName": "flair_piano_phoenix",
+    "size": 1,
+    "grade": 4
+  }
+]

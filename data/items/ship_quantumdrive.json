@@ -1,0 +1,2670 @@
+[
+  {
+    "uuid": "069689b2-0abf-47e6-a584-e20819764711",
+    "name": "Agni",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_just_s03_agni_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Haulers have relied on Juno Starwerk's stellar industrial craftsmanship for centuries. The company constantly updates and improves the design of the Agni quantum drive to ensure it remains a top-of-the-line industrial component.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_JUST_S03_Agni_SCItem",
+    "itemName": "qdrv_just_s03_agni_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "fcfa0140-7d88-452f-aac4-668cd65c4053",
+    "name": "Aither",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_rsi_s02_aither_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Named for an ancient god of light and the heavens, the Aither quantum drive honors its namesake as it ferries people places their ancestors could never imagine. This classic RSI medium-sized component has graced civilian ships for centuries.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RSI_S02_Aither_SCItem",
+    "itemName": "qdrv_rsi_s02_aither_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "70163f66-522d-4161-824e-18eb08299258",
+    "name": "Allegro",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_orig_s04_890j_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Designed specifically for the 890 Jump, the Allegro quantum drive blends ArcCorp's expertise with Origin's exceptionally high standards, making it the ideal companion for a luxury cruise through the stars.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 4,
+        "minSize": 4,
+        "maxSize": 4,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ORIG_S04_890J_SCItem",
+    "itemName": "qdrv_orig_s04_890j_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "934ac478-9c87-48d1-8fd3-e5359171983c",
+    "name": "Atlas",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_rsi_s01_atlas_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Though it may seem commonplace today, Humanity's ability to travel across solar systems at quantum speeds was built upon a foundation of Roberts Space Industries' technology and craftsmanship. Now, space travel has reached even higher heights thanks to the top-of-class performance of RSI's Atlas pushing quantum drive technology farther than it's ever gone.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RSI_S01_Atlas_SCItem",
+    "itemName": "qdrv_rsi_s01_atlas_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a7375ca6-be9c-4155-89fb-c507e866ff03",
+    "name": "Balandin",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s03_balandin_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Wei-Tek built the Balandin with military and security personnel in mind. Following a series of test runs by veterans, engineers accelerated the spool and calibration times while also improving the component's precision and stability.",
+    "manufacturer": {
+      "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91",
+      "code": "WETK",
+      "name": "Wei-Tek"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S03_Balandin_SCItem",
+    "itemName": "qdrv_wetk_s03_balandin_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "b5cbef86-f37f-4e05-8aff-e0f61afe166e",
+    "name": "Beacon",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s01_beacon_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Wei-Tek has made other mil-spec component manufacturers sit up and take notice with the introduction of the highly praised Beacon quantum drive.",
+    "manufacturer": {
+      "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91",
+      "code": "WETK",
+      "name": "Wei-Tek"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S01_Beacon_SCItem",
+    "itemName": "qdrv_wetk_s01_beacon_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "74cc0d0b-1bf5-436c-a38c-1baf93962b89",
+    "name": "Bolon",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_just_s02_bolon_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Don't let lesser craftsmanship put you and your precious cargo at risk. The Bolon industrial quantum drive was built with durability in mind to keep it working when you need it most.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_JUST_S02_Bolon_SCItem",
+    "itemName": "qdrv_just_s02_bolon_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "d6dac840-51e4-4872-b731-2072f3bcfda9",
+    "name": "Bolt",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_raco_s02_bolt_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57432775-b421-45cc-8616-ac2d35018193"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The RAMP Corporation continues their line of low emission quantum drives with the Bolt. This medium-sized component will blast you from one location to the next while producing a minimal signature.",
+    "manufacturer": {
+      "uuid": "57432775-b421-45cc-8616-ac2d35018193",
+      "code": "RACO",
+      "name": "RAMP Corporation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RACO_S02_Bolt_SCItem",
+    "itemName": "qdrv_raco_s02_bolt_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "4a8d0265-7476-401a-a50f-5780cd212656",
+    "name": "Burst",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_arcc_s01_burst_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "With the Burst quantum drive, ArcCorp has taken their popular Rush model and through streamlined re-engineering, managed to improve upon it.",
+    "manufacturer": {
+      "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0",
+      "code": "ARCC",
+      "name": "ArcCorp"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ARCC_S01_Burst_SCItem",
+    "itemName": "qdrv_arcc_s01_burst_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "da31a82e-30ac-4924-90ad-dc88bc39e7a5",
+    "name": "Cascade",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_arcc_s02_cascade_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The latest medium-sized quantum drive from ArcCorp, the Cascade will confidently carry you to your destination time and time again.",
+    "manufacturer": {
+      "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0",
+      "code": "ARCC",
+      "name": "ArcCorp"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ARCC_S02_Cascade_SCItem",
+    "itemName": "qdrv_arcc_s02_cascade_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "e61d58d6-3ffd-4d7b-ad19-64ae9d27efb1",
+    "name": "Colossus",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_just_s01_colossus_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Juno Starwerk makes quantum drives that can go the distance and the Colossus is no exception. Though, once you experience its dependable performance for yourself, you might just want to call it exceptional.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_JUST_S01_Colossus_SCItem",
+    "itemName": "qdrv_just_s01_colossus_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "9e3a3bcb-d90a-46c5-912b-079fd15157cc",
+    "name": "Crossfield",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s02_crossfield_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Wei-Tek has marketed the Crossfield specifically to target military personnel and veteran pilots who will appreciate the stats that the mil-spec quantum drive offers.",
+    "manufacturer": {
+      "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91",
+      "code": "WETK",
+      "name": "Wei-Tek"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S02_Crossfield_SCItem",
+    "itemName": "qdrv_wetk_s02_crossfield_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "c933bab5-5eec-42fe-ae83-b2c5ff91502f",
+    "name": "Drift",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_raco_s01_drift_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57432775-b421-45cc-8616-ac2d35018193"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Built to keep heat and signature levels low, the Drift quantum drive from RAMP Corporation helps to minimize emissions generated while spooling.",
+    "manufacturer": {
+      "uuid": "57432775-b421-45cc-8616-ac2d35018193",
+      "code": "RACO",
+      "name": "RAMP Corporation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RACO_S01_Drift_SCItem",
+    "itemName": "qdrv_raco_s01_drift_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "1546dd53-4a3d-4fd7-b1ed-bf207bfc9a9f",
+    "name": "Drifter",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_tars_s03_drifter_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Balancing craftsmanship and cost, the Drifter provides renowned Tarsus performance at an affordable price.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_TARS_S03_Drifter_SCItem",
+    "itemName": "qdrv_tars_s03_drifter_scitem",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "85e4dfef-4a24-48ae-8e3f-0998fa1745ab",
+    "name": "Echo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_arcc_s03_echo_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "ArcCorp carefully crafted and calibrated the Echo into an affordable yet effective quantum drive.",
+    "manufacturer": {
+      "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0",
+      "code": "ARCC",
+      "name": "ArcCorp"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ARCC_S03_Echo_SCItem",
+    "itemName": "qdrv_arcc_s03_echo_scitem",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "08a5bfdb-1972-421f-83fe-be03b7ac5222",
+    "name": "Eos",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_rsi_s01_eos_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The Eos quantum drive has been a staple in the RSI product line for centuries. Its original design was so perfectly fine-tuned that it has remained basically unchanged since.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RSI_S01_Eos_SCItem",
+    "itemName": "qdrv_rsi_s01_eos_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "27a34dd7-30aa-4eca-ae37-1f87e343e238",
+    "name": "Erebos",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_rsi_s03_erebos_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The Erebos exemplifies RSI's commitment to excellence. This high quality quantum drive constantly ranks atop \"Best of\" lists for both critics and consumers.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RSI_S03_Erebos_SCItem",
+    "itemName": "qdrv_rsi_s03_erebos_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "4702547f-fa0f-4f6c-b2ed-9782ee9f518b",
+    "name": "Expedition",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_tars_s01_expedition_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Cruise through space confident that your perfectly balanced Expedition quantum drive from Tarsus will get you exactly where you're going.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_TARS_S01_Expedition_SCItem",
+    "itemName": "qdrv_tars_s01_expedition_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "63fba040-d2ce-40fc-92a4-1541d022e4e3",
+    "name": "Fissure",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_arcc_s03_fissure_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Spool up the Fissure and speed through space with the component ArcCorp claims has successfully completed billions of quantum travels over the centuries.",
+    "manufacturer": {
+      "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0",
+      "code": "ARCC",
+      "name": "ArcCorp"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ARCC_S03_Fissure_SCItem",
+    "itemName": "qdrv_arcc_s03_fissure_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "64fb8d1b-50c0-4919-8048-fa813356bbc5",
+    "name": "Flash",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_arcc_s02_flash_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "With improved spooling and calibration, the new ArcCorp Flash drive can get you in and out of quantum easier and faster.",
+    "manufacturer": {
+      "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0",
+      "code": "ARCC",
+      "name": "ArcCorp"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ARCC_S02_Flash_SCItem",
+    "itemName": "qdrv_arcc_s02_flash_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "692899e0-b637-40a4-803d-88c43f40d746",
+    "name": "Flood",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_arcc_s01_flood_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Experience the true joy of the journey with the Flood. This small quantum drive from ArcCorp has been a staple around the Empire for years.",
+    "manufacturer": {
+      "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0",
+      "code": "ARCC",
+      "name": "ArcCorp"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ARCC_S01_Flood_SCItem",
+    "itemName": "qdrv_arcc_s01_flood_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "dadc9318-d0f2-48c2-aad4-f2dd0c5f7fd3",
+    "name": "FoxFire",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_acas_s01_foxfire_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cfc0122d-5275-415a-a656-3dcb3346feb5"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The FoxFire won't leave a burning trail in your wake, but this quantum drive's strong performance leaves an equal impression. Making it another elegant and powerful component from the folks at Ace Astrogation.",
+    "manufacturer": {
+      "uuid": "cfc0122d-5275-415a-a656-3dcb3346feb5",
+      "code": "ACAS",
+      "name": "Ace Astrogation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ACAS_S01_FoxFire_SCItem",
+    "itemName": "qdrv_acas_s01_foxfire_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "02287bd1-e17b-4f73-bca2-0cded92a9423",
+    "name": "Frontline",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s04_idris_temp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "This capital-class quantum drive was designed specifically for the Idris frigate.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_jump_drive",
+        "displayName": "Jump Module",
+        "size": 4,
+        "minSize": 4,
+        "maxSize": 4,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S04_Idris_TEMP",
+    "itemName": "qdrv_wetk_s04_idris_temp",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "fc3fadaa-cd29-4ac5-a2f5-51d4988d3def",
+    "name": "Goliath",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_just_s01_goliath_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The Goliath was designed to be more durable than other quantum drives in its class. That's made it a staple of industrial ship since Humanity first started to explore the stars.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_JUST_S01_Goliath_SCItem",
+    "itemName": "qdrv_just_s01_goliath_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "3bd1502d-f593-456f-a3a9-14fec5b8c1a5",
+    "name": "Hemera",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_rsi_s02_hemera_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Designing the Hemera quantum drive has allowed the technicians at Robert Space Industries to push the boundaries of quantum travel technology even further, and allow you to go even farther.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RSI_S02_Hemera_SCItem",
+    "itemName": "qdrv_rsi_s02_hemera_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "1ed8932d-3d51-4a5d-a323-d696bad07bef",
+    "name": "Huracan",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_just_s02_huracan_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Juno Starwerk understands that your most important job is to keep your cargo safe. That's why their Huracan quantum drive prioritizes interdiction shielding, stability, and damage efficiency above everything else.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_JUST_S02_Huracan_SCItem",
+    "itemName": "qdrv_just_s02_huracan_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "aaf32974-612a-4287-a2ba-98f590b193a1",
+    "name": "Hyperion",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_rsi_s01_hyperion_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "In honor of the name, the first test flight destination for this popular RSI quantum drive was the similarly named satellite of Saturn.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RSI_S01_Hyperion_SCItem",
+    "itemName": "qdrv_rsi_s01_hyperion_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "cbcfa21a-a9b8-4932-945a-ad2a93971157",
+    "name": "Impulse",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_arcc_s03_impulse_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Legend claims an inaccurate lathe cut materials thinner than expected on the Impulse prototype. When its test performance exceeded expectations, engineers adopted the changes, and ArcCorp's premiere size three quantum drive was born.",
+    "manufacturer": {
+      "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0",
+      "code": "ARCC",
+      "name": "ArcCorp"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ARCC_S03_Impulse_SCItem",
+    "itemName": "qdrv_arcc_s03_impulse_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "e2599be8-160c-4d20-87d0-3c080109842d",
+    "name": "Kama",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_just_s03_kama_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The Kama from Juno Starwerk has won more \"Fan Favorite\" reader's poll from 'Long Haul Quarterly' than any other industrial quantum drive in its class.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_JUST_S03_Kama_SCItem",
+    "itemName": "qdrv_just_s03_kama_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "1a7eabcd-1c1f-4641-bf5b-41089a774fb6",
+    "name": "Khaos",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_rsi_s02_khaos_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "RSI's Khaos has been tuned to provide dependable performance with reliable construction. Once you've got this strapped in, you'll appreciate the order this quantum drive brings to the chaos of travel.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RSI_S02_Khaos_SCItem",
+    "itemName": "qdrv_rsi_s02_khaos_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "f3ceefa2-670f-47c5-8c13-a80c8cf93c52",
+    "name": "LightFire",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_acas_s01_lightfire_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cfc0122d-5275-415a-a656-3dcb3346feb5"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Ace Astrogation built the LightFire for pilots who like to push the edge, but not break the bank. Its focused design provides solid performance at the expense of the component's durability and stealth.",
+    "manufacturer": {
+      "uuid": "cfc0122d-5275-415a-a656-3dcb3346feb5",
+      "code": "ACAS",
+      "name": "Ace Astrogation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ACAS_S01_LightFire_SCItem",
+    "itemName": "qdrv_acas_s01_lightfire_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "aa2eb7d5-6591-45ed-a4db-abbb236cf83f",
+    "name": "Mauler Quantum Drive",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_s04_vncl_mauler.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "This Quantum Drive has been calibrated to allow for the Mauler to undertake long and short quantum travel as well as access jump points.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 4,
+        "minSize": 1,
+        "maxSize": 4,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_S04_VNCL_Mauler",
+    "itemName": "qdrv_s04_vncl_mauler",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "8f5a16f2-5a4d-4a7f-b625-94bae1d16506",
+    "name": "Metis",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_rsi_s03_metis_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "There's no room for error when bending space and time to travel incredible distances. So put your trust in RSI, a company that's delivered quality components to the public since the dawn of space flight.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RSI_S03_Metis_SCItem",
+    "itemName": "qdrv_rsi_s03_metis_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "50a21fb7-c45d-408a-8aa3-4d12e1728811",
+    "name": "Nova",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_raco_s02_nova_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57432775-b421-45cc-8616-ac2d35018193"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Don't draw attention to yourself with the Nova, which is RAMP Corporation's base, medium-sized stealth quantum drive.",
+    "manufacturer": {
+      "uuid": "57432775-b421-45cc-8616-ac2d35018193",
+      "code": "RACO",
+      "name": "RAMP Corporation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RACO_S02_Nova_SCItem",
+    "itemName": "qdrv_raco_s02_nova_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "16ba45f1-bd70-4b58-96d6-0ef822f59803",
+    "name": "Odyssey",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_tars_s02_odyssey_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Adventure amidst the stars awaits with the Odyssey quantum drive. Careful and continued refinement from the Tarsus team has kept this component on the cutting edge for centuries.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_TARS_S02_Odyssey_SCItem",
+    "itemName": "qdrv_tars_s02_odyssey_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "419bff00-12eb-43f7-b284-f8850519b9c6",
+    "name": "Pontes",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s03_pontes_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "When placed under stress tests, the proprietary alloys used by Wei-Tek to build the Pontes proved themselves against competitors in the same class.",
+    "manufacturer": {
+      "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91",
+      "code": "WETK",
+      "name": "Wei-Tek"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S03_Pontes_SCItem",
+    "itemName": "qdrv_wetk_s03_pontes_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "e4b7bb25-c233-458b-a2b0-b8534733d6be",
+    "name": "Quest",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_tars_s02_quest_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Why mess with perfection? Tarsus has been manufacturing the Quest drive for centuries to provide everyone an affordable medium-sized component to carry them on their adventures.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_TARS_S02_Quest_SCItem",
+    "itemName": "qdrv_tars_s02_quest_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "23652e98-de0a-4b72-a669-9a094cc7471d",
+    "name": "Ranger",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_tars_s03_ranger_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Rely on the Ranger to guide you through the stars. The quality and reliability of this classic Tarsus quantum drive has made it a ship staple for centuries.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_TARS_S03_Ranger_SCItem",
+    "itemName": "qdrv_tars_s03_ranger_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "4e256229-5224-40af-8806-72223f753da2",
+    "name": "Rush",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_arcc_s01_rush_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The Rush is a popular commercial quantum drive that lives up to its name.",
+    "manufacturer": {
+      "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0",
+      "code": "ARCC",
+      "name": "ArcCorp"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ARCC_S01_Rush_SCItem",
+    "itemName": "qdrv_arcc_s01_rush_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "95a43815-970e-4a70-87df-0658c32495d8",
+    "name": "Siren",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s01_siren_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Recent changes by Wei-Tek to the alloys used in the Siren have improved its performance without sacrificing durability, making it a respectable military-grade quantum drive.",
+    "manufacturer": {
+      "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91",
+      "code": "WETK",
+      "name": "Wei-Tek"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S01_Siren_SCItem",
+    "itemName": "qdrv_wetk_s01_siren_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "4e2d202e-4336-4afc-bada-fbb20450755f",
+    "name": "Sojourn",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_tars_s02_sojourn_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "When you explore a star system, it should be about the experiences, the sights, the memories. The Tarsus Sojourn quantum drive takes all the worry out of quantum travel so that you can focus on what's important, the journey.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_TARS_S02_Sojourn_SCItem",
+    "itemName": "qdrv_tars_s02_sojourn_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "83ecc7c9-7869-42c9-9b67-c58948a89e58",
+    "name": "SparkFire",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_acas_s02_sparkfire_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cfc0122d-5275-415a-a656-3dcb3346feb5"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The SparkFire quantum drive from Ace Astrogation delivers fined tuned performance at a reasonable price.",
+    "manufacturer": {
+      "uuid": "cfc0122d-5275-415a-a656-3dcb3346feb5",
+      "code": "ACAS",
+      "name": "Ace Astrogation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ACAS_S02_SparkFire_SCItem",
+    "itemName": "qdrv_acas_s02_sparkfire_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "1f6908a2-80b0-48c1-ad76-d93a6afcbfd7",
+    "name": "Spectre",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_raco_s01_spectre_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57432775-b421-45cc-8616-ac2d35018193"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The Spectre can't make your ship invisible, but it comes close. Expertly crafted by RAMP, this quantum drive disperses heat and hides IR and EM signatures to make it a great small component for those that want to go unnoticed.",
+    "manufacturer": {
+      "uuid": "57432775-b421-45cc-8616-ac2d35018193",
+      "code": "RACO",
+      "name": "RAMP Corporation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RACO_S01_Spectre_SCItem",
+    "itemName": "qdrv_raco_s01_spectre_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9ade5d70-fab6-43d5-9f12-72394fa2d5a0",
+    "name": "Spicule",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_raco_s02_spicule_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57432775-b421-45cc-8616-ac2d35018193"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Here one second and gone the next. That's what you'll get with the Spicule quantum drive, which RAMP engineered to keep the component's emission signature as low as possible.",
+    "manufacturer": {
+      "uuid": "57432775-b421-45cc-8616-ac2d35018193",
+      "code": "RACO",
+      "name": "RAMP Corporation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RACO_S02_Spicule_SCItem",
+    "itemName": "qdrv_raco_s02_spicule_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "f0790cc0-4ebd-45b9-8419-668635c7f04b",
+    "name": "SunFire",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_acas_s02_sunfire_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cfc0122d-5275-415a-a656-3dcb3346feb5"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Great performance and elegant design makes the Ace Astrogation SunFire quantum drive a favorite among race fans and enthusiasts.",
+    "manufacturer": {
+      "uuid": "cfc0122d-5275-415a-a656-3dcb3346feb5",
+      "code": "ACAS",
+      "name": "Ace Astrogation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ACAS_S02_SunFire_SCItem",
+    "itemName": "qdrv_acas_s02_sunfire_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "8ea47c7e-f70f-469d-abc2-911cc5013854",
+    "name": "TS-2",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s03_ts2_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Advanced protective plating provides the TS-2 with superior durability and protection against the elements and aggressors, making it an ideal quantum drive for those moments when danger calls.",
+    "manufacturer": {
+      "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91",
+      "code": "WETK",
+      "name": "Wei-Tek"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S03_TS2_SCItem",
+    "itemName": "qdrv_wetk_s03_ts2_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "d1b9fbc4-797b-4777-a9da-f2e58c095922",
+    "name": "Torrent",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_arcc_s02_torrent_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Whatever destination you choose, the ArcCorp Torrent quantum drive is a solid choice to help get you there direct and hassle-free.",
+    "manufacturer": {
+      "uuid": "0ade6e45-ecdd-42a9-9046-3e96dbe4f5d0",
+      "code": "ARCC",
+      "name": "ArcCorp"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_ARCC_S02_Torrent_SCItem",
+    "itemName": "qdrv_arcc_s02_torrent_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "68e9b393-0b32-457b-901b-bee326c88b00",
+    "name": "Tyche",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_rsi_s03_tyche_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The Tyche quantum drive harmoniously balances performance, durability, and stealth to create a well-rounded component capable of adeptly handling a variety of situations.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RSI_S03_Tyche_SCItem",
+    "itemName": "qdrv_rsi_s03_tyche_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "995c2de5-f7e6-4646-83e3-4627ba5a5865",
+    "name": "VK-00",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s01_vk00_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "When the stakes are high, Wei-Tek's advanced VK-00 quantum drive is the only choice you should trust to get you where you need to be.",
+    "manufacturer": {
+      "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91",
+      "code": "WETK",
+      "name": "Wei-Tek"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S01_VK00_SCItem",
+    "itemName": "qdrv_wetk_s01_vk00_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5d57c71c-7122-4567-86ee-0936091ee182",
+    "name": "Vesta",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_just_s03_vesta_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Ensure your goods get to where they need to go with the Vesta quantum drive. Juno Starwerk specifically designed the component to handle all the trials and tribulations of the long haul.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_JUST_S03_Vesta_SCItem",
+    "itemName": "qdrv_just_s03_vesta_scitem",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "0d1169c1-65e4-4ee0-bb1a-f967ab0f3c45",
+    "name": "Voyage",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_tars_s01_voyage_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Crafted by passionate people who have been leading the way in space exploration and travel for over six centuries, the Voyage by Tarsus is a quantum drive worthy of your next expedition.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_TARS_S01_Voyage_SCItem",
+    "itemName": "qdrv_tars_s01_voyage_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "ead4350a-695e-4d5d-86c3-e33f99d08217",
+    "name": "Vulcan",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_just_s01_vulcan_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Juno Starwerk designed the Vulcan to be both cost efficient and durable. It won't win any awards for its performance but can be trusted to get you to your destination.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_JUST_S01_Vulcan_SCItem",
+    "itemName": "qdrv_just_s01_vulcan_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "9e3ee84d-86f3-48f3-a4e0-e26899575c5b",
+    "name": "Wanderer",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_tars_s03_wanderer_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Tarsus carefully designed and tuned the Wanderer into an all-around solid quantum drive, making it one of the more popular components in their revered line-up.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_TARS_S03_Wanderer_SCItem",
+    "itemName": "qdrv_tars_s03_wanderer_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "f942fa3b-d450-4c4d-a797-49f1a4685d16",
+    "name": "Wayfare",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_tars_s01_wayfare_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Speed through space without breaking the bank. The Warfare is a small quantum drive from Tarsus that was specifically designed to help make space travel affordable for the masses.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_TARS_S01_Wayfare_SCItem",
+    "itemName": "qdrv_tars_s01_wayfare_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "fce50a6d-690e-4b2d-9104-f3743387e1f0",
+    "name": "XL-1",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s02_xl1_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Wei-Tek might be a new company, but their line of military-grade components is already gaining notoriety. The XL-1 is their premier medium quantum drive that expertly blends performance and durability.",
+    "manufacturer": {
+      "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91",
+      "code": "WETK",
+      "name": "Wei-Tek"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S02_XL1_SCItem",
+    "itemName": "qdrv_wetk_s02_xl1_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "2f4b842b-6261-402d-ab6d-f49c2770c011",
+    "name": "Yaluk",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_just_s02_yaluk_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "The bigger the haul, the harder your quantum drive has to work. With Juno Starwerk's Yaluk onboard, you'll know that you have a quantum drive that is up to the challenge of getting the job done.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_JUST_S02_Yaluk_SCItem",
+    "itemName": "qdrv_just_s02_yaluk_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "903b3f33-f3de-412f-8804-19090436c525",
+    "name": "Yeager",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_wetk_s02_yeager_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "Whether you're rushing to the rescue or simply patrolling through a sector, the Yeager quantum drive from Wei-Tek allows for greater performance when you need it most.",
+    "manufacturer": {
+      "uuid": "0f9ffe57-8542-4d83-a246-72568a5f2f91",
+      "code": "WETK",
+      "name": "Wei-Tek"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 2,
+        "minSize": 2,
+        "maxSize": 2,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_WETK_S02_Yeager_SCItem",
+    "itemName": "qdrv_wetk_s02_yeager_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "94b56098-d5c0-4796-a502-790cbccf34c6",
+    "name": "Zephyr",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "qdrv_raco_s01_zephyr_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "57432775-b421-45cc-8616-ac2d35018193"
+      }
+    ],
+    "type": "QuantumDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.QuantumDrive",
+    "description": "By minimizing emissions through an advanced reduced outflow filtration process, the RAMP Zephyr quantum drive helps ensure privacy while traveling wherever you go.",
+    "manufacturer": {
+      "uuid": "57432775-b421-45cc-8616-ac2d35018193",
+      "code": "RACO",
+      "name": "RAMP Corporation"
+    },
+    "ports": [
+      {
+        "name": "hardpoint_Jump_Drive",
+        "displayName": "Jump Module",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "QDRV_RACO_S01_Zephyr_SCItem",
+    "itemName": "qdrv_raco_s01_zephyr_scitem",
+    "size": 1,
+    "grade": 2
+  }
+]

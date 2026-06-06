@@ -1,0 +1,708 @@
+[
+  {
+    "uuid": "555a3bf1-722e-459b-b005-52d7a9da8a65",
+    "name": "ADO-5 Laser Mine",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_ltp_kinetic_nocarry_5m.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Grenade",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "he ADO-5, or commonly called ADOSS is a Laser Mine from Behring. It is a deadly tool you want to own to protect your precious goods, but you never want to accidentally step into. Where ADO stand for Area Denial Ordnance you can be sure that your property is well protected.\n\nThis deadly gadget is made of an light weight aluminum case that holds a strong explosive. It can be easily attached to any surface with our state of the art attachment technology.\n\nThe laser beam comes in predefined lengths for all your use cases, to provide a good variance for various room types, hallways or even giant hangars. \n\nHandle with care! Once activated the only way to turn it off is by destruction.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_ltp_kinetic_noCarry_5m",
+    "itemName": "behr_ltp_kinetic_nocarry_5m",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "94831bea-4116-4010-a699-e55d9a426aa8",
+    "name": "ADO-5 Laser Mine",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_ltp_kinetic_nocarry.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Grenade",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "he ADO-5, or commonly called ADOSS is a Laser Mine from Behring. It is a deadly tool you want to own to protect your precious goods, but you never want to accidentally step into. Where ADO stand for Area Denial Ordnance you can be sure that your property is well protected.\n\nThis deadly gadget is made of an light weight aluminum case that holds a strong explosive. It can be easily attached to any surface with our state of the art attachment technology.\n\nThe laser beam comes in predefined lengths for all your use cases, to provide a good variance for various room types, hallways or even giant hangars. \n\nHandle with care! Once activated the only way to turn it off is by destruction.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_ltp_kinetic_noCarry",
+    "itemName": "behr_ltp_kinetic_nocarry",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b0d64307-0e61-4bfc-a915-697d1073bfc1",
+    "name": "ADO-5 Laser Mine",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_ltp_kinetic_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "Grenade",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "he ADO-5, or commonly called ADOSS is a Laser Mine from Behring. It is a deadly tool you want to own to protect your precious goods, but you never want to accidentally step into. Where ADO stand for Area Denial Ordnance you can be sure that your property is well protected.\n\nThis deadly gadget is made of an light weight aluminum case that holds a strong explosive. It can be easily attached to any surface with our state of the art attachment technology.\n\nThe laser beam comes in predefined lengths for all your use cases, to provide a good variance for various room types, hallways or even giant hangars. \n\nHandle with care! Once activated the only way to turn it off is by destruction.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_ltp_kinetic_01",
+    "itemName": "behr_ltp_kinetic_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0c95b32a-568e-4ad8-87df-304a4dad67b4",
+    "name": "Cyan QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_blue.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Cyan QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Blue",
+    "itemName": "carryable_1h_cu_glowstick_blue",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d2e37335-ba9d-429b-9854-b4d93e43e19b",
+    "name": "Cyan QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_blue_active.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Cyan QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Blue_Active",
+    "itemName": "carryable_1h_cu_glowstick_blue_active",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3ac9916b-3670-4a2e-8cbe-435f7676dbc2",
+    "name": "Green QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_green_active.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Green QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Green_Active",
+    "itemName": "carryable_1h_cu_glowstick_green_active",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d1672c73-892b-41f5-ae26-4486b780c971",
+    "name": "Green QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_green.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Green QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Green",
+    "itemName": "carryable_1h_cu_glowstick_green",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3530c6a3-3223-4dea-ae01-47d3b821b0ae",
+    "name": "Luminalia Light Stick",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_luminalia.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Put the glow into \"Glow Festival\" with this festive Luminalia light stick. Turn it on and watch any room magically transform into a holiday wonderland.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.001,
+        "SCUConverted": 970,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Luminalia",
+    "itemName": "carryable_1h_cu_glowstick_luminalia",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "46691e82-b633-4d4a-b967-3fce30a0a01c",
+    "name": "MK-4 Frag Grenade",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_gren_frag_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "A continuation of the iconic hand grenade first produced by Behring in 2894, the MK-4 is an anti-personnel fragmentation grenade capable of saturating the kill-zone with lethal projectiles and a devastating concussive blast.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "grenade"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0009,
+        "SCUConverted": 900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_gren_frag_01",
+    "itemName": "behr_gren_frag_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4fcb60a4-f56d-4c2d-88c3-3a43b16a3d55",
+    "name": "Medivac Rescue Light",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_flare_medivac.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Utilizing multiple vibrant lights housed in a compact durable frame, the Rescue Light is capable at being seen from all directions in all kinds of hazardous atmospheric conditions, letting rescue teams know exactly where you are.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0033,
+        "SCUConverted": 3260,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Flare_Medivac",
+    "itemName": "carryable_1h_cu_flare_medivac",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0a90af88-7ae3-4590-8c5a-ac6cbe2fb67f",
+    "name": "Orange QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_orange.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Orange QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Orange",
+    "itemName": "carryable_1h_cu_glowstick_orange",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2a3d6a82-b18f-4475-a4f4-85c5b6019ed1",
+    "name": "Orange QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_orange_active.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Orange QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Orange_Active",
+    "itemName": "carryable_1h_cu_glowstick_orange_active",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "742670bd-0f9c-4209-a589-598bd9b27caf",
+    "name": "Pink QuikFlare",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_pink.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Pink QuikFlare from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Pink",
+    "itemName": "carryable_1h_cu_glowstick_pink",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3e98c2a9-4edb-4501-ab3d-99c2c54d1d26",
+    "name": "Red QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_red_active.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Red QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Red_Active",
+    "itemName": "carryable_1h_cu_glowstick_red_active",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "edbaa6ec-c3f3-45ec-b68d-8ab827dd08dc",
+    "name": "Red QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_red.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Red QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Red",
+    "itemName": "carryable_1h_cu_glowstick_red",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1a8b7ee2-0fab-45e8-aa79-0c24a4f4ffbc",
+    "name": "Scorch Plasma Grenade",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_gren_frag_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Kastak Arms Scorch plasma grenade is sure to be a devastating addition to your next battle. Once primed and ready, the Scorch will explode on impact, unleashing a burst of intense plasma damage on your target that leave a lingering hazard area behind.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "grenade"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0009,
+        "SCUConverted": 900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_gren_frag_01",
+    "itemName": "ksar_gren_frag_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "120353d3-4f38-42b1-a491-21ac01d758fa",
+    "name": "Yellow QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_yellow.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Yellow QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Yellow",
+    "itemName": "carryable_1h_cu_glowstick_yellow",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ec6dab4e-a4c2-4e4e-ab23-d9b573bd0b76",
+    "name": "Yellow QuikFlarePro",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_yellow_active.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Grenade",
+    "classification": "FPS.Weapon.Grenade",
+    "description": "Illuminate the way forward or signal for help with the Yellow QuikFlarePro from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse. The QuikFlarePro uses advanced tech to glow longer than regular flares.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility",
+      "glowstick"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Yellow_Active",
+    "itemName": "carryable_1h_cu_glowstick_yellow_active",
+    "size": 1,
+    "grade": 1
+  }
+]

@@ -1,0 +1,2844 @@
+[
+  {
+    "uuid": "1b6a6b76-f3fc-402c-a24a-204f2eeae6f7",
+    "name": "APX Fire Extinguisher",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "kegr_fire_extinguisher_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "The KE Group's APX Fire Extinguisher has been rated a best-in-class consumer grade safety equipment for well-over a decade making it the industry standard in fire prevention. Filled with a patented gaseous cooling compound, the extinguisher can rapidly smother any fire in sight. The digital screen on the device allows you to monitor the local temperature to help you contain and eliminate fire hazards.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "kegr_fire_extinguisher_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "root",
+        "displayName": "@Magazine Slot",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.013,
+        "SCUConverted": 13000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "kegr_fire_extinguisher_01",
+    "itemName": "kegr_fire_extinguisher_01",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "55a31baf-3a80-427c-8fdd-6e33de1e2b9a",
+    "name": "APX Fire Extinguisher",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "kegr_fire_extinguisher_01_igniter.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "The KE Group's APX Fire Extinguisher has been rated a best-in-class consumer grade safety equipment for well-over a decade making it the industry standard in fire prevention. Filled with a patented gaseous cooling compound, the extinguisher can rapidly smother any fire in sight. The digital screen on the device allows you to monitor the local temperature to help you contain and eliminate fire hazards.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "kegr_fire_extinguisher_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "root",
+        "displayName": "@Magazine Slot",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.013,
+        "SCUConverted": 13000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "kegr_fire_extinguisher_01_Igniter",
+    "itemName": "kegr_fire_extinguisher_01_igniter",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "48008537-1526-4712-9daf-ce57fdca18cb",
+    "name": "Cambio \"Heartthrob\" SRT",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_salvage_repair_01_store01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "Strip salvage and make repairs with the Cambio, a dual purpose salvage and repair tool (SRT) designed to collect and convert alloys and polymers found in scrap into recycled material composite that can either be sold or used to make quick repairs. The Cambio SRT features rapid stripping speeds and an impressive battery life, making it an essential gadget for mechanics and spacefarers.\n\nThe \"Heartthrob\" edition is a dreamy, shimmering violet; perfect for making friends and foes weak in the knees.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "grin_salvage_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.013,
+        "SCUConverted": 13000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_salvage_repair_01_store01",
+    "itemName": "grin_salvage_repair_01_store01",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "b8262c6e-ea03-441e-befd-8b4283d8e847",
+    "name": "Cambio SRT",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_salvage_repair_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "Strip salvage and make repairs with the Cambio, a dual purpose salvage and repair tool (SRT) designed to collect and convert alloys and polymers found in scrap into recycled material composite that can either be sold or used to make quick repairs. The Cambio SRT features rapid stripping speeds and an impressive battery life, making it an essential gadget for mechanics and spacefarers.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "grin_salvage_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.013,
+        "SCUConverted": 13000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_salvage_repair_01",
+    "itemName": "grin_salvage_repair_01",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "548225a8-d4d4-4e4a-818f-781f34c67dab",
+    "name": "MaxLift AA Support Tractor Beam",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_tractor_01_msn_rwd02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "Greycat's heavy duty tractor beam boasts industrial performance at a consumer-friendly price. With its longer-lasting battery and wider beam emitter, the MaxLift can easily manipulate heavier and bulkier items making it the perfect tool for long days of hauling cargo.\n\nThe AA Support edition features a sharp red coloring and is intended for those who assisted Levski during their time of need.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "grin_tractor_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0169,
+        "SCUConverted": 16862,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_tractor_01_msn_rwd02",
+    "itemName": "grin_tractor_01_msn_rwd02",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "321ec859-45dc-4dc6-bdc5-f5d1808365da",
+    "name": "MaxLift AA Transport Tractor Beam",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_tractor_01_msn_rwd01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "Greycat's heavy duty tractor beam boasts industrial performance at a consumer-friendly price. With its longer-lasting battery and wider beam emitter, the MaxLift can easily manipulate heavier and bulkier items making it the perfect tool for long days of hauling cargo.\n\nThe AA Transport edition features a metallic green coloring and was intended for those who assisted Alliance Aid's Transport Division during Levski's time of need.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "grin_tractor_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0169,
+        "SCUConverted": 16862,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_tractor_01_msn_rwd01",
+    "itemName": "grin_tractor_01_msn_rwd01",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "685eb9f6-e072-4e12-a580-183b49cf3f37",
+    "name": "MaxLift Keystone Tractor Beam",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_tractor_01_store01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "Greycat's heavy duty tractor beam boasts industrial performance at a consumer-friendly price. With its longer-lasting battery and wider beam emitter, the MaxLift can easily manipulate heavier and bulkier items making it the perfect tool for long days of hauling cargo.\n\nThe Keystone edition features a white, gray and blue finish with URW logos.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "grin_tractor_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0169,
+        "SCUConverted": 16862,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_tractor_01_store01",
+    "itemName": "grin_tractor_01_store01",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "27adea05-f94d-4439-872d-b043a631c34f",
+    "name": "MaxLift Tractor Beam",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_tractor_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "Greycat's heavy duty tractor beam boasts industrial performance at a consumer-friendly price. With its longer-lasting battery and wider beam emitter, the MaxLift can easily manipulate heavier and bulkier items making it the perfect tool for long days of hauling cargo.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "grin_tractor_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0169,
+        "SCUConverted": 16862,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_tractor_01",
+    "itemName": "grin_tractor_01",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "96ceb011-ae61-45eb-85c3-21093623b4b8",
+    "name": "Pink QuikFlare",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_pink_active.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "Illuminate the way forward or signal for help with the Pink QuikFlare from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Pink_Active",
+    "itemName": "carryable_1h_cu_glowstick_pink_active",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ae38dde9-256e-4431-8dc7-a6f2ca1e26b5",
+    "name": "Pink QuikFlare",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "carryable_1h_cu_glowstick_pink_active_prison.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "Illuminate the way forward or signal for help with the Pink QuikFlare from Shubin Interstellar. For centuries, miners have counted on this flare as part of their core toolkit, thanks to its tried and true design and durability that ensures it stays ablaze in the various harsh weather and difficult atmospheric conditions encountered across the 'verse.",
+    "manufacturer": {
+      "uuid": "ab35f85f-919f-4457-8d58-4e885ea6c5c0",
+      "code": "SHIN",
+      "name": "Shubin Interstellar"
+    },
+    "tags": [
+      "utility"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Carryable_1H_CU_Glowstick_Pink_Active_Prison",
+    "itemName": "carryable_1h_cu_glowstick_pink_active_prison",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c9c0d8b0-77c4-4e9f-9bb4-64a7a6e81b67",
+    "name": "Pyro RYT \"ArcCorp\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_red_orange01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier. This special edition features ArcCorp branding.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_red_orange01",
+    "itemName": "grin_multitool_01_red_orange01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "044b2357-9b52-4b77-8829-267ff25d5ab3",
+    "name": "Pyro RYT \"Black Cherry\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_black01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier. The \"Black Cherry\" edition is matte black with colorful pops of red.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_black01",
+    "itemName": "grin_multitool_01_black01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "921ca4aa-79cb-4039-a877-3d424bb4cbe5",
+    "name": "Pyro RYT \"Bloodline\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_red01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_red01",
+    "itemName": "grin_multitool_01_red01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "81e731fa-b0f9-40ec-b625-9b7e43f81adb",
+    "name": "Pyro RYT \"Crusader\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_blue_white01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier. This special edition features Crusader branding.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_blue_white01",
+    "itemName": "grin_multitool_01_blue_white01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d82df0dd-441d-4fe9-b6af-708eedea3245",
+    "name": "Pyro RYT \"Ghost\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_white01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_white01",
+    "itemName": "grin_multitool_01_white01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "7b8a3cc5-7083-4293-97e7-c1b8a26daba5",
+    "name": "Pyro RYT \"Harvester\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_orange01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier. The \"Harvester\" edition blends orange and black.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_orange01",
+    "itemName": "grin_multitool_01_orange01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ed9ecf85-2dbe-4859-99ae-49b5a108562c",
+    "name": "Pyro RYT \"Hurston\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_grey_yellow01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier. This special edition features Hurston branding.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_grey_yellow01",
+    "itemName": "grin_multitool_01_grey_yellow01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "81881090-96fb-4962-9528-e75e59451f28",
+    "name": "Pyro RYT \"Mirage\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_brown01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_brown01",
+    "itemName": "grin_multitool_01_brown01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "953243bc-1a08-43d5-a074-e6d072e2e04c",
+    "name": "Pyro RYT \"QV\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_reward01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier. The \"QV\" edition consists of a carbon black and industrial yellow, with the defunct QV Planet Services' logo branded on top.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_reward01",
+    "itemName": "grin_multitool_01_reward01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "38fd0efd-1c7c-4f6f-80d3-acc0cf1841a3",
+    "name": "Pyro RYT \"Quicksilver\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_silver01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier. The \"Quicksilver\" is grey with black accents.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_silver01",
+    "itemName": "grin_multitool_01_silver01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "14c13be2-7752-4cca-902d-f5afd51a3929",
+    "name": "Pyro RYT \"microTech\" Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_white_blue01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier. This special edition features microTech branding.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_white_blue01",
+    "itemName": "grin_multitool_01_white_blue01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "396ccb0d-c251-484d-998e-cc3616a37ee5",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01",
+    "itemName": "grin_multitool_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3a2dacbb-45ce-419e-b587-b9237b41e373",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_ai.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_AI",
+    "itemName": "grin_multitool_01_ai",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "410cc514-6a00-441a-8128-ac11797f844a",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_default_salvage_repair.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_default_salvage_repair",
+    "itemName": "grin_multitool_01_default_salvage_repair",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "505e4ea1-b6ec-4a34-9484-31b0234e8235",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_default_cutter_ai.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_default_cutter_AI",
+    "itemName": "grin_multitool_01_default_cutter_ai",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5a58baa2-9db8-48b1-9b59-08d556ed88b4",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_energy_placeholder.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_energy_placeholder",
+    "itemName": "grin_multitool_01_energy_placeholder",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6b5469c0-8fdb-4062-8e7d-8c59ad324faf",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_default_cutter.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_default_cutter",
+    "itemName": "grin_multitool_01_default_cutter",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6ca733b3-bc20-4c78-bf03-3a348e458786",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_default_charge_drain.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_default_charge_drain",
+    "itemName": "grin_multitool_01_default_charge_drain",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "995ece66-0103-4e5c-bcc1-826827cd6c29",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_default_grapple.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_default_grapple",
+    "itemName": "grin_multitool_01_default_grapple",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ac7cfbb6-0617-462f-bcc3-9fa2d5bfe082",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_default_healing.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_default_healing",
+    "itemName": "grin_multitool_01_default_healing",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "dc0b1117-8590-43c7-9c68-7644ed8c89aa",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_default_tractorbeam.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_default_tractorbeam",
+    "itemName": "grin_multitool_01_default_tractorbeam",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f2970f69-4761-4ed9-8b28-53db4ac97322",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_default_tractorbeam_maelstromtest.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_default_tractorbeam_maelstromtest",
+    "itemName": "grin_multitool_01_default_tractorbeam_maelstromtest",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f35e3168-edd8-4e3d-a99a-28de49ed4d70",
+    "name": "Pyro RYT Multi-Tool",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_default_mining.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "ATTACHMENTS SOLD SEPARATELY!\n\nThe Pyro from Greycat Industrial is a pistol-sized power tool for the modern space engineer that is capable of charging, cutting and patching; achieving a multitude of uses thanks to its wide assortment of attachments. Perfect for making a tough job a little bit easier.",
+    "manufacturer": {
+      "uuid": "d8eca6d3-b40c-46c0-953e-ef5840c1fa63",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "stocked",
+      "multitool",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "weapon_action_attachment",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "module_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "canister_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_default_mining",
+    "itemName": "grin_multitool_01_default_mining",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "28b8d79c-9bf8-4914-bc34-544a0c93ba2b",
+    "name": "XDL \"Forest\" Monocular Rangefinder",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_binoculars_01_tint03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "The highly accurate XDL Monocular Rangefinder from Behring is as suitable on an expedition as it is on the battlefield. Ruggedly constructed with high-quality lenses, easy-to-read display, and a light-amplification mode, the XDL provides 10x magnification to reliably provide exact-distance laser measurements on faraway targets.\n\nThe Forest edition features a two-tone light and dark green finish.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "binoculars"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 3,
+        "minSize": 1,
+        "maxSize": 3,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_binoculars_01_tint03",
+    "itemName": "behr_binoculars_01_tint03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b226305b-c44e-4990-829e-732c31d04d8a",
+    "name": "XDL \"Mark I\" Monocular Rangefinder",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_binoculars_01_collector01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "The highly accurate XDL Monocular Rangefinder from Behring is as suitable on an expedition as it is on the battlefield. Ruggedly constructed with high-quality lenses, easy-to-read display, and a light-amplification mode, the XDL provides 10x magnification to reliably provide exact-distance laser measurements on faraway targets.\n\nThe Mark I edition features a grey and steel-blue finish.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "binoculars"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 3,
+        "minSize": 1,
+        "maxSize": 3,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_binoculars_01_collector01",
+    "itemName": "behr_binoculars_01_collector01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9bfcc85e-9595-4858-853f-ec2530f6db40",
+    "name": "XDL \"Snowfall\" Monocular Rangefinder",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_binoculars_01_tint01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "The highly accurate XDL Monocular Rangefinder from Behring is as suitable on an expedition as it is on the battlefield. Ruggedly constructed with high-quality lenses, easy-to-read display, and a light-amplification mode, the XDL provides 10x magnification to reliably provide exact-distance laser measurements on faraway targets.\n\nThe Snowfall edition features a pristine white finish.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "binoculars"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 3,
+        "minSize": 1,
+        "maxSize": 3,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_binoculars_01_tint01",
+    "itemName": "behr_binoculars_01_tint01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "89321e56-3758-4c3e-8d8c-89948518c734",
+    "name": "XDL \"Tactical\" Monocular Rangefinder",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_binoculars_01_tint02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "The highly accurate XDL Monocular Rangefinder from Behring is as suitable on an expedition as it is on the battlefield. Ruggedly constructed with high-quality lenses, easy-to-read display, and a light-amplification mode, the XDL provides 10x magnification to reliably provide exact-distance laser measurements on faraway targets.\n\nThe Tactical edition features a black finish.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "binoculars"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 3,
+        "minSize": 1,
+        "maxSize": 3,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_binoculars_01_tint02",
+    "itemName": "behr_binoculars_01_tint02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "08124949-6620-431c-96e3-65107e22dc9d",
+    "name": "XDL Monocular Rangefinder",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_binoculars_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Gadget",
+    "classification": "FPS.Weapon.Gadget",
+    "description": "The highly accurate XDL Monocular Rangefinder from Behring is as suitable on an expedition as it is on the battlefield. Ruggedly constructed with high-quality lenses, easy-to-read display, and a light-amplification mode, the XDL provides 10x magnification to reliably provide exact-distance laser measurements on faraway targets.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "binoculars"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 3,
+        "minSize": 1,
+        "maxSize": 3,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_binoculars_01",
+    "itemName": "behr_binoculars_01",
+    "size": 1,
+    "grade": 1
+  }
+]

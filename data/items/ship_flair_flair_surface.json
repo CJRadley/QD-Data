@@ -1,0 +1,668 @@
+[
+  {
+    "uuid": "8d0faf7c-78be-4768-8291-1545f84c7487",
+    "name": "Armin Trask Action Figure",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_actn_figure_outpost_worker_cen.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "Not every hero can be found dogfighting through space, some heroes can see every day. Part of Takuetsu's Citizen Series, this exquisitely crafted figure depicts an outpost worker doing what they do best: surviving. Modeled with a Gyson softshell helmet and multitool, this worker's ready to tackle all the hardships and repairs needed to maintain an outpost in an inhospitable environment.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "Flair",
+      "ActionFigure"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Actn_Figure_Outpost_Worker_Cen",
+    "itemName": "flair_actn_figure_outpost_worker_cen",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1ad2701e-8e09-4a8f-b652-307682e024c1",
+    "name": "Armin Trask Action Figure (Imperator Edition)",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_actn_figure_outpost_worker_imp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "Not every hero can be found dogfighting through space, some heroes can see every day. Part of Takuetsu's Citizen Series, this exquisitely crafted figure depicts an outpost worker doing what they do best: surviving. Modeled with a Gyson softshell helmet and multitool, this worker's ready to tackle all the hardships and repairs needed to maintain an outpost in an inhospitable environment.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "Flair",
+      "ActionFigure"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Actn_Figure_Outpost_Worker_Imp",
+    "itemName": "flair_actn_figure_outpost_worker_imp",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6a9879bf-e148-4702-ae65-854c1fedd28b",
+    "name": "Bravo Team Tank Action Figure",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_actn_figure_sm_b_team_tank_cen.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "Bring your favorite Star Marine character into your home with this collectible statue. Developed in close conjunction with Electronic Access and using the original assets from the smash video game, this meticulously detailed model is crafted out of polyresin and fiberglass and features the CDS' devastating ADP-mk4 heavy armor recently added to the game.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "Flair",
+      "ActionFigure"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Actn_Figure_SM_B_Team_Tank_Cen",
+    "itemName": "flair_actn_figure_sm_b_team_tank_cen",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ddd355af-0b39-40a5-8e37-ff43460cc2a2",
+    "name": "Bravo Team Tank Action Figure (Imperator Edition)",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_actn_figure_sm_b_team_tank_imp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "Bring your favorite Star Marine character into your home with this collectible statue. Developed in close conjunction with Electronic Access and using the original assets from the smash video game, this meticulously detailed model is crafted out of polyresin and fiberglass and features the CDS' devastating ADP-mk4 heavy armor recently added to the game.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "Flair",
+      "ActionFigure"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Actn_Figure_SM_B_Team_Tank_Imp",
+    "itemName": "flair_actn_figure_sm_b_team_tank_imp",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e2cba4ad-80cd-4b69-b4f3-c4717910e09b",
+    "name": "Carrack Plushie",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "plushy_carrack_1_a_uncarryable.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "Encourage an adventurous spirit with this soft and squeezable Carrack plushie modeled after Anvil's classic exploration ship.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.01,
+        "SCUConverted": 1,
+        "Unit": "cSCU"
+      }
+    },
+    "className": "plushy_carrack_1_a_uncarryable",
+    "itemName": "plushy_carrack_1_a_uncarryable",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "e31204f1-2249-4421-b5d1-8a50928dbe4a",
+    "name": "Celestial Sextant",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_sextant_uncarryable.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "High tech innovators microTech pay homage to the past with this sextant, an ancient Earth instrument used for celestial navigation. It was designed with modern materials that help stabilize the device and stop warping due to extreme weather conditions.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Sextant_uncarryable",
+    "itemName": "flair_sextant_uncarryable",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "048c4751-5f01-4d6d-83d9-7711c5cb7c85",
+    "name": "Coffee Machine",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "orig_machine_coffee_2_a.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "$slot_mug",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "orig_machine_coffee_2_a",
+    "itemName": "orig_machine_coffee_2_a",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "73608569-056b-4f03-aaaf-8ee151c7efd6",
+    "name": "Coffee Machine",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "orig_machine_coffee_3_a.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "$slot_mug",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "orig_machine_coffee_3_a",
+    "itemName": "orig_machine_coffee_3_a",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8c2ed7d8-d9e3-4b0c-af9f-696919d6060d",
+    "name": "Coffee Machine",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "orig_machine_coffee_1_a.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "webcustom",
+      "300Series_CoffeeMachine"
+    ],
+    "ports": [
+      {
+        "name": "$slot_mug",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "orig_machine_coffee_1_a",
+    "itemName": "orig_machine_coffee_1_a",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9f5344d4-9b1a-443f-83e6-d71ede4e5121",
+    "name": "Coffee Machine",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "orig_machine_coffee_1_b.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "$slot_mug",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "orig_machine_coffee_1_b",
+    "itemName": "orig_machine_coffee_1_b",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a73420d6-d251-4056-8d7d-abc07b40af9f",
+    "name": "Coffee Machine",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "orig_machine_coffee_3_b.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "$slot_mug",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "orig_machine_coffee_3_b",
+    "itemName": "orig_machine_coffee_3_b",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "fa9b45e9-8db4-4013-834b-a7de7faccbec",
+    "name": "Coffee Machine",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "orig_machine_coffee_2_b.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "$slot_mug",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "orig_machine_coffee_2_b",
+    "itemName": "orig_machine_coffee_2_b",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "985b24ff-d7a1-4aad-8e27-5187c38fdaf4",
+    "name": "Recon Marine Action Figure",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_actn_figure_uee_recon_marine_cen.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "Outside of outright planetary invasion, the UEE Marines' Recon Division train extensively in infiltration operations when a smaller footprint is needed. These highly-trained soldiers are experts in sabotage, intelligence gathering, and close-quarter combat. This exclusive figure in Takuetsu's Military Might series depicts one of these ghost-like marines. Adorned in period accurate combat suit, this Recon Marine's ready to cause trouble wherever you put them.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "Flair",
+      "ActionFigure"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Actn_Figure_UEE_Recon_Marine_Cen",
+    "itemName": "flair_actn_figure_uee_recon_marine_cen",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9f1bb9ff-022a-4f67-a362-3824437f13c6",
+    "name": "Recon Marine Action Figure (Imperator Edition)",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_actn_figure_uee_recon_marine_imp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "Outside of outright planetary invasion, the UEE Marines' Recon Division train extensively in infiltration operations when a smaller footprint is needed. These highly-trained soldiers are experts in sabotage, intelligence gathering, and close-quarter combat. This exclusive figure in Takuetsu's Military Might series depicts one of these ghost-like marines. Adorned in period accurate combat suit, this Recon Marine's ready to cause trouble wherever you put them.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "Flair",
+      "ActionFigure"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Actn_Figure_UEE_Recon_Marine_Imp",
+    "itemName": "flair_actn_figure_uee_recon_marine_imp",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d2510829-b218-4756-ba15-6d99c0a32098",
+    "name": "Vanduul Shipkiller Action Figure",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_actn_figure_vncl_shipkiller_cen.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "Get closer than you'd ever want with this stunning replica Vanduul Warrior. Meticulously sculpted with a keen attention to detail, this poseable fighter was released as part of Takuetsu's Universe Series of replica figures and comes with a fearsome lance used during Vanduul boarding attacks.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "Flair",
+      "ActionFigure"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Actn_Figure_Vncl_Shipkiller_Cen",
+    "itemName": "flair_actn_figure_vncl_shipkiller_cen",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ba53cf84-af38-4da7-96e5-e27070a8e138",
+    "name": "Vanduul Shipkiller Action Figure (Imperator Edition)",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_actn_figure_vncl_shipkiller_imp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Surface",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Surface",
+    "description": "Get closer than you'd ever want with this stunning replica Vanduul Warrior. Meticulously sculpted with a keen attention to detail, this poseable fighter was released as part of Takuetsu's Universe Series of replica figures and comes with a fearsome lance used during Vanduul boarding attacks.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "Flair",
+      "ActionFigure"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Actn_Figure_Vncl_Shipkiller_Imp",
+    "itemName": "flair_actn_figure_vncl_shipkiller_imp",
+    "size": 1,
+    "grade": 1
+  }
+]

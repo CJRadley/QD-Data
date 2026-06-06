@@ -1,0 +1,14 @@
+{
+  "description": "Explicit item exclude list for build_items.py. Add UUIDs, names, class names, source paths, or substring rules here.",
+  "entries": [
+    {
+      "contains": "GATS_BallisticGatling_Mounted_"
+    },
+    {
+      "contains": "LowPoly"
+    },
+    {
+      "contains": "Turret"
+    }
+  ]
+}

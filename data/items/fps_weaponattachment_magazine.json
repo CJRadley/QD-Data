@@ -1,0 +1,2365 @@
+[
+  {
+    "uuid": "0b501ac3-57ff-4fe1-be90-faed3467c4b8",
+    "name": null,
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "glsn_shotgun_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "glsn_shotgun_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 610,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "glsn_shotgun_ballistic_01_mag",
+    "itemName": "glsn_shotgun_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c12a76b1-80b2-4db5-9648-20a1cd0f4d67",
+    "name": "A03 Sniper Rifle Magazine (15 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_sniper_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Gemini A03 sniper rifle holds fifteen 7mm rounds.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "gmni_sniper_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 610,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_sniper_ballistic_01_mag",
+    "itemName": "gmni_sniper_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a205d0b4-7157-4e5a-9e40-57bb6b4fbb55",
+    "name": "APX Fire Extinguisher Canister",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "kegr_fire_extinguisher_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This canister refills the APX Fire Extinguisher with a full tank of the KE Group's patented cooling compound.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "kegr_fire_extinguisher_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 0,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "kegr_fire_extinguisher_01_mag",
+    "itemName": "kegr_fire_extinguisher_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2308fcbc-cc02-41c1-9a5e-3a14507fc4f4",
+    "name": "Animus Missile Launcher Magazine (3 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_special_ballistic_02_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Animus missile launcher holds three missiles.",
+    "manufacturer": {
+      "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e",
+      "code": "APAR",
+      "name": "Apocalypse Arms"
+    },
+    "tags": [
+      "apar_special_ballistic_02",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "missile_01",
+        "displayName": "@Missile 1",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "missile_02",
+        "displayName": "@Missile 2",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "missile_03",
+        "displayName": "@Missile 3",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 530,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_special_ballistic_02_mag",
+    "itemName": "apar_special_ballistic_02_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e15e874d-a0c1-4f91-939b-b04bf7a9e839",
+    "name": "Arclight Pistol Battery (30 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This plasma cell has enough capacity for the Klaus & Werner Arclight pistol to fire 30 rounds before needing a recharge.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "klwe_pistol_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 90,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_mag",
+    "itemName": "klwe_pistol_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "66f0410b-bcd9-4be5-96ed-aab6f65f3420",
+    "name": "Arrowhead Sniper Rifle Battery (16 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_sniper_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This compact power source provides the Klaus & Werner Arrowhead rifle enough energy for 16 long-range precise shots.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "klwe_sniper_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_sniper_energy_01_mag",
+    "itemName": "klwe_sniper_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8177489f-ed83-44ac-afd4-2b32a80fa0a6",
+    "name": "Atzkav Sniper Rifle Battery (8 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_sniper_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery for the Atzkav Sniper Rifle holds enough electron energy for 8 rounds.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "lbco_sniper_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_sniper_energy_01_mag",
+    "itemName": "lbco_sniper_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "38555f2d-975f-4e3c-8d04-8196b59b17c6",
+    "name": "BR-2 Shotgun Magazine (12 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_shotgun_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring BR-2 shotgun holds twelve 12-gauge rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_shotgun_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0024,
+        "SCUConverted": 2400,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_shotgun_ballistic_01_mag",
+    "itemName": "behr_shotgun_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "85172716-2759-4dba-9c99-a9c64dd06143",
+    "name": "BR-2 Shotgun Magazine (12 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "vlk_spewgun_ballistic_01_mag_adult.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring BR-2 shotgun holds twelve 12-gauge rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_shotgun_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0024,
+        "SCUConverted": 2400,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "vlk_spewgun_ballistic_01_mag_adult",
+    "itemName": "vlk_spewgun_ballistic_01_mag_adult",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8ff2bb56-65e6-43b6-8516-c172efbe14bc",
+    "name": "BR-2 Shotgun Magazine (12 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "vlk_spewgun_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring BR-2 shotgun holds twelve 12-gauge rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_shotgun_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0024,
+        "SCUConverted": 2400,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "vlk_spewgun_ballistic_01_mag",
+    "itemName": "vlk_spewgun_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ab85897c-940f-426e-962b-b3a2d459036c",
+    "name": "BR-2 Shotgun Magazine (12 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "vlk_spewgun_ballistic_01_mag_juvi.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring BR-2 shotgun holds twelve 12-gauge rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_shotgun_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0024,
+        "SCUConverted": 2400,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "vlk_spewgun_ballistic_01_mag_juvi",
+    "itemName": "vlk_spewgun_ballistic_01_mag_juvi",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2f4ed822-21bb-4b47-8d9b-ef75114222f6",
+    "name": "Boomtube Rocket",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_special_ballistic_01_rocket.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "Made for the Boomtube launcher, this \"rocket\" is pretty much three grenades strapped together. Good luck!",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "none_special_ballistic_01_rocket"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 530,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_special_ballistic_01_rocket",
+    "itemName": "none_special_ballistic_01_rocket",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3f4a69ef-0bcf-4cd6-a272-782f6641c242",
+    "name": "C54 SMG Magazine (50 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_smg_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the C54 SMG holds fifty 10mm rounds.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "gmni_smg_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 610,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_smg_ballistic_01_mag",
+    "itemName": "gmni_smg_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "100037d0-d9c1-400d-a29a-c2ea3b621753",
+    "name": "Cambio SRT Canister",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_tool_resource_salvage_repair_01_filled.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "Canister used by the Cambio SRT to store recycle material composite (RMC) reclaimed from scrap. Contents can be sold or used to make repairs.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_tool_salvage_01_canister"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0012,
+        "SCUConverted": 1200,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_tool_resource_salvage_repair_01_filled",
+    "itemName": "grin_tool_resource_salvage_repair_01_filled",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "891a1422-3980-4756-84b2-04dd07ad7177",
+    "name": "Cambio SRT Canister",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_tool_resource_salvage_repair_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "Canister used by the Cambio SRT to store recycle material composite (RMC) reclaimed from scrap. Contents can be sold or used to make repairs.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_tool_salvage_01_canister"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0012,
+        "SCUConverted": 1200,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_tool_resource_salvage_repair_01",
+    "itemName": "grin_tool_resource_salvage_repair_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5ea0d020-8e9c-4a33-8fad-757651e1088d",
+    "name": "Cambio-Lite SRT Canister",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_resource_salvage_repair_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "Canister used in conjunction with the Pyro RYT Multi-Tool and Cambio-Lite SRT attachment to store recycle material composite (RMC) reclaimed from scrap. Contents can be sold or used to make repairs.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_multitool_01",
+      "multitool_resource"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 300,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_resource_salvage_repair_01",
+    "itemName": "grin_multitool_resource_salvage_repair_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c1de56e1-e20f-4c8c-bbb8-c0584e38725d",
+    "name": "Cambio-Lite SRT Canister",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_resource_salvage_repair_01_filled.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "Canister used in conjunction with the Pyro RYT Multi-Tool and Cambio-Lite SRT attachment to store recycle material composite (RMC) reclaimed from scrap. Contents can be sold or used to make repairs.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_multitool_01",
+      "multitool_resource"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 300,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_resource_salvage_repair_01_filled",
+    "itemName": "grin_multitool_resource_salvage_repair_01_filled",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "680e69e1-4bf5-4647-92bc-989d1e4a5faa",
+    "name": "Cambrio SRT Battery",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_tool_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This replacement battery powers Greycat's Cambrio salvage and repair tool, allowing your work to continue unabated.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_salvage_repair_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 280,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_tool_01_mag",
+    "itemName": "grin_tool_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "90b873da-1d15-48ba-86f5-f5633e958c33",
+    "name": "Coda Pistol Magazine (6 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_pistol_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Kastak Arms Coda holds six .50 caliber rounds.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "ksar_pistol_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 220,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_pistol_ballistic_01_mag",
+    "itemName": "ksar_pistol_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "31b73bfe-da55-4cb0-a19d-1c6543ca1fb9",
+    "name": "Custodian SMG Magazine (60 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_smg_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "Replacement battery for the Custodian, Kastak Arms' compact energy snub rifle.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "ksar_smg_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_smg_energy_01_mag",
+    "itemName": "ksar_smg_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1b00b884-79eb-4b3b-916f-1b3ebe4c7c76",
+    "name": "Deadrig Shotgun Magazine (8 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_shotgun_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Deadrig shotgun comes pre-loaded with eight 12-gauge shells.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "none_shotgun_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 610,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_shotgun_ballistic_01_mag",
+    "itemName": "none_shotgun_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b62224ba-5c56-4306-857a-70de7d570767",
+    "name": "Demeco LMG Battery (100 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_lmg_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This is a replacement battery for Klaus & Werner's iconic light machine gun, the Demeco.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "klwe_lmg_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_lmg_energy_01_mag",
+    "itemName": "klwe_lmg_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "86eec5f7-3dd0-40f2-a433-3dc143c0d231",
+    "name": "Devastator Shotgun Battery (12 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_shotgun_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This high-voltage plasma capacitor allows the Kastak Arms Devastator shotgun to fire twelve standard shots, or fewer over-charged shots.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "ksar_shotgun_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_shotgun_energy_01_mag",
+    "itemName": "ksar_shotgun_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "daa0fe47-d6f7-44eb-a3d6-e3e13724a6ba",
+    "name": "F55 LMG Magazine (150 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_lmg_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Gemini F55 LMG holds one hundred and fifty 5mm rounds.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "gmni_lmg_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_lmg_ballistic_01_mag",
+    "itemName": "gmni_lmg_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b5f37920-ba9a-4a07-85e9-4d09f8e2f5ad",
+    "name": "FS-9 Magazine (75 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_lmg_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring FS-9 LMG holds seventy five 5mm rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_lmg_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_lmg_ballistic_01_mag",
+    "itemName": "behr_lmg_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "923fcb3c-ad02-4a9a-96c2-1fb61fb6c794",
+    "name": "Fresnel Energy LMG Battery (165 Cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_lmg_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery for the Fresnel Energy LMG holds enough energy for 165 shots.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "volt_lmg_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_lmg_energy_01_mag",
+    "itemName": "volt_lmg_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "aff2521e-2e7a-40d5-98a1-9a6a379a2f01",
+    "name": "GP-33 MOD Grenade Launcher Magazine (6 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_glauncher_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the GP-33 MOD holds six 40mm grenades.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_glauncher_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0024,
+        "SCUConverted": 2400,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_glauncher_ballistic_01_mag",
+    "itemName": "behr_glauncher_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0988e9ce-5f5d-4eb8-83a7-dc70f187579d",
+    "name": "Gallant Rifle Battery (45 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_rifle_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This high-capacity battery sets itself apart by powering the Klaus & Werner Gallant energy rifle for 45 shots per charge.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "klwe_rifle_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_rifle_energy_01_mag",
+    "itemName": "klwe_rifle_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "91cfb7dc-660b-4505-b86a-6028c9a3f54d",
+    "name": "Karna Rifle Battery (35 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_rifle_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This is a replacement battery for Kastak Arms' plasma assault rifle, the Karna.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "ksar_rifle_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_rifle_energy_01_mag",
+    "itemName": "ksar_rifle_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c40b7e8e-0f04-43d7-ac3a-7ffb8df071d8",
+    "name": "Killshot Rifle Magazine (45 Cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_rifle_multi_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Killshot rifle comes pre-loaded with forty-five rounds.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "none_rifle_multi_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_rifle_multi_01_mag",
+    "itemName": "none_rifle_multi_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "068c28b8-3ea3-409a-b08d-1d53ae1e3303",
+    "name": "LH86 Pistol Magazine (25 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This combat-rated magazine for the Gemini LH86 holds twenty five 10mm rounds.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "gmni_pistol_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 90,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_mag",
+    "itemName": "gmni_pistol_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "03fc4136-a491-4713-b278-ef7e4333431d",
+    "name": "LifeGuard Refill",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_resource_healing_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This vial is used to refill the LifeGuard medical multi-tool attachment with CureLife Pancea MedGel.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_multitool_01",
+      "multitool_resource"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_resource_healing_01",
+    "itemName": "grin_multitool_resource_healing_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1d1e4e17-9258-4ee8-8461-fc866b6d332f",
+    "name": "Lumin V SMG Battery (45 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_smg_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "Replacement battery for Klaus & Werner's Lumin V SMG.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "klwe_smg_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_smg_energy_01_mag",
+    "itemName": "klwe_smg_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c3ba088f-3a92-412b-90a8-de468d76ec2c",
+    "name": "MaxLift Tractor Beam Battery",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_tractor_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This replacement battery powers Greycat's MaxLift tractor beam, so you can keep working without any delay.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_tractor_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 280,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_tractor_01_mag",
+    "itemName": "grin_tractor_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "73267ade-62c9-4ea3-9aaf-9469bf878d31",
+    "name": "Novian Bolt Magazine (5 Cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "utfl_crossbow_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Novian crossbow comes preloaded with five bolts.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "utfl_crossbow_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 600,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "utfl_crossbow_ballistic_01_mag",
+    "itemName": "utfl_crossbow_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1f8845fb-22de-4c73-b6e6-ed1d1b066808",
+    "name": "P4-AR Magazine (40 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_rifle_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring P4-AR rifle holds fourty 5.56mm cartridges.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_rifle_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_rifle_ballistic_01_mag",
+    "itemName": "behr_rifle_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b038fea7-2e2f-4b47-b90d-4bb39bde3229",
+    "name": "P6-LR Magazine (8 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_sniper_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring P6-LR sniper rifle holds eight rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_sniper_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_sniper_ballistic_01_mag",
+    "itemName": "behr_sniper_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "dd21edb8-a0ba-42ab-a02a-bec325e96c87",
+    "name": "P8-AR Rifle Magazine (15 Cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_rifle_ballistic_02_mag_civilian.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring P8-AR rifle comes pre-loaded with fifteen rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_rifle_ballistic_02_civilian"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 610,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_rifle_ballistic_02_mag_civilian",
+    "itemName": "behr_rifle_ballistic_02_mag_civilian",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "62c58bdb-c65c-4883-82c6-83e50c37d40d",
+    "name": "P8-ARM Rifle Magazine (30 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_rifle_ballistic_02_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring P8-ARM rifle comes pre-loaded with thirty 7.62mm rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_rifle_ballistic_02"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 0,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_rifle_ballistic_02_mag",
+    "itemName": "behr_rifle_ballistic_02_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "90adb28a-049e-4357-8000-a4bb75bb7f6f",
+    "name": "P8-SC SMG Magazine (45 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_smg_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring P8-SC SMG holds forty-five 10mm rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_smg_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 610,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_smg_ballistic_01_mag",
+    "itemName": "behr_smg_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f10cba0e-bb94-4438-a628-5128913bb995",
+    "name": "ParaMed Refill",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_vial_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This vial is used to refill the ParaMed Medical Device with CureLife Pancea MedGel.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf_medgun_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_vial_01",
+    "itemName": "crlf_medgun_vial_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3efb1be1-8935-4124-8bf0-aec410297785",
+    "name": "Parallax Rifle Battery (80 Cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_rifle_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery for the Parallax Energy Assault Rifle holds enough energy for 80 shots.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "volt_rifle_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_rifle_energy_01_mag",
+    "itemName": "volt_rifle_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "14e12fed-37fd-4c75-b61e-1b21d1bbade7",
+    "name": "Prism Laser Shotgun Battery (20 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_shotgun_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery for the Prism Laser Shotgun holds enough energy for 20 shots.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "volt_shotgun_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_shotgun_energy_01_mag",
+    "itemName": "volt_shotgun_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b76f9795-28fe-40a3-9a60-ffdbc4e8c713",
+    "name": "Pulse Laser Pistol Battery (60 Cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery for the Pulse Laser Pistol holds enough energy for 60 shots.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "volt_pistol_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_mag",
+    "itemName": "volt_pistol_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b4df80a2-7aa6-412c-b1ff-67467bcf43ec",
+    "name": "Pulverizer LMG Magazine (120 Cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_lmg_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Pulverizer LMG comes pre-loaded with one hundred and twenty .50 caliber rounds.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "none_lmg_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_lmg_ballistic_01_mag",
+    "itemName": "none_lmg_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f1073c2c-900c-4c62-a866-46aa402ee1b2",
+    "name": "Pyro RYT Multi-Tool Battery",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery powers Greycat's Pyro RYT Multi-Tool, so that you can tackle a variety of tasks.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_multitool_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 0,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_energy_01_mag",
+    "itemName": "grin_multitool_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "83ac5196-05d0-45a1-8982-aa549650f9d9",
+    "name": "Quartz Energy SMG Battery (45 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_smg_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery for the Quartz Energy SMG holds enough energy for 45 shots.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "volt_smg_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_smg_energy_01_mag",
+    "itemName": "volt_smg_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b4ef17b2-60b9-4617-a6a4-60dd053a9e73",
+    "name": "R97 Shotgun Magazine (18 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_shotgun_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Gemini R97 ballistic shotgun comes pre-loaded with eighteen 12-gauge shells.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "gmni_shotgun_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 610,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_shotgun_ballistic_01_mag",
+    "itemName": "gmni_shotgun_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3326f182-d089-45d5-b090-f438d6f65f17",
+    "name": "Ravager-212 Twin Shotgun Magazine (16 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_shotgun_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Kastak Arms Ravager-212 Twin Shotgun holds sixteen 12-gauge shells.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "ksar_shotgun_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_shotgun_ballistic_01_mag",
+    "itemName": "ksar_shotgun_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3468f853-8bcc-450c-a4fe-f70f6e391301",
+    "name": "Ripper SMG Battery (60 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_smg_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery for the Ripper SMG holds enough energy for 60 shots.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "none_smg_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_smg_energy_01_mag",
+    "itemName": "none_smg_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8ec810e2-2d9e-4bbf-9b64-c603aaef01db",
+    "name": "S-38 Magazine (20 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_pistol_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Behring S-38 pistol holds twenty 10mm rounds.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "behr_pistol_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 90,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_pistol_ballistic_01_mag",
+    "itemName": "behr_pistol_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1fc5d1dc-1fbd-480b-9b1a-a5121963de78",
+    "name": "S71 Rifle Magazine (30 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_rifle_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Gemini S71 rifle holds thirty 5mm rounds.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "gmni_rifle_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 610,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_rifle_ballistic_01_mag",
+    "itemName": "gmni_rifle_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "aa9edf82-8a45-4088-b5de-14c646252f79",
+    "name": "Salvo Frag Pistol Magazine (8 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "hdgw_pistol_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "9d3ee727-bb52-4ed2-bacf-47d93d8bb0d5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Salvo Frag Pistol holds eight .50 caliber rounds.",
+    "manufacturer": {
+      "uuid": "9d3ee727-bb52-4ed2-bacf-47d93d8bb0d5",
+      "code": "HDGW",
+      "name": "Hedeby Gunworks"
+    },
+    "tags": [
+      "hdgw_pistol_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 90,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "hdgw_pistol_ballistic_01_mag",
+    "itemName": "hdgw_pistol_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d84a7601-c246-4384-88c3-b3be0fe10680",
+    "name": "Scalpel Sniper Rifle Magazine (12 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_sniper_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Kastak Arms Scalpel comes loaded with eight 7.62mm rounds.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "ksar_sniper_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0006,
+        "SCUConverted": 610,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_sniper_ballistic_01_mag",
+    "itemName": "ksar_sniper_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "92f958c7-71c5-4997-a575-d6ea3a6e304b",
+    "name": "Scourge Railgun Magazine (5 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_special_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine holds the large specially designed .937 caliber tungsten sabot rounds fired by the Apocalypse Arms Scourge railgun.",
+    "manufacturer": {
+      "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e",
+      "code": "APAR",
+      "name": "Apocalypse Arms"
+    },
+    "tags": [
+      "apar_special_ballistic_01",
+      "SM_RestrictedWep"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 530,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_special_ballistic_01_mag",
+    "itemName": "apar_special_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "02f5904f-62ef-48e7-b63c-4ea3d4a7385f",
+    "name": "Tripledown Pistol Magazine (12 Cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_pistol_ballistic_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the Tripledown pistol comes with twelve buckshot rounds.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "none_pistol_ballistic_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 90,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_pistol_ballistic_01_mag",
+    "itemName": "none_pistol_ballistic_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2a509aec-7439-4416-881d-59d30568ff6c",
+    "name": "WowBlast Desperado Toy Pistol Magazine (10 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sasu_pistol_toy_01_mag_ea_elim.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the WowBlast Desperado holds ten darts.",
+    "manufacturer": {
+      "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a",
+      "code": "SASU",
+      "name": "Sakura Sun"
+    },
+    "tags": [
+      "sasu_pistol_toy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 90,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sasu_pistol_toy_01_mag_ea_elim",
+    "itemName": "sasu_pistol_toy_01_mag_ea_elim",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "db3a7de3-3e4c-49f6-98fd-7541c963f380",
+    "name": "WowBlast Desperado Toy Pistol Magazine (10 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sasu_pistol_toy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This magazine for the WowBlast Desperado holds ten darts.",
+    "manufacturer": {
+      "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a",
+      "code": "SASU",
+      "name": "Sakura Sun"
+    },
+    "tags": [
+      "sasu_pistol_toy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 90,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sasu_pistol_toy_01_mag",
+    "itemName": "sasu_pistol_toy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9dc383ba-2686-46d0-abf9-1bc764aec0b6",
+    "name": "Yubarev Pistol Battery (10 cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_pistol_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery for the Yubarev Pistol holds enough electron energy for 10 shots.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "lbco_pistol_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_pistol_energy_01_mag",
+    "itemName": "lbco_pistol_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "fa12a7a5-6fdd-4e7b-9237-1f2e131a43c4",
+    "name": "Zenith Laser Sniper Rifle Battery (22 Cap)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_sniper_energy_01_mag.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Magazine",
+    "classification": "FPS.WeaponAttachment.Magazine",
+    "description": "This battery for the Zenith Laser Sniper Rifle holds enough energy for 22 shots.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "volt_sniper_energy_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 480,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_sniper_energy_01_mag",
+    "itemName": "volt_sniper_energy_01_mag",
+    "size": 1,
+    "grade": 1
+  }
+]

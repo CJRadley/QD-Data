@@ -1,0 +1,444 @@
+[
+  {
+    "uuid": "baa01c98-010a-43ac-a656-7265c7bcdb32",
+    "name": "Calendar",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_calendar.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Calendar Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Calendar",
+    "itemName": "flair_calendar",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "d4faf75e-5870-4aeb-815c-2c47e7c2e87e",
+    "name": "Cot",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_discount_cot.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "Catch a few Z's between flights with this stylish Star Citizen cot!",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Discount_Cot",
+    "itemName": "flair_discount_cot",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "6158e77e-6b8e-4a0b-81da-83310e86d05f",
+    "name": "Footlocker",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_footlocker.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Footlocker Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_FootLocker",
+    "itemName": "flair_footlocker",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "38e76271-9294-4074-82e0-6eb0cd4bc122",
+    "name": "Holiday Tree",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_holiday_tree.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Holiday Tree Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Holiday_Tree",
+    "itemName": "flair_holiday_tree",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "685c84da-3fff-4d10-802b-2c11b1e4486e",
+    "name": "Jukebox",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_jukebox.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Jukebox Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Jukebox",
+    "itemName": "flair_jukebox",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "16e5172e-fd23-48b7-b285-347f0da95486",
+    "name": "Khartu-al Model \"Prestige Series\"",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_model_khartu_prestige_series_2941.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Model: Khartu-al Prestige Series Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Model_Khartu_Prestige_Series_2941",
+    "itemName": "flair_model_khartu_prestige_series_2941",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "dcdbf388-f8d9-49ac-aab8-fe2df0c8ebed",
+    "name": "Puglisi Collection: Armor",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_puglisi_armor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Puglisi Collection: Armor Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Puglisi_Armor",
+    "itemName": "flair_puglisi_armor",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "00cb5618-bc6a-4604-b4d0-b36637dc45d3",
+    "name": "Puglisi Collection: Artifact",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_rockcontainer.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Puglisi Collection: Artifact Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_RockContainer",
+    "itemName": "flair_rockcontainer",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "42f9e673-acc3-4259-96ce-fb3926698900",
+    "name": "Puglisi Collection: Scythe Plating",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_vanduul_armor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Puglisi Collection: Scythe Plating Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Vanduul_Armor",
+    "itemName": "flair_vanduul_armor",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "5a247b9a-5a37-40cf-9658-a8c943a79de9",
+    "name": "Puglisi Collection: Skull",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_puglisi_skull.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Puglisi Collection: Skull Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Puglisi_Skull",
+    "itemName": "flair_puglisi_skull",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "764f8f93-1a3b-4116-b1e0-02cc19b26a22",
+    "name": "Puglisi Collection: Vasli Fragment",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_vasli_fragment_stone.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "(PH) Puglisi Collection: Vasli Fragment Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Vasli_Fragment_Stone",
+    "itemName": "flair_vasli_fragment_stone",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "835f06e0-e6fe-481f-8115-a592285e0bd6",
+    "name": "viVid Display",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_vivid_display.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Default",
+    "classification": "Ship.Flair.Flair_Floor.Default",
+    "description": "From microTech, the makers of mobiGlas and VI Specs, comes the latest generation multi-viewer, the viVid display, featuring full spectrum color-bleed and first-in-class holo-optics to bring a wide array of visuals to vivid life.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "StationPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 3,
+        "minSize": 3,
+        "maxSize": 3,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_viVid_Display",
+    "itemName": "flair_vivid_display",
+    "size": 5,
+    "grade": 4
+  }
+]

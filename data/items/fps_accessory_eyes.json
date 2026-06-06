@@ -1,0 +1,649 @@
+[
+  {
+    "uuid": "ff0582a1-5a7d-40b4-b7bc-b1e9ead8f83f",
+    "name": "Apex Glasses",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "oct_glasses_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "4a05001d-0511-415f-8e32-618fbd75242b"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "Tough but stylish, these all-purpose performance glasses utilize scratch-resitant lens technology to keep your vision clear during training or competition.",
+    "manufacturer": {
+      "uuid": "4a05001d-0511-415f-8e32-618fbd75242b",
+      "code": "OCT",
+      "name": "Octagon"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "oct_glasses_01_01_01",
+    "itemName": "oct_glasses_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "66b88d76-b20f-4880-9f98-11835398af3e",
+    "name": "Aponte Explorer Goggles",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "rmb_goggles_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "Outfitted with Rambler's scratch resistant lenses, the Aponte Explorer goggles provides a clear view of the path ahead. Their wraparound design keeps dirt and debris away while on windy plains, but still look stylish enough to wear when walking through bustling city streets.",
+    "manufacturer": {
+      "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f",
+      "code": "RMB",
+      "name": "Rambler"
+    },
+    "tags": [
+      "rmb_goggles",
+      "Set_02",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "rmb_goggles_02_01_01",
+    "itemName": "rmb_goggles_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a07f1766-b043-40a7-a6f1-232544bfdfd1",
+    "name": "Avalos Scout Goggles",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "rmb_goggles_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "Tech meets tough with the Avalos Scout goggles. Their unique and sturdy frame ensures that the lenses remain intact even after unexpected impacts or sudden atmospheric changes. Built for harsh environments but bold enough to be worn anywhere.",
+    "manufacturer": {
+      "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f",
+      "code": "RMB",
+      "name": "Rambler"
+    },
+    "tags": [
+      "rmb_goggles",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "rmb_goggles_01_01_01",
+    "itemName": "rmb_goggles_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bd96a519-2d44-43de-927a-3007eee9d8a2",
+    "name": "Avalos Scout Goggles (Modified)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "rmb_goggles_01_01_9tails01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "This version of Rambler's Avalos Scout goggles has been modified from its original form. Tech meets tough with the Avalos Scout goggles. Their unique and sturdy frame ensures that the lenses remain intact even after unexpected impacts or sudden atmospheric changes. Built for harsh environments but bold enough to be worn anywhere.",
+    "manufacturer": {
+      "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f",
+      "code": "RMB",
+      "name": "Rambler"
+    },
+    "tags": [
+      "rmb_goggles",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "rmb_goggles_01_01_9tails01",
+    "itemName": "rmb_goggles_01_01_9tails01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "eddd508a-ed10-4b07-bfc5-dad7ae6fa462",
+    "name": "AvantX Glasses",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "spv_glasses_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e7c9f9ee-a1db-40ee-bfa8-a8ffead4ac1d"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "A distinct one piece lens with a unique geometric design makes the AvantX glasses stand out from the crowd. SPV expertly blends cutting edge style and technology for a distinct look and feel that's fashion forward.",
+    "manufacturer": {
+      "uuid": "e7c9f9ee-a1db-40ee-bfa8-a8ffead4ac1d",
+      "code": "SPV",
+      "name": "Spar Van Miles"
+    },
+    "tags": [
+      "spv_glasses",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "spv_glasses_01_01_01",
+    "itemName": "spv_glasses_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2ddeaeb6-fd84-450a-9dbb-9f9869ed68a3",
+    "name": "Ectio Glasses",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_glasses_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "Fashion and function merge with the Ectio glasses from Fiore. Adjustable temple arms provide the perfect fit to sit snugly in the ear, while crystal-tempered lenses guarantee a clear view under almost any atmospheric condition.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_glasses",
+      "Set_02",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_glasses_02_01_01",
+    "itemName": "fio_glasses_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "87db75c5-67bc-410a-b7be-96227d36b716",
+    "name": "Haruspec Goggles",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_goggles_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "Supremely comfortable yet light as a feather, the Haruspec goggles also provide excellent protection against the elements thanks to their sturdy side shields. Stegman's fitted the goggles with polycarbonate performance lenses and a special slip-resistant nose pad to ensure they stay in place.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_goggles",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_goggles_01_01_01",
+    "itemName": "scu_goggles_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a5875f59-acb5-40ed-9d1d-2dcd26c1c55d",
+    "name": "Haruspec Goggles (Modified)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_goggles_01_01_9tails01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "This version of Stegman's Haruspec goggles has been modified from its original form. Supremely comfortable yet light as a feather, the Haruspec goggles also provide excellent protection against the elements thanks to their sturdy side shields. Stegman's fitted the goggles with polycarbonate performance lenses and a special slip-resistant nose pad to ensure they stay in place.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_goggles",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_goggles_01_01_9tails01",
+    "itemName": "scu_goggles_01_01_9tails01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f9c45e20-1522-4f87-9f9c-932d089514e0",
+    "name": "Jacopo Monocle",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sch_monocle_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "As part of their Dafne collection, Derion is proud to present the Jacopo monocle. This diamond-laminate accessory features a tungsten chain and features the latest upgradable optiVis interface for unmatched comfort.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sch_monocle_01_01_01",
+    "itemName": "sch_monocle_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "438c2a51-e3f8-44de-97bc-5b03f0c19dfe",
+    "name": "PH - eld_glasses_01_01_01",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "eld_glasses_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "190a2e0e-6d60-4719-8238-ac7e1c746626"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "PH - eld_glasses_01_01_01",
+    "manufacturer": {
+      "uuid": "190a2e0e-6d60-4719-8238-ac7e1c746626",
+      "code": "ELD",
+      "name": "Escar Limited"
+    },
+    "tags": [
+      "eld_glasses",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "eld_glasses_01_01_01",
+    "itemName": "eld_glasses_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "70262488-00c4-4607-b735-7528736c799a",
+    "name": "Sarrab Glasses",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "fio_glasses_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "The Sarrab are stylish half-rim glasses that are so light you'll forget you're wearing them. Ideal for everyday use, these glasses feature clear polycarbonate temple arms that complement the lens without demanding too much attention.",
+    "manufacturer": {
+      "uuid": "503b0974-5027-4c69-bce6-a38c42e87ebe",
+      "code": "FIO",
+      "name": "Fiore"
+    },
+    "tags": [
+      "fio_glasses",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "fio_glasses_01_01_01",
+    "itemName": "fio_glasses_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8229c7e8-37f8-49e7-96c1-d9b7d077ceae",
+    "name": "SightRight Goggles",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_goggles_02_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "Stegman's SightRight goggles strike a careful balance between ultralight comfort and professional-quality protection. The enhanced polycarbonate frame offers maximum eye safety with a durable scratch-resistant lens construction that also features an award-winning anti-fog coating to maintain visibility in the harshest of worksites.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_goggles",
+      "Set_02",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_goggles_02_01_01",
+    "itemName": "scu_goggles_02_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8431c4ac-6d13-47bb-8e4d-24cf15ed72e5",
+    "name": "SightRight Goggles Yellow",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "scu_goggles_02_01_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "Stegman's SightRight goggles strike a careful balance between ultralight comfort and professional-quality protection. The enhanced polycarbonate frame offers maximum eye safety with a durable scratch-resistant lens construction that also features an award-winning anti-fog coating to maintain visibility in the harshest of worksites.",
+    "manufacturer": {
+      "uuid": "20121812-97a6-4ce1-a6a4-88a5ed646c58",
+      "code": "SCU",
+      "name": "SCU"
+    },
+    "tags": [
+      "scu_goggles",
+      "Set_02",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "scu_goggles_02_01_04",
+    "itemName": "scu_goggles_02_01_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6cedf8cd-51e3-4be2-9daf-8a30612329eb",
+    "name": "Theaters of War: Supreme Glasses",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "evl_glasses_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "c0635984-4973-41c6-ac27-0c9a39ae051d"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "Inspired by the infamous Nexus-based outlaw group featured in the Star Marine game mode Theaters of War (Working Title), this intimidating and ostentatious limited-run eyewear is made with impact resistant red lens set in an intricately designed metal frame with gold plating.",
+    "manufacturer": {
+      "uuid": "c0635984-4973-41c6-ac27-0c9a39ae051d",
+      "code": "EVL",
+      "name": "Evalight"
+    },
+    "tags": [
+      "evl_glasses",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "evl_glasses_01_01_01",
+    "itemName": "evl_glasses_01_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "aa482baf-49f5-4d73-957a-cbf593d62a89",
+    "name": "XS-90 Explorer Goggles",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "rmb_goggles_04_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "With a sleek design suitable for all face shapes, the XS-98 Explorer goggles ensure a fog-free view in any climate, and come with a patented coating that offers strong UV-protection and cuts down on unwanted glare.",
+    "manufacturer": {
+      "uuid": "e7489831-23c1-4629-ab36-221bb9bad06f",
+      "code": "RMB",
+      "name": "Rambler"
+    },
+    "tags": [
+      "rmb_goggles",
+      "Set_04",
+      "Texture_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "rmb_goggles_04_01_01",
+    "itemName": "rmb_goggles_04_01_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0a9d750e-b396-4f7f-9fc5-3be4568a036a",
+    "name": "Yaeger Aviator Glasses",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "r6p_glasses_01_01_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c"
+      }
+    ],
+    "type": "Char_Accessory_Eyes",
+    "subType": "UNDEFINED",
+    "classification": "FPS.Accessory.Eyes",
+    "description": "When the future's looking bright, reach for these aviator shades from R6 Pro. With a design that has remained an acknowledged classic for centuries, you can salute the trailblazing aviators of the past as you seek tomorrow's new horizons.",
+    "manufacturer": {
+      "uuid": "1ddcadf0-7bb0-4fa9-94f0-6af19432631c",
+      "code": "R6P",
+      "name": "R6 Pro"
+    },
+    "tags": [
+      "r6p_glasses",
+      "Set_01",
+      "Color_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0008,
+        "SCUConverted": 800,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "r6p_glasses_01_01_01",
+    "itemName": "r6p_glasses_01_01_01",
+    "size": 1,
+    "grade": 1
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "uuid": "8aa57eb4-6af5-4288-a24b-1eecfa334b76",
+    "name": "Fish Tank",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_fishtank_001.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Flair_Floor_WallAligned",
+    "classification": "Ship.Flair.Flair_Floor.Flair_Floor_WallAligned",
+    "description": "This beautifully decorated tank comes from the Ten Thousand Seas Corporation. Stock it with exotic fish from across the 'verse to build a collection that will be the envy of all your friends.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 4,
+        "SCUConverted": 4,
+        "Unit": "SCU"
+      }
+    },
+    "className": "Flair_FishTank_001",
+    "itemName": "flair_fishtank_001",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "540bfe93-6be6-4a4b-b362-68bcdcfbc66b",
+    "name": "Fish Tank (Gold)",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_fishtank_gold.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Flair_Floor_WallAligned",
+    "classification": "Ship.Flair.Flair_Floor.Flair_Floor_WallAligned",
+    "description": "(PH) Fish Tank (Gold) Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 4,
+        "SCUConverted": 4,
+        "Unit": "SCU"
+      }
+    },
+    "className": "Flair_FishTank_Gold",
+    "itemName": "flair_fishtank_gold",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "7bab1ffc-b957-4380-aebf-396de5e02bc9",
+    "name": "Locker from Another Universe",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_locker_collection.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Flair_Floor_WallAligned",
+    "classification": "Ship.Flair.Flair_Floor.Flair_Floor_WallAligned",
+    "description": "(PH) Locker from Another Universe Description",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Locker_Collection",
+    "itemName": "flair_locker_collection",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "3896b36b-dcce-43a1-a530-ab7549655520",
+    "name": "Workbench",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_workbench.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Floor",
+    "subType": "Flair_Floor_WallAligned",
+    "classification": "Ship.Flair.Flair_Floor.Flair_Floor_WallAligned",
+    "description": "This workbench is the standard across UEE space. Get yours today and never borrow your neighbor's tools again!",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Workbench",
+    "itemName": "flair_workbench",
+    "size": 5,
+    "grade": 1
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "uuid": "14cbe476-4050-4af5-8635-178519722f4b",
+    "name": "Excelsior",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "jdrv_tars_s02_excelsior_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "JumpDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.JumpDrive",
+    "description": "Journey across the 'verse with Tarsus' Excelsior jump module, offering greater reliability to help take your wanderlust to new heights.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.7758,
+        "SCUConverted": 775760,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "JDRV_TARS_S02_Excelsior_SCItem",
+    "itemName": "jdrv_tars_s02_excelsior_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "af671ad3-d55d-44b3-8617-473bd3dc0da6",
+    "name": "Exfiltrate",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "jdrv_wetk_s04_idris_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "JumpDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.JumpDrive",
+    "description": "This capital-class jump module was designed specifically for the Idris frigate.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "JDRV_WETK_S04_Idris_SCItem",
+    "itemName": "jdrv_wetk_s04_idris_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "59346c37-671d-4aae-9eff-d38e13caa9c0",
+    "name": "Exodus",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "jdrv_tars_s03_exodus_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "JumpDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.JumpDrive",
+    "description": "Journey across the 'verse with Tarsus' Exodus jump module, offering greater reliability to help take your wanderlust to new heights.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 6.066,
+        "SCUConverted": 6066000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "JDRV_TARS_S03_Exodus_SCItem",
+    "itemName": "jdrv_tars_s03_exodus_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "c8797bce-6220-4d1e-bc6d-23da4a366a6d",
+    "name": "Explorer",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "jdrv_tars_s01_explorer_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1"
+      }
+    ],
+    "type": "JumpDrive",
+    "subType": "UNDEFINED",
+    "classification": "Ship.JumpDrive",
+    "description": "Journey across the 'verse with Tarsus' Explorer jump module, offering greater reliability to help take your wanderlust to new heights.",
+    "manufacturer": {
+      "uuid": "2b25a2dd-47ea-4ab0-8711-03d34be214b1",
+      "code": "TARS",
+      "name": "Tarsus"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0913,
+        "SCUConverted": 91290,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "JDRV_TARS_S01_Explorer_SCItem",
+    "itemName": "jdrv_tars_s01_explorer_scitem",
+    "size": 1,
+    "grade": 1
+  }
+]

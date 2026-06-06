@@ -1,0 +1,682 @@
+[
+  {
+    "uuid": "a6768bc4-5245-4df0-bd57-49fe5ec1994b",
+    "name": "AdrenaPen (Demexatrine)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_adrenaline_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife AdrenaPen can rapidly dispense doses of the synthetic adrenaline Demexatrine during emergency situations to help relieve muscle fatigue and symptoms related to being concussed. Use only as recommended.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_adrenaline_01",
+    "itemName": "crlf_consumable_adrenaline_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8000b3ce-4f4c-495c-8917-e4c3164fcf9a",
+    "name": "AdrenaPen Xtra",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_adrenaline_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife AdrenaPen Xtra contains a mixture of the synthetic adrenaline Demexatrine and an anticholinergic antiemetic, giving it extra power to relieve muscle fatigue and symptoms related to being concussed.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_adrenaline_02",
+    "itemName": "crlf_consumable_adrenaline_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "83f76ccf-048a-4981-984f-ded1ad5fbee3",
+    "name": "BoostPen (Modamphetamine)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_gopill_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife BoostPen delivers a dose of the potent stimulant Modamphetamine to increase wakefulness and diminish awareness of pain in emergency situations.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_gopill_01",
+    "itemName": "crlf_consumable_gopill_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b1b015dd-2ecb-4988-8cc3-9702914e246d",
+    "name": "BoostPen Xtra",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_gopill_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife BoostPen Xtra delivers a high dose of the potent stimulant Modamphetamine to greatly increase wakefulness and diminish awareness of pain in emergency situations.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_gopill_02",
+    "itemName": "crlf_consumable_gopill_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "354ec8a6-32eb-4747-8e75-03d2703edfd6",
+    "name": "CorticoPen (Sterogen)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_steroid_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife CorticoPen can rapidly dispense doses of the corticosteroid Sterogen during emergency situations to help relieve symptoms associated with muscle weakness and respiratory damage. Use only as recommended.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_steroid_01",
+    "itemName": "crlf_consumable_steroid_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8761daff-4729-424a-a783-ccbb8196dfe3",
+    "name": "CorticoPen Xtra",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_steroid_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife CorticoPen Xtra dispenses the corticosteroid Sterogen with an extra boost of anticholinergic antiemetic to help relieve muscle weakness and blurred vision.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_steroid_02",
+    "itemName": "crlf_consumable_steroid_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ced580a6-0327-4aef-b36e-afa8db60de33",
+    "name": "DeconPen (Canoiodide)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_radiation_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "The DeconPen from CureLife delivers a rapid injection of Canoiodide, a proprietary medicinal compound that treats radiation exposure.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_radiation_01",
+    "itemName": "crlf_consumable_radiation_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e2b95094-e441-4865-a2ec-e4db0b64064f",
+    "name": "DeconPen (Canoiodide)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_radiationblocker_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "The DeconPen from CureLife delivers a rapid injection of Canoiodide, a proprietary medicinal compound that treats radiation exposure.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_radiationblocker_01",
+    "itemName": "crlf_consumable_radiationblocker_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d58c8d01-6b52-4a2a-bb11-7ef8e2ebcc7f",
+    "name": "DeconPen Xtra",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_radiation_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "The DeconPen Xtra from CureLife delivers a rapid injection of both Canoiodide and Hemozal to not only treat radiation exposure but also improve a patient's overall vitals, getting patients stabilized faster than ever.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_radiation_02",
+    "itemName": "crlf_consumable_radiation_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6f961f33-b938-4954-9ba4-7921f366e9bc",
+    "name": "DetoxPen (Resurgera)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_overdoserevival_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife DetoxPen can rapidly dispense doses of the detoxicant Resurgera during emergency situations to help relieve symptoms associated with high blood drug levels (BDL) and overdoses. Use only as recommended.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_overdoseRevival_01",
+    "itemName": "crlf_consumable_overdoserevival_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6a163e8b-1819-424b-abac-3e8662c55237",
+    "name": "Drema Injector",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "rrs_consumable_sedative_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "73a6ba90-8f53-423d-ad0b-96e81b7e18a5"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "Designed by RRS for field applications, this single-use device injects a fast-acting sedative into the target's body that will incapacitate the subject for a short duration preventing them from hurting themselves or others.",
+    "manufacturer": {
+      "uuid": "73a6ba90-8f53-423d-ad0b-96e81b7e18a5",
+      "code": "RRS",
+      "name": "Roussimoff Rehabilitation Systems"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "rrs_consumable_sedative_01",
+    "itemName": "rrs_consumable_sedative_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "7d50411f-088c-4c99-b85a-a6eaf95504c3",
+    "name": "MedPen (Hemozal)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_healing_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "MedPack",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife MedPen can rapidly dispense doses of the coagulant Hemozal during emergency situations to help relieve bleeding and improve a patient's overall vitals. Use only as recommended.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_healing_01",
+    "itemName": "crlf_consumable_healing_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d99811fe-a60e-4f38-91a5-cfdb77ac3c97",
+    "name": "OpioPen (Roxaphen)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_painkiller_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife OpioPen can rapidly dispense doses of the pain reliever Roxaphen during emergency situations to help relieve symptoms associated with impaired mobility and partial paralysis. Use only as recommended.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_painkiller_01",
+    "itemName": "crlf_consumable_painkiller_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ad8918b3-3af9-4c8d-9c1c-a00f13f7feb4",
+    "name": "SLAM",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_slam_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "Most commonly ingested as a gas. Vials of SLAM are cracked and inhaled. Initially developed as a performance enhancer for athletes, SLAM targets the user's nervous system acting as a fear-inhibitor and painkiller. Once the severe physical side effects were discovered, the drug went underground and found popularity among mercs and outlaws who relied on it to provide that slight edge in combat. Unfortunately, SLAM is also heavily addictive, so many of these mercs ended up getting burned out on the drug. Heavy-duty SLAM junkies are easily identifiable in public; they have 'the shakes' -- involuntary muscle twitches. Important to note that this is not a sign of withdrawal, simply a side effect.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_slam_02",
+    "itemName": "none_consumable_slam_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e45d713d-797e-478a-9aa1-30f4ff95c68a",
+    "name": "SLAM",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_slam_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "Most commonly ingested as a gas. Vials of SLAM are cracked and inhaled. Initially developed as a performance enhancer for athletes, SLAM targets the user's nervous system acting as a fear-inhibitor and painkiller. Once the severe physical side effects were discovered, the drug went underground and found popularity among mercs and outlaws who relied on it to provide that slight edge in combat. Unfortunately, SLAM is also heavily addictive, so many of these mercs ended up getting burned out on the drug. Heavy-duty SLAM junkies are easily identifiable in public; they have 'the shakes' -- involuntary muscle twitches. Important to note that this is not a sign of withdrawal, simply a side effect.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_slam_01",
+    "itemName": "none_consumable_slam_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3f945a3e-8e82-43d3-b68d-8c3d47945685",
+    "name": "Treat Injuries",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_ea_medicateall_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "MedPack",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife MedPen can rapidly dispense doses of the coagulant Hemozal during emergency situations to help relieve bleeding and improve a patient's overall vitals. Use only as recommended.",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_ea_medicateAll_01",
+    "itemName": "crlf_consumable_ea_medicateall_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "449eb771-a688-4b70-959b-62399a1bf48c",
+    "name": "VitalityPen",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_consumable_tpn_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Medical",
+    "classification": "FPS.Consumable.Medical",
+    "description": "From the Empire's most trusted medical company, the CureLife VitalityPen delivers a combination of total parenteral nutrition and the detoxicant Resurgera to help relieve symptoms associated with malnutrition and high blood drug levels (BDL).",
+    "manufacturer": {
+      "uuid": "dd55bc19-5212-4365-bbc8-73474f0257ed",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "Stash_MediPen",
+      "medical_injection"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_consumable_tpn_01",
+    "itemName": "crlf_consumable_tpn_01",
+    "size": 1,
+    "grade": 1
+  }
+]

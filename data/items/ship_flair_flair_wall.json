@@ -1,0 +1,47 @@
+[
+  {
+    "uuid": "abe32dec-49aa-4e38-8e97-f768ee7bb39e",
+    "name": "Wall Display",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_wall_hab_ht.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Flair_Wall",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Flair.Flair_Wall",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "ports": [
+      {
+        "name": "$slot_1",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Wall_Hab_HT",
+    "itemName": "flair_wall_hab_ht",
+    "size": 1,
+    "grade": 1
+  }
+]

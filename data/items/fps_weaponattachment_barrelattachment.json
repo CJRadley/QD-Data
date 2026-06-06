@@ -1,0 +1,1414 @@
+[
+  {
+    "uuid": "6086430f-6a76-4768-8baa-6e09bc56140e",
+    "name": "Emod \"Scorched\" Stabilizer1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_stab_s1_firerats01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "ArmaMod designed the Emod Stabilizer1 attachment to improve spread for a slower but more precise shot. The Scorched edition features a unique flame patina.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 50,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_stab_s1_firerats01",
+    "itemName": "arma_barrel_stab_s1_firerats01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bf838dcb-31d5-4c8d-8550-90f09a581619",
+    "name": "Emod \"Tweaker\" Stabilizer2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_stab_s2_contestedzonereward.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "ArmaMod designed the Emod Stabilizer2 attachment to improve heat distribution and visual stability allowing for a more precise shot. This \"Tweaker\" version has been unofficially modified to do more damage at the cost of expending more energy.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_stab_s2_contestedzonereward",
+    "itemName": "arma_barrel_stab_s2_contestedzonereward",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "0ff25cf5-6f7b-47e8-8842-f12d8abfe68b",
+    "name": "Emod Stabilizer1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_stab_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "ArmaMod designed the Emod Stabilizer1 attachment to improve visual stability allowing for a more precise shot.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 50,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_stab_s1",
+    "itemName": "arma_barrel_stab_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ecbc4c11-95f3-4bd3-9fad-49bba798a942",
+    "name": "Emod Stabilizer2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_stab_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "ArmaMod designed the Emod Stabilizer2 attachment to improve visual stability allowing for a more precise shot.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_stab_s2",
+    "itemName": "arma_barrel_stab_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "dc7a1310-5e36-445c-90a9-4acf61194d0c",
+    "name": "Emod Stabilizer3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_stab_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Reduce energy weapon recoil with the Emod Stabilizer3. ArmaMod designed the attachment to improve both horizontal and vertical recoil to ensure a more precise shot.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 260,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_stab_s3",
+    "itemName": "arma_barrel_stab_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "4834c09b-1e6b-486f-a05e-68859be4e229",
+    "name": "Escalate Stabilizer1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_stab_s1_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "ArmaMod's enhanced circuitry in the Escalate Stabilizer1 boosts the output of handheld weapons substantially, trading control for power.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 50,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_stab_s1_02",
+    "itemName": "arma_barrel_stab_s1_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9691ce72-fcb8-4e1c-a99f-09bde8bf3ca0",
+    "name": "Escalate Stabilizer2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_stab_s2_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Unleash the full destructive potential of your weapon with the Escalate Stabilizer2, increasing the fire rate and shot spread at the cost of accuracy.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_stab_s2_02",
+    "itemName": "arma_barrel_stab_s2_02",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "5da14fc0-f1df-4f42-a510-1b6d1a54d8ad",
+    "name": "Escalate Stabilizer3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_stab_s3_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "By allowing for increased energy consumption, the Escalate Stabilizer3 can overclock your weapon to significantly reduce charge time and increase damage output.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 260,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_stab_s3_02",
+    "itemName": "arma_barrel_stab_s3_02",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "64922909-1036-4fbf-a55f-2388fe03e865",
+    "name": "Quell Suppressor1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_supp_s1_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "The Quell Suppressor1 utilizes an advanced carbon polymer that reduces both noise and recoil at the cost of increased heat build-up.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 120,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_supp_s1_02",
+    "itemName": "arma_barrel_supp_s1_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "121af95d-f791-42f8-bf26-c4ec73d65db4",
+    "name": "Quell Suppressor2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_supp_s2_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "With careful placement of high insulation materials to allow increased heat dissipation, the Quell Suppressor2 ensures you'll stay cool under pressure in favor of a slightly wider bullet spread.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_supp_s2_02",
+    "itemName": "arma_barrel_supp_s2_02",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "66cba05f-9d37-4725-add1-d77f4ae36c87",
+    "name": "Quell Suppressor3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_supp_s3_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Designed for stealth work, the Quell Suppressor3 rewards those who take slow, steady shots.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 450,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_supp_s3_02",
+    "itemName": "arma_barrel_supp_s3_02",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "10831736-4bdf-4465-b517-94281261d317",
+    "name": "Sion \"Scorched\" Compensator2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s2_firerats01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Maintain accuracy by countering muzzle rise with the Sion Compensator2. ArmaMod's expertly designed S2 barrel attachment efficiently expels gasses to keep every shot on target. The Scorched edition features a unique flame patina.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 60,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s2_firerats01",
+    "itemName": "arma_barrel_comp_s2_firerats01",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "ff8fbeaa-66d6-4ed0-8d9a-3a9394e6df79",
+    "name": "Sion \"Tweaker\" Compensator1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s1_contestedzonereward.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Maintain accuracy by countering muzzle rise with the Sion Compensator1. ArmaMod's expertly designed S1 barrel attachment efficiently expels gasses to keep every shot on target. This \"Tweaker\" version has been unofficially modified for a faster fire rate.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s1_contestedzonereward",
+    "itemName": "arma_barrel_comp_s1_contestedzonereward",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c2a12467-36a7-4e10-8de5-39b59f8922c6",
+    "name": "Sion \"Tweaker\" Compensator2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s2_contestedzonereward.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Maintain accuracy by countering muzzle rise with the Sion Compensator2. ArmaMod's expertly designed S2 barrel attachment efficiently expels gasses to keep every shot on target. This \"Tweaker\" version has been unofficially modified for a smoother firing experience.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 60,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s2_contestedzonereward",
+    "itemName": "arma_barrel_comp_s2_contestedzonereward",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "2d559b31-cf5f-4963-b276-c687f49601de",
+    "name": "Sion Compensator1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Maintain accuracy by countering muzzle rise with the Sion Compensator1. ArmaMod's expertly designed S1 barrel attachment efficiently expels gasses to keep every shot on target.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s1",
+    "itemName": "arma_barrel_comp_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5867f3cf-e248-405c-b2fb-6e1abe579c82",
+    "name": "Sion Compensator2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Maintain accuracy by countering muzzle rise with the Sion Compensator2. ArmaMod's expertly designed S2 barrel attachment efficiently expels gasses to keep every shot on target.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 60,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s2",
+    "itemName": "arma_barrel_comp_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "f739108f-7720-4a5e-b173-a65e07b314da",
+    "name": "Sion Compensator3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Maintain accuracy by countering muzzle rise with the Sion Compensator3. ArmaMod's expertly designed S3 barrel attachment efficiently expels gasses to keep every shot on target.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 130,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s3",
+    "itemName": "arma_barrel_comp_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "986d275f-f847-4b0a-86de-68ad47820ff8",
+    "name": "Stark Compensator1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s1_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Redirecting gases from the barrel to increase the force of bullet impact, this Stark Compensator1 slows the rate of fire but significantly increases damage output.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s1_04",
+    "itemName": "arma_barrel_comp_s1_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "cabb860f-f1f0-4477-90f6-39268ad74812",
+    "name": "Stark Compensator2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s2_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "The Stark Compensator2 disperses energy more evenly from the gun barrel to counteract recoil, helping you stay sure and steady with every shot.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s2_04",
+    "itemName": "arma_barrel_comp_s2_04",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "b72f4a2e-6609-4ee3-80a1-1d6a02490c75",
+    "name": "Stark Compensator3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s3_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Designed by ArmaMod to cycle rounds quicker, the Stark Compensator3 amplifies the speed in which the bullets leave the chamber in exchange for reduced accuracy.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s3_04",
+    "itemName": "arma_barrel_comp_s3_04",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "003db92d-65ad-496e-baa8-e061ab6f1392",
+    "name": "Stoic Suppressor1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_supp_s1_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Featuring a more spacious chamber that widens shot spread, the Stoic Suppressor1's increased size reduces noise while allowing for superior recoil control.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 120,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_supp_s1_03",
+    "itemName": "arma_barrel_supp_s1_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4ef9f8dd-6229-4c86-bc8e-025c6cc87c2c",
+    "name": "Stoic Suppressor2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_supp_s2_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Using a more heavyweight barrel attachment for increased control, the longer chamber of the Stoic Suppressor2 grants reduced noise and increased accuracy at the cost of slower responsiveness.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_supp_s2_03",
+    "itemName": "arma_barrel_supp_s2_03",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "a3d3ce39-37f1-41a7-827d-ae83aded1285",
+    "name": "Stoic Suppressor3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_supp_s3_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "As the largest suppressor in the series, the Stoic Suppressor3's heavy duty design reduces noise and recoil, while tightening shot spread.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 450,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_supp_s3_03",
+    "itemName": "arma_barrel_supp_s3_03",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "1217e61b-1a57-4d94-8aa4-16d5fcb59adf",
+    "name": "Tacit Suppressor1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_supp_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Strike silently with the Tacit Supressor1. ArmaMod uses a proprietary ceramic coating inside the suppressor to ensure the sound of gunfire remains minimal.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 120,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_supp_s1",
+    "itemName": "arma_barrel_supp_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "dffa4527-2748-4f52-a7da-e57aae1c293c",
+    "name": "Tacit Suppressor2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_supp_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Strike silently with the Tacit Supressor2. ArmaMod uses a proprietary ceramic coating inside the suppressor to ensure the sound of gunfire remains minimal.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 180,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_supp_s2",
+    "itemName": "arma_barrel_supp_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "d292ae90-a9bb-4a37-8651-27dd81b67ead",
+    "name": "Tacit Suppressor3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_supp_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Strike silently with the Tacit Supressor3. ArmaMod uses a proprietary ceramic coating inside the suppressor to ensure the sound of gunfire remains minimal.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0005,
+        "SCUConverted": 450,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_supp_s3",
+    "itemName": "arma_barrel_supp_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "c1cf140f-dcdc-41ec-9199-f7c8a5227b39",
+    "name": "Torrent Compensator1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s1_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "The Torrent Compensator1 rewards those with a steady hand and a sharp eye with faster, more controlled fire.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s1_03",
+    "itemName": "arma_barrel_comp_s1_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "88dcee19-a914-4624-8100-45a2ac913731",
+    "name": "Torrent Compensator2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s2_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Designed to overwhelm opponents in the heat of battle, the Torrent Compensator2 increases projectile speed whilst reducing accuracy.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s2_03",
+    "itemName": "arma_barrel_comp_s2_03",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "ef61d89b-7471-4a26-a4f9-7b5f476b850c",
+    "name": "Torrent Compensator3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s3_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "The Torrent Compensator3 uses its unique shape to combine the total number of pellets into a tighter spread, increasing accuracy at the cost of lower damage output.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s3_03",
+    "itemName": "arma_barrel_comp_s3_03",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "04f546d6-651a-47f4-b0ae-64ed2b37557b",
+    "name": "Veil Flash Hider1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_flhd_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "The Veil Flash Hider1 is an S1 flash hider from ArmaMod. Designed to reduce muzzle flash, it will help keep your position hidden once the action begins.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 70,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_flhd_s1",
+    "itemName": "arma_barrel_flhd_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "156f6405-7fdc-40e4-a783-703e807d9f88",
+    "name": "Veil Flash Hider2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_flhd_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "The Veil Flash Hider2 is an S2 flash hider from ArmaMod. Designed to reduce muzzle flash, it will help keep your position hidden once the action begins.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_flhd_s2",
+    "itemName": "arma_barrel_flhd_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "678aae5b-0d55-42fb-bfe2-ce9973715529",
+    "name": "Veil Flash Hider3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_flhd_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "The Veil Flash Hider3 is an S3 flash hider from ArmaMod. Designed to reduce muzzle flash, it will help keep your position hidden once the action begins.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach",
+      "energy_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 200,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_flhd_s3",
+    "itemName": "arma_barrel_flhd_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "e3d211f4-3381-4ba1-9807-f96c446866de",
+    "name": "Vera Compensator1",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s1_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "Ideal for operators that specialize in precision aiming, the Vera Compensator1's high density materials increases aim time in favor of reduced recoil.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s1_02",
+    "itemName": "arma_barrel_comp_s1_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9e8ce68b-7f29-48cb-87a0-5c5db4c72b91",
+    "name": "Vera Compensator2",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s2_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "The heavy-duty materials utilized in the Vera Compensator2 reduce recoil and increase aim time for precise, controlled bursts.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s2_02",
+    "itemName": "arma_barrel_comp_s2_02",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "e52d18bc-740e-4057-9ae9-9a1c27d088eb",
+    "name": "Vera Compensator3",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "arma_barrel_comp_s3_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Barrel",
+    "classification": "FPS.WeaponAttachment.BarrelAttachment",
+    "description": "When modified with the Vera Compensator3, your weapon will have a faster recovery time at cost of some loss of finesse allowing you to provide devastating salvos of suppressive fire.",
+    "manufacturer": {
+      "uuid": "f2ca879c-deb6-49bf-a4b1-dc3a9cf91e7a",
+      "code": "ARMA",
+      "name": "ArmaMod"
+    },
+    "tags": [
+      "FPS_Barrel",
+      "ballistic_attach"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 20,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "arma_barrel_comp_s3_02",
+    "itemName": "arma_barrel_comp_s3_02",
+    "size": 3,
+    "grade": 1
+  }
+]

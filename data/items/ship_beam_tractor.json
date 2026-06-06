@@ -1,0 +1,668 @@
+[
+  {
+    "uuid": "83b3857b-d7d5-40bd-b79c-058026f29ec6",
+    "name": "Durus Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "argo_atls_tractorbeam_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TractorBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Tractor",
+    "description": "Made specifically for the ATLS power suit, the Durus tractor beam from Argo Astronautics has been carefully tuned for loading and unloading cargo.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ARGO_ATLS_TractorBeam_S1",
+    "itemName": "argo_atls_tractorbeam_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "355b26c5-a3b7-4c34-ad8b-d281473715e8",
+    "name": "SureGrip HV-S1 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "wep_tractorbeam_s1_utility_1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TractorBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Tractor",
+    "description": "This heavy-duty variant of Greycat's SureGrip tractor beam sacrifices range in exchange for additional power to handle larger and heavier objects making it an essential tool in a variety of industrial applications.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "WEP_TractorBeam_S1_Utility_1",
+    "itemName": "wep_tractorbeam_s1_utility_1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "39d9b779-561f-42c2-9e6d-a832ed37a303",
+    "name": "SureGrip HV-S2 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "wep_tractorbeam_s2_utility_1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TractorBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Tractor",
+    "description": "This heavy-duty variant of Greycat's SureGrip tractor beam sacrifices range in exchange for additional power to handle larger and heavier objects making it an essential tool in a variety of industrial applications.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "WEP_TractorBeam_S2_Utility_1",
+    "itemName": "wep_tractorbeam_s2_utility_1",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "a82e22e4-504d-4ade-a625-f421e6e9a220",
+    "name": "SureGrip PR-S1 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "wep_tractorbeam_s1_utility_2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TractorBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Tractor",
+    "description": "This precision variant of Greycat's SureGrip tractor beam sacrifices some of the power and range of the base model in exchange for a wider angle of manipulation and greater tether grip, allowing for careful handling of more delicate goods.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "WEP_TractorBeam_S1_Utility_2",
+    "itemName": "wep_tractorbeam_s1_utility_2",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "93e4822f-6e58-4613-82e9-800dedc9419a",
+    "name": "SureGrip PR-S2 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "wep_tractorbeam_s2_utility_2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TractorBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Tractor",
+    "description": "This precision variant of Greycat's SureGrip tractor beam sacrifices some of the power and range of the base model in exchange for a wider angle of manipulation and greater tether grip, allowing for careful handling of more delicate goods.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "WEP_TractorBeam_S2_Utility_2",
+    "itemName": "wep_tractorbeam_s2_utility_2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "34f8a503-41bc-4245-baea-e824c8a39411",
+    "name": "SureGrip S1 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "grin_tractorbeam_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TractorBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Tractor",
+    "description": "Backed by their certified Soft-Touch\u00ae guarantee, Greycat's SureGrip tractor beam is a mainstay of its product catalogue thanks to its dependable range and control.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GRIN_TractorBeam_S1",
+    "itemName": "grin_tractorbeam_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8c16ee3d-78fb-4fef-a369-b3d42952ec33",
+    "name": "SureGrip S2 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "grin_tractorbeam_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TractorBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Tractor",
+    "description": "Backed by their certified Soft-Touch\u00ae guarantee, Greycat's SureGrip tractor beam is a mainstay of its product catalogue thanks to its dependable range and control.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GRIN_TractorBeam_S2",
+    "itemName": "grin_tractorbeam_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "f70cbd61-2d36-4862-b259-7cc94917b2e7",
+    "name": "ViseLock S1 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "wep_tractorbeam_s1_military_1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TractorBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Tractor",
+    "description": "The ViseLock tractor beam is an evolution of Greycat's industry-standard tech, with added improvements specifically intended to help security forces restrain their targets. In its design, Greycat sacrificed some hold strength at greater distances to achieve a more powerful tether that is harder to escape.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "WEP_TractorBeam_S1_Military_1",
+    "itemName": "wep_tractorbeam_s1_military_1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "df040b13-b043-42c2-b4e5-3fd8f9f3f23c",
+    "name": "ViseLock S2 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "wep_tractorbeam_s2_military_1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TractorBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Tractor",
+    "description": "The ViseLock tractor beam is an evolution of Greycat's industry-standard tech, with added improvements specifically intended to help security forces restrain their targets. In its design, Greycat sacrificed some hold strength at greater distances to achieve a more powerful tether that is harder to escape.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "WEP_TractorBeam_S2_Military_1",
+    "itemName": "wep_tractorbeam_s2_military_1",
+    "size": 2,
+    "grade": 1
+  }
+]

@@ -1,0 +1,1932 @@
+[
+  {
+    "uuid": "71aac893-8957-42e2-8956-61985ab2c4a5",
+    "name": "Black Prism (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_optics_tsco_x8_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Delivering accurate fire at long distances is a skill that comes with practice - and the use of a proper scope like Kastak Arms' Black Prism. Crafted with rugged, multi-coated crystalens to deliver bright, clear visuals, this 8x telescopic sight is completely at home on your favorite rifle.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_optics_tsco_x8_s3",
+    "itemName": "ksar_optics_tsco_x8_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "d4d27d5f-3c80-4b31-bc34-2de8357b79d7",
+    "name": "Delta \"Scorched\" (1x Reflex)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_rdot_x1_s1_firerats01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Ideal for civilians and professionals, the Delta non-magnifying reflex sight from NV-TAC provides a precise illuminated target marker, visible across a wide range of light levels. The Scorched edition features a unique flame patina.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_rdot_x1_s1_firerats01",
+    "itemName": "nvtc_optics_rdot_x1_s1_firerats01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "28fa64a1-2a7b-4bcc-9581-9b86c6ccae16",
+    "name": "Delta (1x Reflex)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_rdot_x1_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Ideal for civilians and professionals, the Delta non-magnifying reflex sight from NV-TAC provides a precise illuminated target marker, visible across a wide range of light levels.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_rdot_x1_s1",
+    "itemName": "nvtc_optics_rdot_x1_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "495e07f0-3b09-49a7-857b-dccefca9f5d1",
+    "name": "Delta LL (1x Reflex)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_rdot_x1_s1_lamp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Ideal for civilians and professionals, the Delta non-magnifying reflex sight from NV-TAC provides a precise illuminated target marker, visible across a wide range of light levels. This version of the scope includes low-light functionality suitable for operations in dim environments.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_rdot_x1_s1_LAMP",
+    "itemName": "nvtc_optics_rdot_x1_s1_lamp",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a392c30b-5798-4b35-a70c-01264c6a083e",
+    "name": "EE04 (4x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_optics_tsco_x4_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a clear view of your target from afar with the EE04. Behring craftsmanship produced a 4x scope that's lightweight, durable, and deadly accurate. A rigorous 22-step testing process ensures the EE04 can deliver precision targeting even after encountering extreme weather or surviving battlefield wear and tear.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 700,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_optics_tsco_x4_s2",
+    "itemName": "behr_optics_tsco_x4_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "0dabf62d-9b3e-4968-a371-ae0cb44057a1",
+    "name": "EE08 (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_optics_tsco_x8_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a clear view of your target from afar with the EE08. Behring craftsmanship produced a 8x scope that's lightweight, durable, and deadly accurate. A rigorous 22-step testing process ensures the EE08 can deliver precision targeting even after encountering extreme weather or surviving battlefield wear and tear.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_optics_tsco_x8_s3",
+    "itemName": "behr_optics_tsco_x8_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "49d638ae-c9ca-4391-b0c7-2043d9ab4f42",
+    "name": "EE16 (16x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_binoculars_01_fakeoptic.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a clear view of your target from afar with the EE16. Behring craftsmanship produced a 16x scope that's lightweight, durable, and deadly accurate. A rigorous 22-step testing process ensures the EE16 can deliver precision targeting even after encountering extreme weather or surviving battlefield wear and tear.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_binoculars_01_FakeOptic",
+    "itemName": "behr_binoculars_01_fakeoptic",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "77521326-082c-44f9-a5b2-09dfb87f3f14",
+    "name": "EE16 (16x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_optics_tsco_x16_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a clear view of your target from afar with the EE16. Behring craftsmanship produced a 16x scope that's lightweight, durable, and deadly accurate. A rigorous 22-step testing process ensures the EE16 can deliver precision targeting even after encountering extreme weather or surviving battlefield wear and tear.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_optics_tsco_x16_s3",
+    "itemName": "behr_optics_tsco_x16_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "7b3e9ad7-45f2-4ee5-b17a-8b8b8bb0112c",
+    "name": "EE16 (16x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_binoculars_01_fakeoptic_collector.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a clear view of your target from afar with the EE16. Behring craftsmanship produced a 16x scope that's lightweight, durable, and deadly accurate. A rigorous 22-step testing process ensures the EE16 can deliver precision targeting even after encountering extreme weather or surviving battlefield wear and tear.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_binoculars_01_FakeOptic_Collector",
+    "itemName": "behr_binoculars_01_fakeoptic_collector",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ec7eb40a-d88c-44f8-8f3b-0f20025adbd2",
+    "name": "FarSight \"Darkwave\" (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_optics_tsco_x8_s3_tint01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Designed for long distance precision shooting, the FarSight is carefully crafted to provide unparalleled fidelity of targets. VOLT's TruePicture lens technology provides high levels of light transmission, ensuring easy target acquisition and daylight illumination so you always get your mark.\n\nThis Darkwave edition draws attention to the sharp contours and edges of the rifle's design.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_optics_tsco_x8_s3_tint01",
+    "itemName": "volt_optics_tsco_x8_s3_tint01",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "201f58e3-7c17-4217-8edf-6f6a097e5ff8",
+    "name": "FarSight \"Golden Blossom\" (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_optics_tsco_x8_s3_store01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Designed for long distance precision shooting, the FarSight is carefully crafted to provide unparalleled fidelity of targets. VOLT's TruePicture lens technology provides high levels of light transmission, ensuring easy target acquisition and daylight illumination so you always get your mark.\n\nThe Golden Blossom version is mostly black, embellished with intricate golden flowers, giving your enemies one final glimpse of life before death.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_optics_tsco_x8_s3_store01",
+    "itemName": "volt_optics_tsco_x8_s3_store01",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "32eba44b-1373-4843-b797-d19f4d28b539",
+    "name": "FarSight \"Landslide\" (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_optics_tsco_x8_s3_tint02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Designed for long distance precision shooting, the FarSight is carefully crafted to provide unparalleled fidelity of targets. VOLT's TruePicture lens technology provides high levels of light transmission, ensuring easy target acquisition and daylight illumination so you always get your mark.\n\nThe Landslide edition features an olive brown that compliments the natural metallic finish of the weapon.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_optics_tsco_x8_s3_tint02",
+    "itemName": "volt_optics_tsco_x8_s3_tint02",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "6645ee2e-5a58-4db0-a3d7-5cdad7bf8d8a",
+    "name": "FarSight \"Snow Camo\" (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_optics_tsco_x8_s3_collector01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Designed for long distance precision shooting, the FarSight is carefully crafted to provide unparalleled fidelity of targets. VOLT's TruePicture lens technology provides high levels of light transmission, ensuring easy target acquisition and daylight illumination so you always get your mark.\n\nFeaturing a white digital camo pattern, the Snow Camo edition is perfect for stalking prey in frozen environments.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_optics_tsco_x8_s3_collector01",
+    "itemName": "volt_optics_tsco_x8_s3_collector01",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "4df44fd1-acd3-4bb4-bc56-eee0cccc4834",
+    "name": "FarSight \"Thunderstrike\" (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_optics_tsco_x8_s3_tint03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Designed for long distance precision shooting, the FarSight is carefully crafted to provide unparalleled fidelity of targets. VOLT's TruePicture lens technology provides high levels of light transmission, ensuring easy target acquisition and daylight illumination so you always get your mark.\n\nThe deep gray of the Thunderstrike edition emphasizes the weighty feel of the rifle.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_optics_tsco_x8_s3_tint03",
+    "itemName": "volt_optics_tsco_x8_s3_tint03",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "7b02ea9f-ba9a-48a9-89c4-e557155bd471",
+    "name": "FarSight (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_optics_tsco_x8_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Designed for long distance precision shooting, the FarSight is carefully crafted to provide unparalleled fidelity of targets. VOLT's TruePicture lens technology provides high levels of light transmission, ensuring easy target acquisition and daylight illumination so you always get your mark.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_optics_tsco_x8_s3",
+    "itemName": "volt_optics_tsco_x8_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "fadb8d2f-ae39-4ca1-8d64-3fc7423d2154",
+    "name": "FocalWave-10 (1x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_optics_holo_x1_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Manufactured to provide crucial combat information in real-time, the FocalWave-10 features a precise targeting reticle, as well as an enhanced visual display that tracks the heat and charge of your weapon.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_optics_holo_x1_s1",
+    "itemName": "volt_optics_holo_x1_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bfa300f0-cd7c-4ba4-b786-b3da26932622",
+    "name": "FocalWave-20 (2x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_optics_holo_x2_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Providing increased magnification than its previous counterpart, the FocalWave-20 features a down-the-sight visual that tracks the heat and charge of your weapon.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_optics_holo_x2_s1",
+    "itemName": "volt_optics_holo_x2_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1f799599-a91a-410f-848e-eca2bd41ae5d",
+    "name": "FocalWave-30 (3x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_optics_holo_x3_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "The FocalWave-30 provides enhanced vision to engage targets at close and medium distances. In addition, your weapon's heat and charge is displayed in the lens optics offering enhanced combat awareness.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_optics_holo_x3_s1",
+    "itemName": "volt_optics_holo_x3_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a81a2546-385a-409b-92bf-38749702b50f",
+    "name": "Gamma \"Black Op\" (1x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_holo_x1_s1_tint01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Whether under the blazing sun or on the dark side of a moon, the NV-TAC Gamma projects an easy to see reticle to help ensure your shot finds its mark.\n\nThe \"Black Op\" scope variant is black.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_holo_x1_s1_tint01",
+    "itemName": "nvtc_optics_holo_x1_s1_tint01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "048facd2-32e2-419a-81e9-e9f7a6e971f7",
+    "name": "Gamma (1x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "weaponmount_nvtc_optics_holo_x1_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Whether under the blazing sun or on the dark side of a moon, the NV-TAC Gamma projects an easy to see reticle to help ensure your shot finds its mark.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0014,
+        "SCUConverted": 1447,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "weaponMount_nvtc_optics_holo_x1_s1",
+    "itemName": "weaponmount_nvtc_optics_holo_x1_s1",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "e812e76a-4068-4e91-8511-45a26039aa12",
+    "name": "Gamma (1x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_holo_x1_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Whether under the blazing sun or on the dark side of a moon, the NV-TAC Gamma projects an easy to see reticle to help ensure your shot finds its mark.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_holo_x1_s1",
+    "itemName": "nvtc_optics_holo_x1_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a9d588a7-1023-410e-a001-73a973700faa",
+    "name": "Gamma Duo (2x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_holo_x2_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "NV-TAC extensively tested the Gamma Duo across a range of extreme temperatures to assure that thermal drift doesn't affect the accuracy of this 2x magnifier sight.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_holo_x2_s1",
+    "itemName": "nvtc_optics_holo_x2_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c1d28932-267f-4867-9d29-2d6f0aa50dd2",
+    "name": "Gamma Duo LL (2x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_holo_x2_s1_lamp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "NV-TAC extensively tested the Gamma Duo across a range of extreme temperatures to assure that thermal drift doesn't affect the accuracy of this 2x magnifier sight. This version of the scope includes low-light functionality suitable for operations in dim environments.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_holo_x2_s1_LAMP",
+    "itemName": "nvtc_optics_holo_x2_s1_lamp",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d5da6ad7-8013-4db0-a75e-3060f7d987db",
+    "name": "Gamma LL (1x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_holo_x1_s1_lamp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Whether under the blazing sun or on the dark side of a moon, the NV-TAC Gamma projects an easy to see reticle to help ensure your shot finds its mark. This version of the scope includes low-light functionality suitable for operations in dim environments.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_holo_x1_s1_LAMP",
+    "itemName": "nvtc_optics_holo_x1_s1_lamp",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b6f797fe-9c44-4eb1-b719-9271d7c69de8",
+    "name": "Gamma Plus \"Lumen\" (3x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_holo_x3_s1_tint01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "NV-TAC's Gamma Plus is a 3x magnifier sight that utilizes ReadyBrite projection for quick target acquisition. Its durable design makes it perfect for any tactical situation.\n\nThe \"Lumen\" edition is matte white.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_holo_x3_s1_tint01",
+    "itemName": "nvtc_optics_holo_x3_s1_tint01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "fd9d06a9-5cf8-4325-9149-538d576e5146",
+    "name": "Gamma Plus (3x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_holo_x3_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "NV-TAC's Gamma Plus is a 3x magnifier sight that utilizes ReadyBrite projection for quick target acquisition. Its durable design makes it perfect for any tactical situation.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_holo_x3_s1",
+    "itemName": "nvtc_optics_holo_x3_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "009b533f-e818-4dc8-a81c-fafd40bb21ba",
+    "name": "Gamma Plus LL (3x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_holo_x3_s1_lamp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "NV-TAC's Gamma Plus is a 3x magnifier sight that utilizes ReadyBrite projection for quick target acquisition. Its durable design makes it perfect for any tactical situation. This version of the scope includes low-light functionality suitable for operations in dim environments.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_holo_x3_s1_LAMP",
+    "itemName": "nvtc_optics_holo_x3_s1_lamp",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "73e2eda1-b0a5-46ba-ab12-cb170b3d0b84",
+    "name": "HG-15 Jaeger (1.5x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_optics_holo_x1_5_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "HG-15 Jaeger's features a low power variable magnification providing flexibility when engaging hostiles at close and longer ranges.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_optics_holo_x1_5_s1",
+    "itemName": "klwe_optics_holo_x1_5_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "484cc311-5ef6-4d07-ab75-a75452e7d244",
+    "name": "HG-2 Jaeger (2x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_optics_holo_x2_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Specializing in medium distance combat, the HG-2 Jaeger excels in situations where you want to keep your distance from hostiles.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_optics_holo_x2_s1",
+    "itemName": "klwe_optics_holo_x2_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f6254ea2-d108-430d-8a9e-eb0135bfd521",
+    "name": "HG-3 Jaeger (3x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_optics_holo_x3_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Featuring KLWE's proprietary NocturnaLite hardware, the HG-3 Jaeger provides enhanced vision in low-light situations.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_optics_holo_x3_s1",
+    "itemName": "klwe_optics_holo_x3_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bbea3063-5ca5-4d78-9327-95cceb638eb9",
+    "name": "OT4-RF \"Scorched\" (4x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_optics_tsco_x4_s2_firerats01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Combining a premium 4x telescopic sight with Gemini's innovative echoburst rangefinder, the OT4-RF model allows you to accurately gauge the distance to your target; vital for effective precision shooting. When paired with the Gemini S71 or other compatible weapon, the OT4-RF is engineered to impress in a variety of situations and engagements. The Scorched edition features a unique flame patina.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 700,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_optics_tsco_x4_s2_firerats01",
+    "itemName": "gmni_optics_tsco_x4_s2_firerats01",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "718aca95-c774-4266-a0e2-50ba2a56088e",
+    "name": "OT4-RF (4x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_optics_tsco_x4_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Combining a premium 4x telescopic sight with Gemini's innovative echoburst rangefinder, the OT4-RF model allows you to accurately gauge the distance to your target; vital for effective precision shooting. When paired with the Gemini S71 or other compatible weapon, the OT4-RF is engineered to impress in a variety of situations and engagements.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 700,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_optics_tsco_x4_s2",
+    "itemName": "gmni_optics_tsco_x4_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "8335d320-36ee-48a0-8ca8-600ad88b7a1f",
+    "name": "OT8-RF \"HighSec\" (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_optics_tsco_x8_s3_store01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Combining a premium 8x telescopic sight with Gemini's innovative echoburst rangefinder, the OT8-RF model allows you to accurately gauge the distance to your target; vital for effective precision shooting. The standard scope for Gemini's A03 Sniper Rifle, the OT8-RF is engineered to impress in a variety of situations and engagements.\n\nThe HighSec edition features a carbon fiber finish with red accents.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_optics_tsco_x8_s3_store01",
+    "itemName": "gmni_optics_tsco_x8_s3_store01",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "70a1857b-69b1-4456-b29e-36c505f09eca",
+    "name": "OT8-RF \"Scorched\" (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_optics_tsco_x8_s3_firerats01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Combining a premium 8x telescopic sight with Gemini's innovative echoburst rangefinder, the OT8-RF model allows you to accurately gauge the distance to your target; vital for effective precision shooting. The standard scope for Gemini's A03 Sniper Rifle, the OT8-RF is engineered to impress in a variety of situations and engagements. The Scorched edition features a unique flame patina.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_optics_tsco_x8_s3_firerats01",
+    "itemName": "gmni_optics_tsco_x8_s3_firerats01",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "278fafef-c4e3-44d5-9b85-a225f6e97cb2",
+    "name": "OT8-RF (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_optics_tsco_x8_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Combining a premium 8x telescopic sight with Gemini's innovative echoburst rangefinder, the OT8-RF model allows you to accurately gauge the distance to your target; vital for effective precision shooting. The standard scope for Gemini's A03 Sniper Rifle, the OT8-RF is engineered to impress in a variety of situations and engagements.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_optics_tsco_x8_s3",
+    "itemName": "gmni_optics_tsco_x8_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "1ba4ebda-fa61-45e7-928f-a543161c9276",
+    "name": "Omarof (16x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_optics_tsco_x16_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a crystal clear view of distant targets with this powerful telescopic scope from Lightning Bolt Company. Designed specifically for the Atzkav Sniper Rifle, the Omarof uses ultra-precise laser etched lenses that are then multi-coated to allow for high light transmission, wide sight picture and crisp colors, providing strikingly sharp images across significant distances.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_optics_tsco_x16_s3",
+    "itemName": "lbco_optics_tsco_x16_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "60cf7fd7-9e89-4e00-be45-74afc00890a2",
+    "name": "Omarof (16x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_optics_tsco_x16_s3_imp01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a crystal clear view of distant targets with this powerful telescopic scope from Lightning Bolt Company. Designed specifically for the Atzkav Sniper Rifle, the Omarof uses ultra-precise laser etched lenses that are then multi-coated to allow for high light transmission, wide sight picture and crisp colors, providing strikingly sharp images across significant distances.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_optics_tsco_x16_s3_imp01",
+    "itemName": "lbco_optics_tsco_x16_s3_imp01",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "713a8022-1cf8-4c21-a216-d536df291e99",
+    "name": "Omarof (16x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_optics_tsco_x16_s3_sunset01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a crystal clear view of distant targets with this powerful telescopic scope from Lightning Bolt Company. Designed specifically for the Atzkav Sniper Rifle, the Omarof uses ultra-precise laser etched lenses that are then multi-coated to allow for high light transmission, wide sight picture and crisp colors, providing strikingly sharp images across significant distances.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_optics_tsco_x16_s3_sunset01",
+    "itemName": "lbco_optics_tsco_x16_s3_sunset01",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "aa2f5010-7252-47d8-84aa-b3be259149fa",
+    "name": "Omarof (16x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_optics_tsco_x16_s3_acid01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a crystal clear view of distant targets with this powerful telescopic scope from Lightning Bolt Company. Designed specifically for the Atzkav Sniper Rifle, the Omarof uses ultra-precise laser etched lenses that are then multi-coated to allow for high light transmission, wide sight picture and crisp colors, providing strikingly sharp images across significant distances.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_optics_tsco_x16_s3_acid01",
+    "itemName": "lbco_optics_tsco_x16_s3_acid01",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "ab80732a-c829-45e7-92c0-2f4893a8f1f8",
+    "name": "Omarof (16x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_optics_tsco_x16_s3_chromic01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get a crystal clear view of distant targets with this powerful telescopic scope from Lightning Bolt Company. Designed specifically for the Atzkav Sniper Rifle, the Omarof uses ultra-precise laser etched lenses that are then multi-coated to allow for high light transmission, wide sight picture and crisp colors, providing strikingly sharp images across significant distances.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_optics_tsco_x16_s3_chromic01",
+    "itemName": "lbco_optics_tsco_x16_s3_chromic01",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "4505b54f-0e2b-4dfa-8c15-3c9073561f93",
+    "name": "PT1 (1x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_optics_holo_x1_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Experience Behring precision with this non-magnifying projection sight. Featuring a highly visible target marker, the PT1 provides ultimate target acquisition to find and lock onto hostiles with ease.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_optics_holo_x1_s1",
+    "itemName": "behr_optics_holo_x1_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "208281d5-412b-46c3-b0b3-bea4c33bb17c",
+    "name": "PT2 (2x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_optics_holo_x2_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Improve your combat accuracy with this 2x magnifying sight from Behring. Built with meticulous care and craftsmanship, the PT2 has become an essential optic for everyone from sport shooters to law enforcement professionals.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_optics_holo_x2_s1",
+    "itemName": "behr_optics_holo_x2_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "01828239-6f9b-40a0-80ff-a3dc6370c526",
+    "name": "PT3 \"Deadfall\" (3x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_optics_holo_x3_s1_tint01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get up close and personal with this 3x magnifying optic from Behring. The PT3 projects a highly visible target marker allowing you to confidently cover your field of view across various lighting and environmental conditions.\n\nThe \"Deadfall\" variant of the scope is muted green.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_optics_holo_x3_s1_tint01",
+    "itemName": "behr_optics_holo_x3_s1_tint01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "cafb725f-9ccf-4ec3-959d-1a94ac0512b6",
+    "name": "PT3 (3x Holographic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_optics_holo_x3_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Get up close and personal with this 3x magnifying optic from Behring. The PT3 projects a highly visible target marker allowing you to confidently cover your field of view across various lighting and environmental conditions.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_optics_holo_x3_s1",
+    "itemName": "behr_optics_holo_x3_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b886d522-04ca-493e-9373-daa8a4f8066e",
+    "name": "RD-1 Jaeger (1x Red Dot)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_optics_rdot_x1_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "The RD-1 Jaeger's simple and functional design provides pinpoint accuracy and rapid target acquisition in close-quarters combat.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_optics_rdot_x1_s1",
+    "itemName": "klwe_optics_rdot_x1_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "46e37a2b-36d3-48d9-9a77-f51ef4689943",
+    "name": "RF1 (1x Reflex)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_optics_rdot_x1_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Perfect for close-quarter combat, the RF1 non-magnifying reflex optic was the first to use Behring's Hyper-Lumen substrate coating to ensure the aiming reticle could be seen in wide range of light conditions, day or night.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_optics_rdot_x1_s1",
+    "itemName": "behr_optics_rdot_x1_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d2da6df5-7f4f-4ef3-ada2-92de87d7487a",
+    "name": "TS-25 Basara (2.5x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_optics_tsco_2_5x_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Utilizing the precise and immaculately crafted lenses that Klaus & Werner are known for, the TS-25 Basara provides unparalleled clarity and accuracy when equipped.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_optics_tsco_2_5x_s2",
+    "itemName": "klwe_optics_tsco_2_5x_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "a157dbe5-2ae5-4206-a975-55af6ecd39a6",
+    "name": "TS-35 Basara (3.5x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_optics_tsco_3_5x_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "The TS-35 Basara continues to expand on the high quality of the Basara series, by adding enhanced magnification to the sights, without compromising on quality.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 100,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_optics_tsco_3_5x_s2",
+    "itemName": "klwe_optics_tsco_3_5x_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "be792212-0662-4351-95cb-31b4d3fe9a0d",
+    "name": "Tau Plus \"Scorched\" (4x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_tsco_x4_s2_firerats01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "The Tau Plus 4x telescopic sight from NV-TAC uses a proprietary optics coating to ensure a crystal clear image regardless of light levels and conditions, allowing you to precisely engage targets at medium range. The Scorched edition features a unique flame patina.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 700,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_tsco_x4_s2_firerats01",
+    "itemName": "nvtc_optics_tsco_x4_s2_firerats01",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "845dc675-ab4c-4bd5-8b14-11e9c29f3399",
+    "name": "Tau Plus (4x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_tsco_x4_s2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "The Tau Plus 4x telescopic sight from NV-TAC uses a proprietary optics coating to ensure a crystal clear image regardless of light levels and conditions, allowing you to precisely engage targets at medium range.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 700,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_tsco_x4_s2",
+    "itemName": "nvtc_optics_tsco_x4_s2",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "98dc4abb-8518-479e-a56d-f15d98e037df",
+    "name": "Tau Plus LL (4x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_tsco_x4_s2_lamp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "The Tau Plus 4x telescopic sight from NV-TAC uses a proprietary optics coating to ensure a crystal clear image regardless of light levels and conditions, allowing you to precisely engage targets at medium range. This version of the scope includes low-light functionality suitable for operations in dim environments.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0007,
+        "SCUConverted": 700,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_tsco_x4_s2_LAMP",
+    "itemName": "nvtc_optics_tsco_x4_s2_lamp",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "fb88b0a1-b9f3-40cb-a683-509cf0e3641c",
+    "name": "Theta Pro (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_tsco_x8_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Carefully crafted and calibrated, the Theta Pro delivers precise and effective long distance combat engagement capabilities thanks to its powerful 8x telescopic sight.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_tsco_x8_s3",
+    "itemName": "nvtc_optics_tsco_x8_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "89ed520d-5514-49a5-bd11-2620f725b509",
+    "name": "Theta Pro LL (8x Telescopic)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_optics_tsco_x8_s3_lamp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "Carefully crafted and calibrated, the Theta Pro delivers precise and effective long distance combat engagement capabilities thanks to its powerful 8x telescopic sight. This version of the scope includes low-light functionality suitable for operations in dim environments.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_optics_tsco_x8_s3_LAMP",
+    "itemName": "nvtc_optics_tsco_x8_s3_lamp",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "c75282e6-8b92-4398-ac27-bd6f56d627b2",
+    "name": "Touchstone (8x Monitor)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_optics_disp_x8_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "IronSight",
+    "classification": "FPS.WeaponAttachment.IronSight",
+    "description": "While conventional scopes can induce eyestrain after extended periods of use, the Touchstone 8x monitor from Klaus & Werner provides ultra-critical eye relief and allows for \"heads up\" shooting where you are able to simultaneously track targets and observe environmental conditions. Built to cater to a variety of shooters, the Touchstone's reliability and clarity makes it the ideal choice for tactical rifles like the Arrowhead.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0019,
+        "SCUConverted": 1900,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_optics_disp_x8_s3",
+    "itemName": "klwe_optics_disp_x8_s3",
+    "size": 3,
+    "grade": 1
+  }
+]

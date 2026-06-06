@@ -1,0 +1,43 @@
+[
+  {
+    "uuid": "ccaa28df-74dd-4ecb-87ae-40e04195a4aa",
+    "name": "Animus Missile",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_special_ballistic_02_missile.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "06370f79-4741-4781-be08-d5acc9e28047"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Missile",
+    "classification": "FPS.WeaponAttachment.Missile",
+    "description": "Ballistic missile ammo for the Animus missile launcher.",
+    "manufacturer": {
+      "uuid": "06370f79-4741-4781-be08-d5acc9e28047",
+      "code": "XNAA",
+      "name": "Aopoa"
+    },
+    "tags": [
+      "apar_special_ballistic_02",
+      "SM_RestrictedWep",
+      "flightReady"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_special_ballistic_02_missile",
+    "itemName": "apar_special_ballistic_02_missile",
+    "size": 1,
+    "grade": 1
+  }
+]

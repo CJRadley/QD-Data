@@ -1,0 +1,2666 @@
+[
+  {
+    "uuid": "67b6c401-1017-4c39-93f6-8305c4c67f69",
+    "name": "AbsoluteZero",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_acom_s02_absolutezero_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Originally designed for racers, the AbsoluteZero cooler pushes performance to the limits. This high quality component from ACOM features a new coolant cycling system to keep your ship's systems cool over everything else.",
+    "manufacturer": {
+      "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7",
+      "code": "ACOM",
+      "name": "ACOM"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_ACOM_S02_AbsoluteZero_SCItem",
+    "itemName": "cool_acom_s02_absolutezero_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "115aaff9-c8c5-4b93-bc14-9f22524fe8a8",
+    "name": "Algid",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s04_reclaimer.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Reclaimer is a ship renowned for its ability to work long and hard. To help support even the most arduous salvaging projects, Aegis develop the bespoke Algid cooler.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S04_Reclaimer",
+    "itemName": "cool_aegs_s04_reclaimer",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "e41f4682-381a-453e-802b-521ce84a26b6",
+    "name": "Arctic",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s02_arctic_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Providing the kind of durability that made Aegis products a mainstay with the military, the Arctic is an economic mil-spec cooler capable of withstanding the rigors of combat without sacrificing performance.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S02_Arctic_SCItem",
+    "itemName": "cool_aegs_s02_arctic_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "d98450a2-605a-47b6-a8cd-f43df14ddf0e",
+    "name": "ArcticStorm",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_lplt_s01_arcticstorm_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "60d0f346-0c22-4869-81d3-1168b526a258"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "If you're after a cooler that balances performance, durability and stealth, then look to the ArcticStorm. This mid-grade cooler from Lightning Power Ltd uses their centuries old technology to provide performance that can be relied upon.",
+    "manufacturer": {
+      "uuid": "60d0f346-0c22-4869-81d3-1168b526a258",
+      "code": "LPLT",
+      "name": "Lightning Power Ltd."
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_LPLT_S01_ArcticStorm_SCItem",
+    "itemName": "cool_lplt_s01_arcticstorm_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "308a2992-585b-40ba-9cfb-51251a3e0683",
+    "name": "Aufeis",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s02_aufeis_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Impeccable design and unmatched attention to detail from Wen/Cassel Propulsion makes the Aufeis one of the premiere civilian coolers on the market.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S02_Aufeis_SCItem",
+    "itemName": "cool_wcpr_s02_aufeis_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "a52245d7-a95e-46d5-a933-32267371e156",
+    "name": "Avalanche",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s02_avalanche_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Showcasing the best of mil-spec cooler technology, the Aegis Avalanche thermal management unit has been built from the ground up to endure the demanding needs of the battlefield.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S02_Avalanche_SCItem",
+    "itemName": "cool_aegs_s02_avalanche_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "f68e5fb2-2388-43d1-9aab-bed82da648c8",
+    "name": "Berian",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s01_berian_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Berian delivers Wen/Cassel's signature look and performance in an introductory cooler that will meet and surpass pilot's expectations.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S01_Berian_SCItem",
+    "itemName": "cool_wcpr_s01_berian_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "94ea5bb5-070c-4c75-b90d-66c26c38bb2a",
+    "name": "BlastChill",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_lplt_s01_blastchill_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "60d0f346-0c22-4869-81d3-1168b526a258"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The BlastChill is a consumer-grade cooler from Lightning Power Ltd. It keeps your ship running without straining its signature, but is best known for a much mocked 2945 ad campaign that promised it was \"Built to bring the chill.\"",
+    "manufacturer": {
+      "uuid": "60d0f346-0c22-4869-81d3-1168b526a258",
+      "code": "LPLT",
+      "name": "Lightning Power Ltd."
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_LPLT_S01_BlastChill_SCItem",
+    "itemName": "cool_lplt_s01_blastchill_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "2c93a027-3b9a-4c8b-b5b0-b03676b35e2d",
+    "name": "Blizzard",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s03_blizzard_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Navy mechanics worked with Aegis engineers to ensure the Blizzard met their specific needs. When it reached the commercial market, this top of the line, military-grade cooler became one of Aegis' top selling components.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S03_Blizzard_SCItem",
+    "itemName": "cool_aegs_s03_blizzard_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "62f0d8cc-ed06-47d6-9522-bd3950faa19d",
+    "name": "Boreal",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s02_boreal_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Designed to disperse the heat of battle, Aegis Dynamics' Boreal cooler is a military standard with the capacity to survive stressful situations.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S02_Boreal_SCItem",
+    "itemName": "cool_aegs_s02_boreal_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "4ec3037b-4b6f-4837-b00d-cd9b4836a82a",
+    "name": "Bracer",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s01_bracer_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "For those looking for a solid, dependable mid-line cooler, you can't do much better than Aegis' Bracer. This small-frame cooler system offers solid performance and durability to keep your ship firing on all cylinders.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S01_Bracer_SCItem",
+    "itemName": "cool_aegs_s01_bracer_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "98180be7-076c-4621-994a-284d1c17a366",
+    "name": "Chill-Max",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s03_chillmax_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Chill-Max name is as straightforward as the design on this Juno Starwerk cooler. This highly-rated industrial cooler has been a favorite of haulers for centuries.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S03_ChillMax_SCItem",
+    "itemName": "cool_just_s03_chillmax_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "b5543ea6-b332-47d7-a02c-5f25620d2fd1",
+    "name": "ColdSnap",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_lplt_s02_coldsnap_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "60d0f346-0c22-4869-81d3-1168b526a258"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Well-balanced performance is the hallmark of the ColdSnap cooler from Lightning Power Ltd., thanks to its ability to easily process the extra heat your ship generates during your day-to-day travels.",
+    "manufacturer": {
+      "uuid": "60d0f346-0c22-4869-81d3-1168b526a258",
+      "code": "LPLT",
+      "name": "Lightning Power Ltd."
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_LPLT_S02_ColdSnap_SCItem",
+    "itemName": "cool_lplt_s02_coldsnap_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "771caf70-effc-49c2-aaf4-c240065db14d",
+    "name": "ColdSurge",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_lplt_s03_coldsurge_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "60d0f346-0c22-4869-81d3-1168b526a258"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Make no mistake, the ColdSurge may not win any awards, but this large cooler from Lighting Power Ltd provides a good entry-level option for most civilian ships without breaking the bank.",
+    "manufacturer": {
+      "uuid": "60d0f346-0c22-4869-81d3-1168b526a258",
+      "code": "LPLT",
+      "name": "Lightning Power Ltd."
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_LPLT_S03_ColdSurge_SCItem",
+    "itemName": "cool_lplt_s03_coldsurge_scitem",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "553f7473-1d24-41b5-bd53-baa4190464d0",
+    "name": "CoolCore",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s02_coolcore_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The name CoolCore says it all. Designed by Juno Starwerk to be as hardworking as you are, this cooler helps ensure that your entire ship operates well within desired temperature parameters.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S02_CoolCore_SCItem",
+    "itemName": "cool_just_s02_coolcore_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "0a190bad-bbb1-4988-9622-61b7af717d6f",
+    "name": "Cryo-Star",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s01_cryostar_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "J-Span's consumer-grade Cryo-Star cooler has become a common sight across the Empire thanks to its reliable heat absorption that won't strain your ship's power-plant.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S01_CryoStar_SCItem",
+    "itemName": "cool_jspn_s01_cryostar_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "b3e803cc-f907-494d-8e35-51703eae4b6f",
+    "name": "Cryo-Star EX",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s02_cryostarex_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "With its EX line, J-Span has brought the same reliable heat absorption of their popular Cryo-Star cooler to pilots looking to outfit larger ships.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S02_CryoStarEX_SCItem",
+    "itemName": "cool_jspn_s02_cryostarex_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "7db13b34-c8b1-4e1a-9aba-3dcd7087e995",
+    "name": "Cryo-Star SL",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s00_cryostarsl_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "J-Span's done it again. The Cryo-Star SL incorporates the same consumer award winning performance and durability you've come to expect from a Cryo-Star, but now available for smaller vehicles.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S00_CryoStarSL_SCItem",
+    "itemName": "cool_jspn_s00_cryostarsl_scitem",
+    "size": 0,
+    "grade": 2
+  },
+  {
+    "uuid": "d36feefd-7377-4188-9271-355709039a39",
+    "name": "Cryo-Star XL",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s03_cryostarxl_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "With its well-crafted design and dependable performance, the Cryo-Star XL cooler proves from the moment you use it that no one understands heat management better than J-Span.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S03_CryoStarXL_SCItem",
+    "itemName": "cool_jspn_s03_cryostarxl_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "16dc5148-59f5-497b-a2b1-8f6f66513a8f",
+    "name": "Draug",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s03_draug_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Draug balances performance, durability, and stealth. Making this large Wen/Cassel cooler ready to respond to any situation you find yourself in.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S03_Draug_SCItem",
+    "itemName": "cool_wcpr_s03_draug_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "b2279e37-c5fb-49ab-b008-b32f3c528706",
+    "name": "Eco-Flow",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s01_ecoflow_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "A standard for centuries, Juno Starwerk's industrial Eco-Flow cooler is a favorite of haulers for being easy to maintain even when carrying the heaviest cargo loads.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S01_EcoFlow_SCItem",
+    "itemName": "cool_just_s01_ecoflow_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "c0f30e06-78e9-4df9-846a-8ff0716111f5",
+    "name": "Elsen",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s03_elsen_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Wen/Cassel engineers used many of the same parts found in the Draug, only fine tuned to deliver improved performance and durability without greatly enhancing its signature. That makes the Elsen large cooler a worthy upgrade for those that can handle the extra heat.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S03_Elsen_SCItem",
+    "itemName": "cool_wcpr_s03_elsen_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "f6ab217a-2506-42ad-b6f2-90bdf939c0af",
+    "name": "Endo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s01_endo_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "A cooler for discerning ship-owners who are looking to push their craft further, Wen/Cassel's Endo features above average cooling performance and thoughtful design.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S01_Endo_SCItem",
+    "itemName": "cool_wcpr_s01_endo_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "45c6aee2-f38c-4d59-88a8-8cbbc395e938",
+    "name": "Exotherm",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s04_idris_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "This capital-class cooler was designed specifically for the Idris frigate.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S04_Idris_SCItem",
+    "itemName": "cool_aegs_s04_idris_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "96860a78-4b34-4888-93a5-12efb259a5ff",
+    "name": "FlashFreeze",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_lplt_s01_flashfreeze_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "60d0f346-0c22-4869-81d3-1168b526a258"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "With the FlashFreeze, Lightning Power makes sure that no matter how hot things get, you can rely on its proven cooling technology to keep you flying.",
+    "manufacturer": {
+      "uuid": "60d0f346-0c22-4869-81d3-1168b526a258",
+      "code": "LPLT",
+      "name": "Lightning Power Ltd."
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_LPLT_S01_FlashFreeze_SCItem",
+    "itemName": "cool_lplt_s01_flashfreeze_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "97bf2cfe-efb8-469b-9d43-6e4a88130417",
+    "name": "Fridan",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s00_fridan_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Fridan is Wen/Cassel Propulsion's entry-level vehicle cooler. It has proven time and again that it can withstand even the worst environmental conditions, making it an ideal component for your vehicle.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S00_Fridan_SCItem",
+    "itemName": "cool_wcpr_s00_fridan_scitem",
+    "size": 0,
+    "grade": 3
+  },
+  {
+    "uuid": "d8059126-352a-4be5-bfc9-15cf4fb05439",
+    "name": "Frost-Star",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s01_froststar_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Noted for its consistent performance, the Frost-Star cooler from J-Span has many admirers for its well-balanced power to heat ratio.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S01_FrostStar_SCItem",
+    "itemName": "cool_jspn_s01_froststar_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "59a37716-f4d3-4dcb-a41e-0f2c3064e169",
+    "name": "Frost-Star EX",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s02_froststarex_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Frost-Star EX cooler comes to you from J-Span, a manufacturer with a well deserved reputation among ship owners for constructing coolers that can reliably handle heat exchange wherever you may fly.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S02_FrostStarEX_SCItem",
+    "itemName": "cool_jspn_s02_froststarex_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "387da568-31d2-4479-81da-21dd015db668",
+    "name": "Frost-Star SL",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s00_froststarsl_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Whether cruising across the ground or sailing through space, there's a J-Span cooler perfect for you. The Frost-Star SL is a mid-tier cooler designed to bring the line's reliability to ground and open-canopy vehicles.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S00_FrostStarSL_SCItem",
+    "itemName": "cool_jspn_s00_froststarsl_scitem",
+    "size": 0,
+    "grade": 3
+  },
+  {
+    "uuid": "bea66e66-0d30-4f9c-8eaa-b15002fb2299",
+    "name": "Frost-Star XL",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s03_froststarxl_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "As your ship flies, components generate heat that can be damaging and even lead to system failures unless properly dealt with by a dependable and properly designed cooler like the Frost-Star XL from J-Span.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S03_FrostStarXL_SCItem",
+    "itemName": "cool_jspn_s03_froststarxl_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "65c269cf-5094-4984-9dbf-d6675a4a785b",
+    "name": "FrostBite",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_lplt_s03_frostbite_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "60d0f346-0c22-4869-81d3-1168b526a258"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Keep your ship running smoothly with the Lightning Power FrostBite handling your thermal management needs. This consumer-grade cooler can process extra-heat and help maintain optimal running temperatures for all your components.",
+    "manufacturer": {
+      "uuid": "60d0f346-0c22-4869-81d3-1168b526a258",
+      "code": "LPLT",
+      "name": "Lightning Power Ltd."
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_LPLT_S03_FrostBite_SCItem",
+    "itemName": "cool_lplt_s03_frostbite_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "4f61e805-f5f4-49b2-a834-cfda713f48db",
+    "name": "FrostBurn",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_lplt_s03_frostburn_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "60d0f346-0c22-4869-81d3-1168b526a258"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Lightning Power Ltd. has put its years of design expertise and manufacturing know-how to craft the FrostBurn, an effective cooler that can handle the large scale heat management needs of a wide variety of ships on the market.",
+    "manufacturer": {
+      "uuid": "60d0f346-0c22-4869-81d3-1168b526a258",
+      "code": "LPLT",
+      "name": "Lightning Power Ltd."
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_LPLT_S03_FrostBurn_SCItem",
+    "itemName": "cool_lplt_s03_frostburn_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "572580a2-c164-4f99-beaa-d71cd1bd99a7",
+    "name": "FullFrost",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_lplt_s02_fullfrost_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "60d0f346-0c22-4869-81d3-1168b526a258"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Proper thermal management and heat distribution is a concern for any pilot who cares about the longevity and performance of their ship. Now you can fly easy knowing you have the advanced FullFrost cooler by Lightning Power aboard.",
+    "manufacturer": {
+      "uuid": "60d0f346-0c22-4869-81d3-1168b526a258",
+      "code": "LPLT",
+      "name": "Lightning Power Ltd."
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_LPLT_S02_FullFrost_SCItem",
+    "itemName": "cool_lplt_s02_fullfrost_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "7751572b-05ba-4a0c-816e-fdbd6bc68e6b",
+    "name": "Galinstan",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s03_galinstan_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Galinstan is an older model cooler originally developed for the UEE Navy. Its specs won't knock your socks off but it remains a solid entry level, large cooler.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S03_Galinstan_SCItem",
+    "itemName": "cool_aegs_s03_galinstan_scitem",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "5e5e363e-2ae2-455f-8062-49189906fdc9",
+    "name": "Gelid",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s01_gelid_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Allowing for greater thermo-dispersal and improved performance output, the top-of-the-line Gelid cooler from Wen/Cassel is an all-inclusive heat management system ideal for a variety of ships.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S01_Gelid_SCItem",
+    "itemName": "cool_wcpr_s01_gelid_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5748cdbc-5a26-477a-a4ad-b20a593bde59",
+    "name": "Glacier",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s01_glacier_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Your weapons, your shields, your thrusters. All vital during combat, all generating heat. Enter the Glacier cooler from Aegis Dynamics. A best-in-class heat management system designed to keep you cool as the pressure mounts.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S01_Glacier_SCItem",
+    "itemName": "cool_aegs_s01_glacier_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8d2c7d2d-7359-474b-90cd-c0ba9c31ac7f",
+    "name": "Graupel",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s02_graupel_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Graupel not only provides the top of the line cooling technology that larger ships need to maintain optimal performance, it does it with Wen/Cassel's signature craftsmanship.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S02_Graupel_SCItem",
+    "itemName": "cool_wcpr_s02_graupel_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "b4be7e39-8cd9-4d38-af89-61ace9c67796",
+    "name": "HeatSafe",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_tydt_s01_heatsafe_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Pilots looking to keep their IR signature low rely on Tyler Design & Tech. As an entry level cooler, the HeatSafe not only limits emissions, it is built with Tyler's satisfaction guarantee.",
+    "manufacturer": {
+      "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427",
+      "code": "TYDT",
+      "name": "Tyler Design & Tech"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_TYDT_S01_HeatSafe_SCItem",
+    "itemName": "cool_tydt_s01_heatsafe_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "4df4557d-6c24-421a-9db6-36d731dcffe4",
+    "name": "HeatSink",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_tydt_s02_heatsink_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The HeatSink produces low signatures without sacrificing too much performance or durability, making it a reliable stealth component.",
+    "manufacturer": {
+      "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427",
+      "code": "TYDT",
+      "name": "Tyler Design & Tech"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_TYDT_S02_HeatSink_SCItem",
+    "itemName": "cool_tydt_s02_heatsink_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "866c76c0-8c22-44ad-b1dc-167ee5fbe347",
+    "name": "HydroJet",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s02_hydrojet_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "When your ship overheats, it makes just about any task not only more difficult, but potentially dangerous for you and your crew. With the entry-level HydroJet from Juno Starwerk installed, you can be confident that your heat levels are being controlled by a cooler designed by one of the most trustworthy names in the industry.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S02_Hydrojet_SCItem",
+    "itemName": "cool_just_s02_hydrojet_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "a5107834-61e1-481d-b836-7ed6c08b14d5",
+    "name": "Hydrocel",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s01_hydrocel_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Keep your ship working harder for longer with the durable Hydrocel, an entry-level industrial cooler from respected manufacturer Juno Starwerk.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S01_Hydrocel_SCItem",
+    "itemName": "cool_just_s01_hydrocel_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "3127738f-d2ba-44bb-913c-eb380182bef8",
+    "name": "Hydropulse",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s03_hydropulse_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "An entry level option to Juno Starwerk's brand of coolers, the Hydropulse sacrifices some durability and utilizes some design tricks to make this large industrial cooler an option for those unable to afford one of their top of the line models.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S03_Hydropulse_SCItem",
+    "itemName": "cool_just_s03_hydropulse_scitem",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "41ac4e69-f4f8-4efe-b499-0257bdf1aba3",
+    "name": "Ice-Flush",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s03_iceflush_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Juno Starwerk Ice-Flush cooler is built to withstand the heat demands and thermal strains that many industrial ships deal with as part of their average workday.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S03_IceFlush_SCItem",
+    "itemName": "cool_just_s03_iceflush_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "e6ad7280-57d0-4222-942e-6c2a23e78bf6",
+    "name": "IceBox",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_tydt_s02_icebox_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The IceBox is an upgrade to the company's standard medium cooler, as the team at Tyler Design & Tech made a number of subtle modifications and material upgrades that lowered the component's signatures without greatly affecting its durability.",
+    "manufacturer": {
+      "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427",
+      "code": "TYDT",
+      "name": "Tyler Design & Tech"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_TYDT_S02_IceBox_SCItem",
+    "itemName": "cool_tydt_s02_icebox_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "c5b36e51-f6ea-4823-be8b-f3dd12fbda3c",
+    "name": "IceDive",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_acom_s02_icedive_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The IceDive delivers peak performance over other medium coolers of its grade, though it does come at the cost of generating high IR and EM signatures.",
+    "manufacturer": {
+      "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7",
+      "code": "ACOM",
+      "name": "ACOM"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_ACOM_S02_IceDive_SCItem",
+    "itemName": "cool_acom_s02_icedive_scitem",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "f59a0b33-5bbe-439e-8bd5-111db00b5ff6",
+    "name": "IcePlunge",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_acom_s01_iceplunge_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "When you're pushing your ship to the limit during that frantic last lap, you'll be glad you have ACOM's IcePlunge to keep things cool.",
+    "manufacturer": {
+      "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7",
+      "code": "ACOM",
+      "name": "ACOM"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_ACOM_S01_IcePlunge_SCItem",
+    "itemName": "cool_acom_s01_iceplunge_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "c9eecfff-8ab2-4cd1-b7f8-1ea6aa86fd5a",
+    "name": "Kelvid",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s00_kelvid_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Kelvid is a high performance, rough and tumble cooler system designed to keep your vehicle humming for longer, rather than catching its breath.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S00_Kelvid_SCItem",
+    "itemName": "cool_wcpr_s00_kelvid_scitem",
+    "size": 0,
+    "grade": 2
+  },
+  {
+    "uuid": "3c5a56d9-ff6e-426c-a0dd-6fe0d64037f7",
+    "name": "Kragen",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s03_kragen_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "When you go big, get nothing but the best. The Kragen from Wen/Cassel Propulsion has consistently been rated among the best large, commercial coolers available on the market.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S03_Kragen_SCItem",
+    "itemName": "cool_wcpr_s03_kragen_scitem",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "16f48b55-cfe8-4545-bccb-d1e35c3a47a7",
+    "name": "Mauler Cooler",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_vncl_s04_mauler.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "This Vanduul cooler processes the excessive heat generated by the Mauler during intense combat.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_VNCL_S04_Mauler",
+    "itemName": "cool_vncl_s04_mauler",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "335e94ef-d8e9-4ac3-8966-655881c1ea14",
+    "name": "Mercury",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s03_mercury_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "In combat situations, even the smallest advantage can lead to big gains. With Aegis' Mercury cooling system onboard, you'll be able to push your ship hotter for longer when you need it most.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S03_Mercury_SCItem",
+    "itemName": "cool_aegs_s03_mercury_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "acb949b6-488a-4d10-b0f3-6597ef22925e",
+    "name": "NightFall",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_tydt_s02_nightfall_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Run silent and safe with the NightFall from Tyler Design & Tech. Few coolers can match the way this component manages your ship's heat while also keeping its signatures low.",
+    "manufacturer": {
+      "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427",
+      "code": "TYDT",
+      "name": "Tyler Design & Tech"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_TYDT_S02_NightFall_SCItem",
+    "itemName": "cool_tydt_s02_nightfall_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "5e8af166-4930-4fbc-be29-881fc605f067",
+    "name": "Permafrost",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s02_permafrost_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Designed by Aegis to military standards, the Permafrost cooler has proven itself time and again to be more than capable of handling heat processing even while under the strains of combat.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S02_Permafrost_SCItem",
+    "itemName": "cool_aegs_s02_permafrost_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "9afd1cd3-ce6b-4b0a-abdd-cd7d479ec360",
+    "name": "Polar",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s01_polar_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Built to the high demands of daily military service, Aegis' Polar cooler features a reinforced frame for increased durability. You can rest assured that when you drop into the fires of combat, the Polar will keep your ship cool.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S01_Polar_SCItem",
+    "itemName": "cool_aegs_s01_polar_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "34334a56-0045-40e5-b573-5891e8e2dbbf",
+    "name": "QuikCool",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_acom_s01_quickcool_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The QuikCool provides superior performance over other coolers in its class. This competition grade component from ACOM sacrifices stealth and some durability to be one of the most powerful entry-level coolers around.",
+    "manufacturer": {
+      "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7",
+      "code": "ACOM",
+      "name": "ACOM"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_ACOM_S01_QuickCool_SCItem",
+    "itemName": "cool_acom_s01_quickcool_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "8db577f4-7874-4c0d-950f-1722015b6f5f",
+    "name": "RapidCool",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_acom_s02_rapidcool_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "ACOM brings its performance first philosophy to this medium cooler. The RapidCool trades signature strength and durability for better performance.",
+    "manufacturer": {
+      "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7",
+      "code": "ACOM",
+      "name": "ACOM"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_ACOM_S02_RapidCool_SCItem",
+    "itemName": "cool_acom_s02_rapidcool_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "18600693-df8b-4898-a9a6-e91291e69dd4",
+    "name": "Serac",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_orig_s04_890j_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Only available for Origin Jumpworks' luxury liner, Wen/Cassel specially designed the Serac cooler to keep the 890 Jump operational through the diverse conditions typically encountered while cruising the stars.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_ORIG_S04_890J_SCItem",
+    "itemName": "cool_orig_s04_890j_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "d0b4ce5b-c8ba-4a9f-90b1-c9567a6c90e9",
+    "name": "Serac",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_rsi_s04_polaris_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Only available for Origin Jumpworks' luxury liner, Wen/Cassel specially designed the Serac cooler to keep the 890 Jump operational through the diverse conditions typically encountered while cruising the stars.",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_RSI_S04_Polaris_SCItem",
+    "itemName": "cool_rsi_s04_polaris_scitem",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "f50cc3fd-dd83-4aec-b74a-270428f22797",
+    "name": "SnowBlind",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_tydt_s01_snowblind_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "An IR signature that is running hot is a surefire way to alert the entire sector to your whereabouts and can often potentially prove to be dangerous. With the Tyler Design & Tech Snowblind cooling system onboard you can significantly reduce your heat emissions while keeping your ship running within optimal thermal conditions.",
+    "manufacturer": {
+      "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427",
+      "code": "TYDT",
+      "name": "Tyler Design & Tech"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_TYDT_S01_SnowBlind_SCItem",
+    "itemName": "cool_tydt_s01_snowblind_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f0429b13-6f0d-4ffb-9160-6ae0df03b5cb",
+    "name": "Snowfall",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s02_snowfall_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Few things can be as damaging to your ship over time as excess heat build up. The Juno Starwerk Snowfall cooler helps ensure that your ship stays the right temperature for longer, which means that you can keep flying for longer.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S02_Snowfall_SCItem",
+    "itemName": "cool_just_s02_snowfall_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "04285ce3-561f-4377-b0db-c641e3fad1de",
+    "name": "Snowpack",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s02_snowpack_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Medium-sized industrial coolers don't get any better than the Snowpack from Juno Starwerk. Outstanding performance and durability have made it a favorite of haulers for centuries.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S02_Snowpack_SCItem",
+    "itemName": "cool_just_s02_snowpack_scitem",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "576b939f-1596-42ee-95b4-d5c871542d8c",
+    "name": "Taiga",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s02_taiga_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Wen/Cassel has worked long and hard to develop quality coolers like the latest edition Taiga, which can process and manage excess heat while consistently maintaining the high standards that they have become known for.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S02_Taiga_SCItem",
+    "itemName": "cool_wcpr_s02_taiga_scitem",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "3a5723b0-17f6-4741-b421-43ed7cb7dd29",
+    "name": "Tempest",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s03_tempest_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "On the frontlines, you want to know that your ship is going to perform as expected when you need it most. The mil-spec Tempest cooler sees to it that you can operate within safe thermal ratings for longer thanks to advanced manufacturing by Aegis.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S03_Tempest_SCItem",
+    "itemName": "cool_aegs_s03_tempest_scitem",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "9bfb25e0-b507-4d6f-b8e5-d7d2d91f9670",
+    "name": "Tepilo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_wcpr_s00_tepilo_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Few can top the cooling power of Wen/Cassel's Tepilo. This top of the line cooler provides stellar durability and performance for ground vehicles.",
+    "manufacturer": {
+      "uuid": "d8ef0f35-e196-4d18-affa-750f6cdf8cb4",
+      "code": "WCPR",
+      "name": "Wen/Cassel Propulsion"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_WCPR_S00_Tepilo_SCItem",
+    "itemName": "cool_wcpr_s00_tepilo_scitem",
+    "size": 0,
+    "grade": 1
+  },
+  {
+    "uuid": "fd9f41c7-f60b-4ac8-95be-cb501fc5dd5d",
+    "name": "ThermalCore",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s03_thermalcore_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "When you're in the middle of an important job, you don't want to waste time wondering if your cooler is doing its part. Now you don't have to. With the dependable mid-level ThermalCore cooler from Juno Starwerk onboard, you can take all the guesswork out of heat management.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S03_ThermalCore_SCItem",
+    "itemName": "cool_just_s03_thermalcore_scitem",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "bba050c3-1348-45a8-91c6-73e4ecf5082f",
+    "name": "Thermax",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s01_thermax_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Juno Starwerk has done it again. With the Thermax line of coolers, Juno raised the bar on economical industrial coolers made to fit any budget. These small coolers offer above average performance and durability but without breaking the bank.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S01_Thermax_SCItem",
+    "itemName": "cool_just_s01_thermax_scitem",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "30ffee03-ee0a-47c5-9b4c-b24203c148d7",
+    "name": "Tundra",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_aegs_s01_tundra_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Constructed by Aegis with military performance in mind, the Tundra's reliable performance has made it a standard cooler of the UEE Navy.",
+    "manufacturer": {
+      "uuid": "cf4a74bf-eb2c-462a-9b78-f7f2724c31d2",
+      "code": "AEG",
+      "name": "Aegis Dynamics"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_AEGS_S01_Tundra_SCItem",
+    "itemName": "cool_aegs_s01_tundra_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "5ffb1abc-c4ed-4413-b882-ccd848ca09a2",
+    "name": "Ultra-Flow",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_just_s01_ultraflow_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Juno Starwerk has crafted the Ultra-Flow to not only withstand the demanding cooling needs of your ship's systems as it works, but to do it longer and better than other coolers in its class.",
+    "manufacturer": {
+      "uuid": "d7cc897f-b760-4a73-93c0-27e23c52db0a",
+      "code": "JUST",
+      "name": "Juno Starwerk"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JUST_S01_UltraFlow_SCItem",
+    "itemName": "cool_just_s01_ultraflow_scitem",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5f474dec-75e8-4626-9c0a-f5a48f841f33",
+    "name": "VaporBlock",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_tydt_s01_vaporblock_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Few coolers can match the stealth performance of the VaporBlock. The team at Tyler Design & Tech have crafted a cooler that keeps your ship's signature low while delivering acceptable durability and performance.",
+    "manufacturer": {
+      "uuid": "a2a97679-2a6e-4e89-80d8-439c88a01427",
+      "code": "TYDT",
+      "name": "Tyler Design & Tech"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_TYDT_S01_VaporBlock_SCItem",
+    "itemName": "cool_tydt_s01_vaporblock_scitem",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "29026bad-ef1d-4a72-8059-f1fe2c397603",
+    "name": "WhiteOut",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_lplt_s02_whiteout_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "60d0f346-0c22-4869-81d3-1168b526a258"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Your ship faces a lot of extreme conditions while flying. From the coldness of space to the burning heat of a desert planet, the last thing you want to worry about is if your cooler can keep up. The entry-level WhiteOut from Lightning Power provides thermal management that can help make sure you get where you're going.",
+    "manufacturer": {
+      "uuid": "60d0f346-0c22-4869-81d3-1168b526a258",
+      "code": "LPLT",
+      "name": "Lightning Power Ltd."
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_LPLT_S02_WhiteOut_SCItem",
+    "itemName": "cool_lplt_s02_whiteout_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "ec636cbd-21c6-4b9c-a095-c8ef04f1a9fa",
+    "name": "Winter-Star",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s01_winterstar_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Join the J-Span family by snagging the Winter-Star cooler for your ship. This entry-level model lacks flash but its strong performance record and price point make it a popular choice for pilots across the UEE.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S01_WinterStar_SCItem",
+    "itemName": "cool_jspn_s01_winterstar_scitem",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "5800c752-938f-4b6a-b39b-7f770c6fa060",
+    "name": "Winter-Star EX",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s02_winterstarex_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The Winter-Star EX is a baseline cooler you can trust. Built by the experts at J-Span, it's ready to handle whatever conditions you encounter.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.252,
+        "SCUConverted": 252000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S02_WinterStarEX_SCItem",
+    "itemName": "cool_jspn_s02_winterstarex_scitem",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "26f6ac67-8c44-4160-8be2-d64d07d3ec3a",
+    "name": "Winter-Star SL",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s00_winterstarsl_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "The latest in J-Span's Winter-Star line of coolers, the SL's new Kivo system offers a unique dispersal method, allowing your vehicle to manage heat better than ever before.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S00_WinterStarSL_SCItem",
+    "itemName": "cool_jspn_s00_winterstarsl_scitem",
+    "size": 0,
+    "grade": 4
+  },
+  {
+    "uuid": "71df1f43-b44d-47e7-9d29-2a4e090aee07",
+    "name": "Winter-Star XL",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_jspn_s03_winterstarxl_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "For two centuries, J-Span has dedicated itself to manufacturing coolers. The Winter-Star XL is their entry level large cooler. What it lacks in features, it more than makes up for in solid craftsmanship.",
+    "manufacturer": {
+      "uuid": "6cf93625-789a-4e8f-a857-325d64a58c93",
+      "code": "JSPN",
+      "name": "J-Span"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_JSPN_S03_WinterStarXL_SCItem",
+    "itemName": "cool_jspn_s03_winterstarxl_scitem",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "d1790ef8-ec9e-4193-887c-e92d0889e326",
+    "name": "ZeroRush",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "cool_acom_s01_zerorush_scitem.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7"
+      }
+    ],
+    "type": "Cooler",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Cooler",
+    "description": "Few things can push your ship to its limits like racing. Going faster and harder generates a lot of excess heat that can take a toll on your system if not properly managed. The ZeroRush cooler from ACOM has what it takes to get you across the finish line.",
+    "manufacturer": {
+      "uuid": "5d616e6f-3257-4d19-90c3-11ab974f12e7",
+      "code": "ACOM",
+      "name": "ACOM"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "COOL_ACOM_S01_ZeroRush_SCItem",
+    "itemName": "cool_acom_s01_zerorush_scitem",
+    "size": 1,
+    "grade": 2
+  }
+]

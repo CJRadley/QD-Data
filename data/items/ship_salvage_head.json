@@ -1,0 +1,406 @@
+[
+  {
+    "uuid": "f8aabcb1-83b9-4b08-8846-acc77082cd4d",
+    "name": "Baler Salvage Head",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "salvage_head_standard.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageHead",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Head",
+    "description": "Greycat Industrial has spent centuries refining the Baler salvage head into its current form that's both durable and precise even under the harshest of conditions. Designed to swap between three modules, the Baler will be ready to rip apart whatever hull you find. Experience why it's the standard salvage head for countless personal and large-scale industrial operations across the universe.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "salvageMount"
+    ],
+    "ports": [
+      {
+        "name": "hardpoint_salvage_subItem01",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "hardpoint_salvage_subItem02",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Salvage_Head_standard",
+    "itemName": "salvage_head_standard",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "f11efdf3-d564-4122-be35-6d00be27ac9a",
+    "name": "Salvation Salvage Head",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "salvage_head_salvation.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageHead",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Head",
+    "description": "Roberts Space Industries designed this bespoke salvage head for the Salvation allowing the ship to reclaim a wide variety of materials with little fuss ensuring that the operator can stay focused on what matters most.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "salvageMount"
+    ],
+    "ports": [
+      {
+        "name": "hardpoint_salvage_subItem01",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Salvage_Head_Salvation",
+    "itemName": "salvage_head_salvation",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "3fb9a8c1-adee-4ace-a90c-17d4340c2b67",
+    "name": "SureGrip HV-S3 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "wep_tractorbeam_s3_utility_1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageHead",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Head",
+    "description": "This heavy-duty variant of Greycat's SureGrip tractor beam sacrifices range in exchange for additional power to handle larger and heavier objects making it an essential tool in a variety of industrial applications.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "WEP_TractorBeam_S3_Utility_1",
+    "itemName": "wep_tractorbeam_s3_utility_1",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "254af384-de0f-4882-9e2f-23f55f66f63a",
+    "name": "SureGrip PR-S3 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "wep_tractorbeam_s3_utility_2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageHead",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Head",
+    "description": "This precision variant of Greycat's SureGrip tractor beam sacrifices some of the power and range of the base model in exchange for a wider angle of manipulation and greater tether grip, allowing for careful handling of more delicate goods.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "WEP_TractorBeam_S3_Utility_2",
+    "itemName": "wep_tractorbeam_s3_utility_2",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "ae2b705a-10ff-4551-aa98-c9803194e17a",
+    "name": "SureGrip S3 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "grin_tractorbeam_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageHead",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Head",
+    "description": "Backed by their certified Soft-Touch\u00ae guarantee, Greycat's SureGrip tractor beam is a mainstay of its product catalogue thanks to its dependable range and control.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "GRIN_TractorBeam_S3",
+    "itemName": "grin_tractorbeam_s3",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "1d92edcc-21c8-4a41-aa1d-9b46daa1ee94",
+    "name": "ViseLock S3 Tractor Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "wep_tractorbeam_s3_military_1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "SalvageHead",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Salvage.Head",
+    "description": "The ViseLock tractor beam is an evolution of Greycat's industry-standard tech, with added improvements specifically intended to help security forces restrain their targets. In its design, Greycat sacrificed some hold strength at greater distances to achieve a more powerful tether that is harder to escape.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "WEP_TractorBeam_S3_Military_1",
+    "itemName": "wep_tractorbeam_s3_military_1",
+    "size": 3,
+    "grade": 1
+  }
+]

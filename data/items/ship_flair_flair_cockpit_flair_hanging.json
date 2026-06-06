@@ -1,0 +1,58 @@
+[
+  {
+    "uuid": "727ba1fb-f426-49af-a5fe-841789d95e95",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "flair_hanging_dice_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a"
+      }
+    ],
+    "type": "Flair_Cockpit",
+    "subType": "Flair_Hanging",
+    "classification": "Ship.Flair.Flair_Cockpit.Flair_Hanging",
+    "manufacturer": {
+      "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a",
+      "code": "SASU",
+      "name": "Sakura Sun"
+    },
+    "tags": [
+      "GenericModel"
+    ],
+    "ports": [
+      {
+        "name": "slot01",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "slot02",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "Flair_Hanging_Dice_01",
+    "itemName": "flair_hanging_dice_01",
+    "size": 1,
+    "grade": 1
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "uuid": "fd3625ad-6dce-4a48-ac86-3c7f8f09e11f",
+    "name": "SafeTow S3 Towing Beam",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "argo_towingbeam_s3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "TowingBeam",
+    "subType": "UNDEFINED",
+    "classification": "Ship.Beam.Towing",
+    "description": "The safe and secure choice of recovery teams across the empire, the SafeTow towing beam from Greycat Industrial boasts enough strength, power, and control to transport both heavy cargo and vehicles across the 'verse.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "flightReady",
+      "weaponMountUsable"
+    ],
+    "ports": [
+      {
+        "name": "BAR1",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "MEC",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "POW",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      },
+      {
+        "name": "VEN",
+        "displayName": "@Placeholder",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ARGO_TowingBeam_S3",
+    "itemName": "argo_towingbeam_s3",
+    "size": 3,
+    "grade": 1
+  }
+]

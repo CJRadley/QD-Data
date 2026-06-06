@@ -1,0 +1,197 @@
+[
+  {
+    "uuid": "99379aa0-7240-4014-813a-0ab460f885f5",
+    "name": "Cambio-Lite SRT Attachment",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_salvage_repair.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Utility",
+    "classification": "FPS.WeaponAttachment.Utility",
+    "description": "Greycat delivers once again, bringing their popular salvage and repair tool (SRT) as an attachment for the Multi-Tool. Though not as powerful as the Cambio, the Cambio-Lite also collects and converts alloys and polymers found in scrap into recycled material composite that can either be sold or used to make quick repairs. Whether stripping salvage for creds or patching a hull to make a ship space-safe, the Cambio-Lite is ready to get to work.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_multitool_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 340,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_salvage_repair",
+    "itemName": "grin_multitool_01_salvage_repair",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5c19c75e-fe9c-438b-862a-3639cf187763",
+    "name": "LifeGuard Medical Attachment",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_healing.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Utility",
+    "classification": "FPS.WeaponAttachment.Utility",
+    "description": "Crafted as a joint effort between Greycat Industrial and leading medical device manufacturer CureLife, the LifeGuard attachment is a compact and light-weight emergency medical treatment option powered by the Pyro RYT Multi-Tool. It is perfect for handling jobsite emergencies and temporarily alleviating symptoms until professional medical care can be sought.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_multitool_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 340,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_healing",
+    "itemName": "grin_multitool_01_healing",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "da55ce5e-25dd-4160-9f04-fee8796c0b43",
+    "name": "OreBit Mining Attachment",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_mining.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Utility",
+    "classification": "FPS.WeaponAttachment.Utility",
+    "description": "The OreBit attachment turns Greycat's Pyro RYT Multi-Tool into a handheld mining machine. It can scan rocks to find worthwhile deposits and then liberate the lode with its powerful mining laser. Next time you're planetside, be sure you bring this attachment or risk leaving easy credits behind.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_multitool_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 340,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_mining",
+    "itemName": "grin_multitool_01_mining",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "81d120b2-d7a4-413a-8f9e-a1ebbb8ae1e2",
+    "name": "OxyTorch Cutter Attachment",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_cutter.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Utility",
+    "classification": "FPS.WeaponAttachment.Utility",
+    "description": "Transform Greycat's Pyro RYT Multi-Tool into a precision cutter with the OxyTorch attachment. Built to quickly and easily slice through appropriate materials, the OxyTorch harnesses the power of the multi-tool to deliver accurate cuts with clean edges, making it a convenient attachment ideal for both professionals and hobbyists.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_multitool_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 340,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_cutter",
+    "itemName": "grin_multitool_01_cutter",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "03b3db91-0063-4da2-99f7-16b20ede4209",
+    "name": "TruHold Tractor Beam Attachment",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "grin_multitool_01_tractorbeam.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "Utility",
+    "classification": "FPS.WeaponAttachment.Utility",
+    "description": "Whether your feet are on the floor or floating in zero-G, the TruHold attachment for the Pyro RYT Multi-Tool makes lifting and positioning items easier than ever. With its impressive and efficient pull/draw ratio and easy-to-read range finder, the TruHold can be used solo or paired with other beams to tackle heavier targets. Plus, the TruHold has the added benefit of functioning as a personal zero-G traversal device when coupled to an object with a high enough mass.",
+    "manufacturer": {
+      "uuid": "819545f4-18af-49a6-814e-ca4fd08f56e5",
+      "code": "GRIN",
+      "name": "Greycat Industrial"
+    },
+    "tags": [
+      "grin_multitool_01"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0003,
+        "SCUConverted": 340,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "grin_multitool_01_tractorbeam",
+    "itemName": "grin_multitool_01_tractorbeam",
+    "size": 1,
+    "grade": 1
+  }
+]

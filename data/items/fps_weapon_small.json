@@ -1,0 +1,5469 @@
+[
+  {
+    "uuid": "5d94d393-8bb2-49dc-aeae-dbd4fb450842",
+    "name": "Arclight \"Boneyard\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_white02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_white02",
+    "itemName": "klwe_pistol_energy_01_white02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "258dda8b-e0f4-4313-8ab1-a25eeea974cf",
+    "name": "Arclight \"Desert Shadow\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_tan01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_tan01",
+    "itemName": "klwe_pistol_energy_01_tan01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1955753f-3472-4f04-ab9e-044af04a22f4",
+    "name": "Arclight \"Executive Edition\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_gold01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_gold01",
+    "itemName": "klwe_pistol_energy_01_gold01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ff264701-b252-403c-b265-9f9362efe380",
+    "name": "Arclight \"Glimmer\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_chromic01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job. This exclusive Glimmer edition features a distinct iridescent coating that makes the weapon shimmer with different colors based on lighting conditions and the angle from which it's viewed.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_chromic01",
+    "itemName": "klwe_pistol_energy_01_chromic01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bb87b6e9-427b-4698-9a7e-fdb84c30a3fe",
+    "name": "Arclight \"Herrero\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_engraved01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job. The Herrero edition distinguishes itself by including geometric etchings on the frame and grip, plus a textured trigger guard.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_engraved01",
+    "itemName": "klwe_pistol_energy_01_engraved01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "716624c5-8d5d-4357-8900-65d44197347b",
+    "name": "Arclight \"Midnight\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_black01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_black01",
+    "itemName": "klwe_pistol_energy_01_black01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "cdf93f20-7fec-4a8f-a284-09a18a1b8969",
+    "name": "Arclight \"Nightstalker\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_black02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_black02",
+    "itemName": "klwe_pistol_energy_01_black02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d1d33afb-779f-4d4d-977a-5ce26f384cf0",
+    "name": "Arclight \"Stormfall\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_white01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_white01",
+    "itemName": "klwe_pistol_energy_01_white01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "20d6478d-2cf5-4fe7-8f24-4d29e2ae1b88",
+    "name": "Arclight \"Warhawk\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01_green01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01_green01",
+    "itemName": "klwe_pistol_energy_01_green01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0ff9144c-970d-4861-ae27-b27ee3c969a9",
+    "name": "Arclight Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_pistol_energy_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "A handheld laser made famous as Kyle Fenris' sidearm on the hit vid show The Frontier, the Klaus & Werner Model II Arclight has become extremely popular on the civilian market. Despite its media appeal, the Model II offers a higher rate of fire than any of its ballistic counterparts. While that may diminish the weapon's stopping power, its power cell offers more than enough shots to finish the job.",
+    "manufacturer": {
+      "uuid": "1aa076d5-ac29-4c61-a905-d3ea39cf167a",
+      "code": "KLA",
+      "name": "Klaus & Werner"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_pistol_energy_01",
+    "itemName": "klwe_pistol_energy_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1c3b19d9-6e60-4ec6-8fe2-968079e6edbc",
+    "name": "Coda \"Ascension\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_pistol_ballistic_01_iae2023.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Often called the Kastak Arms \"hand cannon,\" the Coda can end an engagement with a single .50 caliber round, although the substantial power can make the Coda's recoil hard to handle. Considering its limited magazine size and substantial kick, sustained fire is discouraged in favor of more accurate single shots. Designed in honor of IAE 2953, the Ascension edition has steel and copper accents inspired by Gatac Manufacture's Syulen.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "pistol",
+      "ksar_pistol_ballistic_01_iae2023"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_pistol_ballistic_01_iae2023",
+    "itemName": "ksar_pistol_ballistic_01_iae2023",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "32f77bdf-86e9-4eff-97cd-53f1c7c67da2",
+    "name": "Coda \"Big Boss\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_pistol_ballistic_01_yellow_black01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Often called the Kastak Arms \"hand cannon,\" the Coda can end an engagement with a single .50 caliber round, although the substantial power can make the Coda's recoil hard to handle. Considering its limited magazine size and substantial kick, sustained fire is discouraged in favor of more accurate single shots. A sleek black and shocking green color palette give the \"Big Boss\" edition its signature look.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_pistol_ballistic_01_yellow_black01",
+    "itemName": "ksar_pistol_ballistic_01_yellow_black01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "62995c11-4743-40fd-976a-fd3acaf330db",
+    "name": "Coda \"Nighthawk\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_pistol_ballistic_01_headhunters01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Often called the Kastak Arms \"hand cannon,\" the Coda can end an engagement with a single .50 caliber round, although the substantial power can make the Coda's recoil hard to handle. Considering its limited magazine size and substantial kick, sustained fire is discouraged in favor of more accurate single shots. The always bold Isidro \"Nighthawk\" Renard imbued that energy into this purple and black tint design for the Legendary Bounty Hunter line.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_pistol_ballistic_01_headhunters01",
+    "itemName": "ksar_pistol_ballistic_01_headhunters01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0338e1a7-10a6-4397-99a8-d9f214380612",
+    "name": "Coda \"Ultraviolet\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_pistol_ballistic_01_purple_pink01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Often called the Kastak Arms \"hand cannon,\" the Coda can end an engagement with a single .50 caliber round, although the substantial power can make the Coda's recoil hard to handle. Considering its limited magazine size and substantial kick, sustained fire is discouraged in favor of more accurate single shots. The Ultraviolet edition features eye-catching violet and orchid coloring.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_pistol_ballistic_01_purple_pink01",
+    "itemName": "ksar_pistol_ballistic_01_purple_pink01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b97279f7-b795-4f17-9458-022068edd98f",
+    "name": "Coda Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_pistol_ballistic_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Often called the Kastak Arms \"hand cannon,\" the Coda can end an engagement with a single .50 caliber round, although the substantial power can make the Coda's recoil hard to handle. Considering its limited magazine size and substantial kick, sustained fire is discouraged in favor of more accurate single shots.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_pistol_ballistic_01",
+    "itemName": "ksar_pistol_ballistic_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "052b79e7-6c1d-4aee-96f6-e6d92559892f",
+    "name": "Coda Pistol (Modified)",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_pistol_ballistic_01_spc.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Often called the Kastak Arms \"hand cannon,\" the Coda can end an engagement with a single .50 caliber round, although the substantial power can make the Coda's recoil hard to handle. Considering its limited magazine size and substantial kick, sustained fire is discouraged in favor of more accurate single shots.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_pistol_ballistic_01_spc",
+    "itemName": "ksar_pistol_ballistic_01_spc",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c4289e35-b35d-4357-9cc9-c290e566b388",
+    "name": "LH86 \"Boneyard\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_white02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_white02",
+    "itemName": "gmni_pistol_ballistic_01_white02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "15beb454-90fb-4492-a06f-44a8eda06949",
+    "name": "LH86 \"Desert Shadow\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_tan01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_tan01",
+    "itemName": "gmni_pistol_ballistic_01_tan01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c4242150-6580-4305-9e4f-8fc5379bcb42",
+    "name": "LH86 \"Executive Edition\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_gold01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_gold01",
+    "itemName": "gmni_pistol_ballistic_01_gold01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4ead50b4-ffef-46b1-8f2d-e4c5e489786b",
+    "name": "LH86 \"Luckbringer\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_green_grey01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine. This special green and grey Luckbringer edition released for Stella Fortuna 2954 is a great way to get luck on your side.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_green_grey01",
+    "itemName": "gmni_pistol_ballistic_01_green_grey01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0ca6f4ee-4f0a-4a28-9546-43b94990d188",
+    "name": "LH86 \"Nightstalker\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_black02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_black02",
+    "itemName": "gmni_pistol_ballistic_01_black02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "837d0d8b-9bc4-4abc-8f98-12dcb4d6f91f",
+    "name": "LH86 \"Pathfinder\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_imp01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_imp01",
+    "itemName": "gmni_pistol_ballistic_01_imp01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "27b1ae96-778f-443e-b74f-204888ae35c6",
+    "name": "LH86 \"Permafrost\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_blue_white01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine. This special Permafrost edition features blue and grey coloring reminiscent of a glacier under a blinding winter sky.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_blue_white01",
+    "itemName": "gmni_pistol_ballistic_01_blue_white01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "94af6f9e-7642-41f4-96ad-cf29b34f4794",
+    "name": "LH86 \"Righteous\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_red_black01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine. The \"Righteous\" edition features a bold red paint perfect for showing your dedication to the fight.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_red_black01",
+    "itemName": "gmni_pistol_ballistic_01_red_black01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "bff327cb-0cec-4fa9-bba2-88f237cf506e",
+    "name": "LH86 \"Scorched\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_firerats01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine. The Scorched edition features a unique flame patina.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_firerats01",
+    "itemName": "gmni_pistol_ballistic_01_firerats01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b45e8eb9-270a-4266-9f8b-464c9350b235",
+    "name": "LH86 \"Stormfall\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_white01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_white01",
+    "itemName": "gmni_pistol_ballistic_01_white01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c5b90a4e-d944-408d-afaa-48ec0cf571fb",
+    "name": "LH86 \"Takahashi Racing\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_pink_cian01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine. Inspired by Team Takahashi racers and their Star Kitten mascot, this special edition pistol is primarily pink with teal highlights.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_pink_cian01",
+    "itemName": "gmni_pistol_ballistic_01_pink_cian01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e0a377a8-c275-4c88-9885-3746f50caf9e",
+    "name": "LH86 \"Warhawk\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_green01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_green01",
+    "itemName": "gmni_pistol_ballistic_01_green01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b15f7736-0010-4c85-b684-85118761d124",
+    "name": "LH86 Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01",
+    "itemName": "gmni_pistol_ballistic_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4d8d3254-5f17-46e5-a862-5669c442c6a3",
+    "name": "LH86\u00a0\"Voyager\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "gmni_pistol_ballistic_01_cen01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The LH86 from Gemini is a compact kinetic handgun designed for personal defense and close-quarter combat. A keen eye on ergonomics and balance coupled with hardy construction makes this pistol a natural fit for any shooter in any number of hostile conditions. The LH86 also comes with Tritium low-light sight and a twenty-five round magazine.",
+    "manufacturer": {
+      "uuid": "b33050cd-6ca9-4c57-baf8-f4114eb85237",
+      "code": "GEM",
+      "name": "Gemini"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "gmni_pistol_ballistic_01_cen01",
+    "itemName": "gmni_pistol_ballistic_01_cen01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "57550dfd-73c5-46ad-a509-f43957a8c1a9",
+    "name": "ParaMed \"AA Defense\" Medical Device",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_01_msn_rwd03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The ParaMed from CureLife is a professional-grade emergency medical device designed to stabilize patients suffering from possible life-threatening injuries. Offering extremely accurate diagnostics and dosing, the ParaMed can treat more patients and offer longer relief with less risk of overdose.\n\nThe AA Defense edition features a gray, urban camo pattern and was intended for those who assisted Alliance Aid's Defense Division during Levski's time of need.",
+    "manufacturer": {
+      "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf",
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_01_msn_rwd03",
+    "itemName": "crlf_medgun_01_msn_rwd03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "68a8b5ff-8285-4a68-89ba-ab7132f36b16",
+    "name": "ParaMed \"AA Support\" Medical Device",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_01_msn_rwd02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The ParaMed from CureLife is a professional-grade emergency medical device designed to stabilize patients suffering from possible life-threatening injuries. Offering extremely accurate diagnostics and dosing, the ParaMed can treat more patients and offer longer relief with less risk of overdose.\n\nThe AA Support edition features a sharp red coloring and was intended for those who assisted Alliance Aid during Levski's time of need. Additionally, this special edition has an increased healing rate to allow injured individuals to return to their vital work even faster.",
+    "manufacturer": {
+      "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf",
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_01_msn_rwd02",
+    "itemName": "crlf_medgun_01_msn_rwd02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "cbfe9a39-9aa3-41c7-8d02-466d333df53c",
+    "name": "ParaMed \"AA Transport\" Medical Device",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_01_msn_rwd01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The ParaMed from CureLife is a professional-grade emergency medical device designed to stabilize patients suffering from possible life-threatening injuries. Offering extremely accurate diagnostics and dosing, the ParaMed can treat more patients and offer longer relief with less risk of overdose.\n\nThe AA Transport edition features a metallic green coloring and was intended for those who assisted Alliance Aid's Transport Division during Levski's time of need.",
+    "manufacturer": {
+      "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf",
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_01_msn_rwd01",
+    "itemName": "crlf_medgun_01_msn_rwd01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1ebc94de-c03d-4eb7-bbd1-980348ee2d6d",
+    "name": "ParaMed \"Amalgam\" Medical Device",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_01_grey01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The ParaMed from CureLife is a professional-grade emergency medical device designed to stabilize patients suffering from possible life-threatening injuries. Offering extremely accurate diagnostics and dosing, the ParaMed can treat more patients and offer longer relief with less risk of overdose. The \"Amalgam\" edition features a sleek grey color.",
+    "manufacturer": {
+      "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf",
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_01_grey01",
+    "itemName": "crlf_medgun_01_grey01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "980fb84e-e76e-4f67-8b40-0e29e89fe7af",
+    "name": "ParaMed \"Cyanosis\" Medical Device",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_01_store01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The ParaMed from CureLife is a professional-grade emergency medical device designed to stabilize patients suffering from possible life-threatening injuries. Offering extremely accurate diagnostics and dosing, the ParaMed can treat more patients and offer longer relief with less risk of overdose. The \"Cyanosis\" edition features a bold blue color.",
+    "manufacturer": {
+      "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf",
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_01_store01",
+    "itemName": "crlf_medgun_01_store01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "92ffd3c2-8b71-40fa-be32-997bb41afccd",
+    "name": "ParaMed \"Oxide\" Medical Device",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_01_red01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The ParaMed from CureLife is a professional-grade emergency medical device designed to stabilize patients suffering from possible life-threatening injuries. Offering extremely accurate diagnostics and dosing, the ParaMed can treat more patients and offer longer relief with less risk of overdose. The \"Oxide\" edition features a deep red color.",
+    "manufacturer": {
+      "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf",
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_01_red01",
+    "itemName": "crlf_medgun_01_red01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b12c9d52-1304-4dc2-af97-4c2e39c3df4b",
+    "name": "ParaMed \"Venule\" Medical Device",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_01_purple01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The ParaMed from CureLife is a professional-grade emergency medical device designed to stabilize patients suffering from possible life-threatening injuries. Offering extremely accurate diagnostics and dosing, the ParaMed can treat more patients and offer longer relief with less risk of overdose. The \"Venule\" edition features a rich purple color.",
+    "manufacturer": {
+      "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf",
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_01_purple01",
+    "itemName": "crlf_medgun_01_purple01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "7bc1586a-5281-4058-aa69-93b6d2be1ced",
+    "name": "ParaMed \"Xanthic\" Medical Device",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_01_yellow01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The ParaMed from CureLife is a professional-grade emergency medical device designed to stabilize patients suffering from possible life-threatening injuries. Offering extremely accurate diagnostics and dosing, the ParaMed can treat more patients and offer longer relief with less risk of overdose. The \"Xanthic\" edition features a bright yellow color.",
+    "manufacturer": {
+      "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf",
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_01_yellow01",
+    "itemName": "crlf_medgun_01_yellow01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3ad9e5f0-8c8f-42b4-adc9-fed1435c8d26",
+    "name": "ParaMed Medical Device",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "crlf_medgun_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The ParaMed from CureLife is a professional-grade emergency medical device designed to stabilize patients suffering from possible life-threatening injuries. Offering extremely accurate diagnostics and dosing, the ParaMed can treat more patients and offer longer relief with less risk of overdose.",
+    "manufacturer": {
+      "uuid": "f4a1ad63-43fb-483c-a90f-33dd50586e3a",
+      "code": "CUR",
+      "name": "Curelife"
+    },
+    "tags": [
+      "crlf",
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "crlf_medgun_01",
+    "itemName": "crlf_medgun_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0fb5aa5a-21e0-44fb-a41b-d01287b41dc5",
+    "name": "Pulse \"ArcCorp\" Laser Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_red01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating. This special edition features ArcCorp branding.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_red01",
+    "itemName": "volt_pistol_energy_01_red01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "280070a1-de10-4ea8-9e27-bf4229ad67fd",
+    "name": "Pulse \"Blacklist\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_tint01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating.\n\nThe Blacklist edition features a black finish.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_tint01",
+    "itemName": "volt_pistol_energy_01_tint01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f7dde345-0bf3-4313-8105-d2d164f1eacf",
+    "name": "Pulse \"Crusader\" Laser Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_blue01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating. This special edition features Crusader branding.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_blue01",
+    "itemName": "volt_pistol_energy_01_blue01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "0fc8d058-2c9f-41c8-b0f3-5dc62718dea3",
+    "name": "Pulse \"Greycat\" Laser Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_grey01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating. This special edition features Greycat branding.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_grey01",
+    "itemName": "volt_pistol_energy_01_grey01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8872fed7-09bc-4334-9f7f-7958d6f512a1",
+    "name": "Pulse \"Hurston\" Laser Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_black01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating. This special edition features Hurston branding.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_black01",
+    "itemName": "volt_pistol_energy_01_black01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "779a3412-7278-4ba7-9074-94cb7f541edc",
+    "name": "Pulse \"Piconalia\" Laser Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_lumi01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating.\n\nLight up the night this Luminalia with this green Piconalia edition.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_lumi01",
+    "itemName": "volt_pistol_energy_01_lumi01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "02e060ad-4f3e-49a0-89af-8ec7de30a59a",
+    "name": "Pulse \"Pyrotechnic\" Laser Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_yellow01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating. This special edition features Pyrotechnic Amalgamated branding.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_yellow01",
+    "itemName": "volt_pistol_energy_01_yellow01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "29c0224c-6c6a-4689-9552-ac148119f911",
+    "name": "Pulse \"Rouge\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_tint02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating.\n\nThe Rouge edition features a bright red finish.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_tint02",
+    "itemName": "volt_pistol_energy_01_tint02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "101a4ebc-8611-4895-9731-0bb492d15a12",
+    "name": "Pulse \"Shubin\" Laser Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_red_orange01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating. This special edition features Shubin branding.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_red_orange01",
+    "itemName": "volt_pistol_energy_01_red_orange01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "185b2797-25e9-48be-9d43-0182162461b3",
+    "name": "Pulse \"microTech\" Laser Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01_white01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating. This special edition features microTech branding.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01_white01",
+    "itemName": "volt_pistol_energy_01_white01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "02e848a0-d729-4826-a780-8506a2ae4a89",
+    "name": "Pulse Laser Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_pistol_energy_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "The Pulse Laser Pistol is a fully automatic pistol intended for close quarter combat. VOLT designed the weapon with a unique capacitor that condenses the pistol's laser energy, increasing its rate of fire at the cost of greater inaccuracy and a higher risk of overheating.",
+    "manufacturer": {
+      "uuid": "e2787f3b-b892-4276-bb2e-eb2b4dc9666b",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_pistol_energy_01",
+    "itemName": "volt_pistol_energy_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "971a5272-a0f1-46a1-aee1-44955fe528e4",
+    "name": "S-38 \"One Empire\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_pistol_ballistic_01_300.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Thanks to a streamlined design and a lightweight polymer frame that helps to minimize recoil, it's easy to see why the versatile and dependable S-38 from Behring has become a trusted sidearm across the Empire. This special edition features an imperial blue slide to commemorate the ongoing efforts of 'One Empire,' a community-based government initiative.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_pistol_ballistic_01_300",
+    "itemName": "behr_pistol_ballistic_01_300",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5c3e378d-69b1-47dd-86ef-4a154a9c84c2",
+    "name": "S-38 \"Scorched\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_pistol_ballistic_01_firerats01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Thanks to a streamlined design and a lightweight polymer frame that helps to minimize recoil, it's easy to see why the versatile and dependable S-38 from Behring has become a trusted sidearm across the Empire for both citizens and law enforcement officers. The Scorched edition features a unique flame patina.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_pistol_ballistic_01_firerats01",
+    "itemName": "behr_pistol_ballistic_01_firerats01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1f3400e1-0aa3-48bf-8595-38f4f4218df9",
+    "name": "S-38 Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "behr_pistol_ballistic_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Thanks to a streamlined design and a lightweight polymer frame that helps to minimize recoil, it's easy to see why the versatile and dependable S-38 from Behring has become a trusted sidearm across the Empire for both citizens and law enforcement officers.",
+    "manufacturer": {
+      "uuid": "65a5d887-3b21-4046-a718-6912c0c7c3be",
+      "code": "BEH",
+      "name": "Behring"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "behr_pistol_ballistic_01",
+    "itemName": "behr_pistol_ballistic_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "31c196fd-420b-4417-8aed-46fa9a118d60",
+    "name": "Salvo Esteban Frag Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "hdgw_pistol_ballistic_01_engraved02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "9d3ee727-bb52-4ed2-bacf-47d93d8bb0d5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "While the Salvo can be used as a normal pistol, Hedeby didn't stop there. With a longer trigger pull, a freezing primer is injected into the chamber and when released, the heavy firing pin hits with enough force to pulverize the supercooled casing. Accidentally developed as an attempt to mitigate overheating, this charged fire option discharges a deadly spray of high-velocity fragments followed by an ear-shattering boom. This special edition pistol features beautifully detailed scrollwork personally design by Hedeby master gunsmith Rey Esteban.",
+    "manufacturer": {
+      "uuid": "9d3ee727-bb52-4ed2-bacf-47d93d8bb0d5",
+      "code": "HDGW",
+      "name": "Hedeby Gunworks"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "hdgw_pistol_ballistic_01_engraved02",
+    "itemName": "hdgw_pistol_ballistic_01_engraved02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3b6d199f-9eaa-4bcd-b607-398f7f50482c",
+    "name": "Salvo Frag Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "hdgw_pistol_ballistic_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "9d3ee727-bb52-4ed2-bacf-47d93d8bb0d5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "While the Salvo can be used as a normal pistol, Hedeby didn't stop there. With a longer trigger pull, a freezing primer is injected into the chamber and when released, the heavy firing pin hits with enough force to pulverize the supercooled casing. Accidentally developed as an attempt to mitigate overheating, this charged fire option discharges a deadly spray of high-velocity fragments followed by an ear-shattering boom.",
+    "manufacturer": {
+      "uuid": "9d3ee727-bb52-4ed2-bacf-47d93d8bb0d5",
+      "code": "HDGW",
+      "name": "Hedeby Gunworks"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "hdgw_pistol_ballistic_01",
+    "itemName": "hdgw_pistol_ballistic_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "7c15996f-cbe1-4328-91d3-d540e267df0c",
+    "name": "Salvo Saeed Frag Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "hdgw_pistol_ballistic_01_engraved01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "9d3ee727-bb52-4ed2-bacf-47d93d8bb0d5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "While the Salvo can be used as a normal pistol, Hedeby didn't stop there. With a longer trigger pull, a freezing primer is injected into the chamber and when released, the heavy firing pin hits with enough force to pulverize the supercooled casing. Accidentally developed as an attempt to mitigate overheating, this charged fire option discharges a deadly spray of high-velocity fragments followed by an ear-shattering boom. This special edition pistol features beautifully detailed scrollwork personally design by Hedeby master gunsmith Keisha Saeed.",
+    "manufacturer": {
+      "uuid": "9d3ee727-bb52-4ed2-bacf-47d93d8bb0d5",
+      "code": "HDGW",
+      "name": "Hedeby Gunworks"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "hdgw_pistol_ballistic_01_engraved01",
+    "itemName": "hdgw_pistol_ballistic_01_engraved01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "738f2d6a-9967-48c2-93aa-4fb7e7e6ba44",
+    "name": "Tripledown \"Dark\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_pistol_ballistic_01_tint01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Firing three shotgun shells with each pull of the trigger thanks to it's triple-barrel construction, the bolt-action Tripledown pistol is ready to blast its way through anything from the smallest disagreements to massive dustups.\n\nThe Dark version features gray metal and a yellow accent on the grip.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_pistol_ballistic_01_tint01",
+    "itemName": "none_pistol_ballistic_01_tint01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "eb2d2091-6f53-4f7c-b8d7-ebfae4e78c15",
+    "name": "Tripledown \"Heatwave\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_pistol_ballistic_01_collector01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Firing three shotgun shells with each pull of the trigger thanks to it's triple-barrel construction, the bolt-action Tripledown pistol is ready to blast its way through anything from the smallest disagreements to massive dustups.\n\nThe Heatwave edition is primarily black with glowing red highlights.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_pistol_ballistic_01_collector01",
+    "itemName": "none_pistol_ballistic_01_collector01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b8183354-373d-429c-a5e8-22952dfe6db8",
+    "name": "Tripledown \"Heavy Metal\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_pistol_ballistic_01_tint02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Firing three shotgun shells with each pull of the trigger thanks to it's triple-barrel construction, the bolt-action Tripledown pistol is ready to blast its way through anything from the smallest disagreements to massive dustups.\n\nThe Heavy Metal version features shiny metal and a gray accent on the grip.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_pistol_ballistic_01_tint02",
+    "itemName": "none_pistol_ballistic_01_tint02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "32f71a63-7937-482a-809c-7e9909bffe9e",
+    "name": "Tripledown \"Ridgeback\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_pistol_ballistic_01_tint03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Firing three shotgun shells with each pull of the trigger thanks to it's triple-barrel construction, the bolt-action Tripledown pistol is ready to blast its way through anything from the smallest disagreements to massive dustups.\n\nThe Ridgeback version features a blue finish and an orange accent on the grip.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_pistol_ballistic_01_tint03",
+    "itemName": "none_pistol_ballistic_01_tint03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9f047e7d-1324-473c-b944-03e87976f25a",
+    "name": "Tripledown Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_pistol_ballistic_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Firing three shotgun shells with each pull of the trigger thanks to it's triple-barrel construction, the bolt-action Tripledown pistol is ready to blast its way through anything from the smallest disagreements to massive dustups.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_pistol_ballistic_01",
+    "itemName": "none_pistol_ballistic_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "32c131f6-e2d2-4651-bc4f-ff2706c367d8",
+    "name": "WowBlast Desperado Toy Pistol Blue",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sasu_pistol_toy_01_blue_yellow01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Make friendly fire fun with the Sakura Sun WowBlast Desperado. Playfully fire foam darts at friends or fictitious foes with these ultra-colorful plastic toy pistols. Whether killing time at a landing zone or during a long-haul through the stars, the WowBlast toy line provides lighthearted excitement and entertainment for the entire family. The Desperado toy pistol is available in several vibrant colors, each featuring a unique sound effect!",
+    "manufacturer": {
+      "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a",
+      "code": "SASU",
+      "name": "Sakura Sun"
+    },
+    "tags": [
+      "pistol",
+      "toy"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sasu_pistol_toy_01_blue_yellow01",
+    "itemName": "sasu_pistol_toy_01_blue_yellow01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "75be95dc-3679-458a-b41f-728b8422fdc4",
+    "name": "WowBlast Desperado Toy Pistol Orange",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sasu_pistol_toy_01_orange_purple01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Make friendly fire fun with the Sakura Sun WowBlast Desperado. Playfully fire foam darts at friends or fictitious foes with these ultra-colorful plastic toy pistols. Whether killing time at a landing zone or during a long-haul through the stars, the WowBlast toy line provides lighthearted excitement and entertainment for the entire family. The Desperado toy pistol is available in several vibrant colors, each featuring a unique sound effect!",
+    "manufacturer": {
+      "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a",
+      "code": "SASU",
+      "name": "Sakura Sun"
+    },
+    "tags": [
+      "pistol",
+      "toy"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sasu_pistol_toy_01_orange_purple01",
+    "itemName": "sasu_pistol_toy_01_orange_purple01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "413242d8-ce09-4eb7-88d4-9841139ade80",
+    "name": "WowBlast Desperado Toy Pistol Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sasu_pistol_toy_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Make friendly fire fun with the Sakura Sun WowBlast Desperado. Playfully fire foam darts at friends or fictitious foes with these ultra-colorful plastic toy pistols. Whether killing time at a landing zone or during a long-haul through the stars, the WowBlast toy line provides lighthearted excitement and entertainment for the entire family. The Desperado toy pistol is available in several vibrant colors, each featuring a unique sound effect!",
+    "manufacturer": {
+      "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a",
+      "code": "SASU",
+      "name": "Sakura Sun"
+    },
+    "tags": [
+      "pistol",
+      "toy"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sasu_pistol_toy_01",
+    "itemName": "sasu_pistol_toy_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8b1e2f39-c841-4802-b963-d17414e96421",
+    "name": "WowBlast Desperado Toy Pistol Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sasu_pistol_toy_01_ea_elim.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Make friendly fire fun with the Sakura Sun WowBlast Desperado. Playfully fire foam darts at friends or fictitious foes with these ultra-colorful plastic toy pistols. Whether killing time at a landing zone or during a long-haul through the stars, the WowBlast toy line provides lighthearted excitement and entertainment for the entire family. The Desperado toy pistol is available in several vibrant colors, each featuring a unique sound effect!",
+    "manufacturer": {
+      "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a",
+      "code": "SASU",
+      "name": "Sakura Sun"
+    },
+    "tags": [
+      "pistol",
+      "toy"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sasu_pistol_toy_01_ea_elim",
+    "itemName": "sasu_pistol_toy_01_ea_elim",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "44d3347d-4d42-4571-8ca8-0e24afd88ca7",
+    "name": "WowBlast Desperado Toy Pistol Teal",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "sasu_pistol_toy_01_blue_pink01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Make friendly fire fun with the Sakura Sun WowBlast Desperado. Playfully fire foam darts at friends or fictitious foes with these ultra-colorful plastic toy pistols. Whether killing time at a landing zone or during a long-haul through the stars, the WowBlast toy line provides lighthearted excitement and entertainment for the entire family. The Desperado toy pistol is available in several vibrant colors, each featuring a unique sound effect!",
+    "manufacturer": {
+      "uuid": "40c59850-8fb5-4a0e-ab61-7fd3871a632a",
+      "code": "SASU",
+      "name": "Sakura Sun"
+    },
+    "tags": [
+      "pistol",
+      "toy"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "sasu_pistol_toy_01_blue_pink01",
+    "itemName": "sasu_pistol_toy_01_blue_pink01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "2ee12457-8ec8-4984-a06b-bafa8d11ae5a",
+    "name": "Yubarev \"Deadeye\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_pistol_energy_cen01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Engineering excellence only scratches the surface of the distinct Yubarev pistol. Former merc turned weapon manufacturing mogul Irina Arkadova oversaw every aspect of the weapon, imbuing it with power, practicality, and panache. Featuring a cutting edge barrel design, the Yubarev fires a charged electron shot that impacts not only your target, amplifying the charge with each hit, but can spread to additional conductive targets in range. The exclusive Deadeye edition is black with gold highlights.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_pistol_energy_cen01",
+    "itemName": "lbco_pistol_energy_cen01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1874f421-36cc-4993-969a-b7c374b6f07a",
+    "name": "Yubarev \"Igniter\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_pistol_energy_01_sunset01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Engineering excellence only scratches the surface of the distinct Yubarev pistol. Former merc turned weapon manufacturing mogul Irina Arkadova oversaw every aspect of the weapon, imbuing it with power, practicality, and panache. Featuring a classic woodgrain grip and cutting edge barrel design, the Yubarev fires a charged electron shot that impacts not only your target, amplifying the charge with each hit, but can spread to additional conductive targets in range. A lustrous orange coating makes the Igniter edition a colorful addition to any loadout.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_pistol_energy_01_sunset01",
+    "itemName": "lbco_pistol_energy_01_sunset01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f9678f5a-3aee-4355-96fe-8bb78f49df83",
+    "name": "Yubarev \"Mirage\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_pistol_energy_01_chromic01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Engineering excellence only scratches the surface of the distinct Yubarev pistol. Former merc turned weapon manufacturing mogul Irina Arkady oversaw every aspect of the weapon, imbuing it with power, practicality, and panache. Featuring a classic woodgrain grip and cutting edge barrel design, the Yubarev fires a charged electron shot that impacts not only your target, amplifying the charge with each hit, but can spread to additional conductive targets in range. A special pearlescent coating has been applied to the Mirage edition to make the weapon gleam a range of colors based on how you look at it.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_pistol_energy_01_chromic01",
+    "itemName": "lbco_pistol_energy_01_chromic01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "19e3192c-60a3-44ba-816c-625dd6729379",
+    "name": "Yubarev \"Venom\" Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_pistol_energy_01_acid01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Engineering excellence only scratches the surface of the distinct Yubarev pistol. Former merc turned weapon manufacturing mogul Irina Arkadova oversaw every aspect of the weapon, imbuing it with power, practicality, and panache. Featuring a classic woodgrain grip and cutting edge barrel design, the Yubarev fires a charged electron shot that impacts not only your target, amplifying the charge with each hit, but can spread to additional conductive targets in range. The Venom edition integrates a vibrant green coating into the weapon.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_pistol_energy_01_acid01",
+    "itemName": "lbco_pistol_energy_01_acid01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "959520d7-d83d-45b7-9e7a-f6d057494736",
+    "name": "Yubarev Pistol",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "lbco_pistol_energy_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Small",
+    "classification": "FPS.Weapon.Small",
+    "description": "Engineering excellence only scratches the surface of the distinct Yubarev pistol. Former merc turned weapon manufacturing mogul Irina Arkadova oversaw every aspect of the weapon, imbuing it with power, practicality, and panache. Featuring a classic woodgrain grip and cutting edge barrel design, the Yubarev fires a charged electron shot that impacts not only your target, amplifying the charge with each hit, but can spread to additional conductive targets in range.",
+    "manufacturer": {
+      "uuid": "98bb2e9e-fcc7-46e5-9ba6-d34c42c414e0",
+      "name": "<= PLACEHOLDER =>"
+    },
+    "tags": [
+      "pistol"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "underbarrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "underbarrel",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0025,
+        "SCUConverted": 2500,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "lbco_pistol_energy_01",
+    "itemName": "lbco_pistol_energy_01",
+    "size": 1,
+    "grade": 1
+  }
+]

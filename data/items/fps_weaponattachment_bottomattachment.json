@@ -1,0 +1,488 @@
+[
+  {
+    "uuid": "6bbaa189-c154-4524-b2c1-6df305bb9533",
+    "name": "250-E Laser Pointer",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_ubarrel_lasr_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "The 250-E is an intuitive aiming aid that produces a laser visible to you and others. NV-TAC built the attachment to be lightweight yet durable so it won't add extra weight to your weapon.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_ubarrel_lasr_s1",
+    "itemName": "nvtc_ubarrel_lasr_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9f4969d2-074c-448b-ae6b-0697c49cff81",
+    "name": "Brightspot Flashlight Purple",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_ubarrel_flsh_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "The Brightspot flashlight embodies Klaus & Werner's engineering ethos. A simple and sturdy design built to withstand intense combat and environmental conditions means the Brightspot always works when you need it most. This special edition projects a purple circle that makes the beam less conspicuous from a distance.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "ports": [
+      {
+        "name": "light_1",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "light_2",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_ubarrel_flsh_s1",
+    "itemName": "klwe_ubarrel_flsh_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ba30701c-bec0-4345-b5d9-ae869f34c126",
+    "name": "FieldLite \"Scorched\" Flashlight",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_ubarrel_flsh_s1_firerats01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "The FieldLite is a tough and tactical underbarrel flashlight. Featuring a corrosion-proof body and impact resistant lens, NV-TAC tested the attachment across a variety of environments and conditions to ensure it works when needed most. The Scorched edition features a unique flame patina.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "ports": [
+      {
+        "name": "light_1",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "light_2",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_ubarrel_flsh_s1_firerats01",
+    "itemName": "nvtc_ubarrel_flsh_s1_firerats01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "60fab7a8-617c-4962-8391-69221ed761d6",
+    "name": "FieldLite Flashlight",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_ubarrel_flsh_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "The FieldLite is a tough and tactical underbarrel flashlight. Featuring a corrosion-proof body and impact resistant lens, NV-TAC tested the attachment across a variety of environments and conditions to ensure it works when needed most.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "ports": [
+      {
+        "name": "light_1",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "light_2",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_ubarrel_flsh_s1",
+    "itemName": "nvtc_ubarrel_flsh_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "30c2a2e9-fba9-40b5-830c-0f9ad43b18ad",
+    "name": "FieldLite Flashlight Blue",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_ubarrel_flsh_s1_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "The FieldLite Blue is a tough and tactical underbarrel flashlight. Featuring a corrosion-proof body and impact resistant lens, NV-TAC tested the attachment across a variety of environments and conditions to ensure it works when needed most. This special Blue edition projects a focused blue light in the shape of a square. The molded lens keeps falloff to a minimum, making it perfect for illuminating targets at distance.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "ports": [
+      {
+        "name": "light_1",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "light_2",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_ubarrel_flsh_s1_02",
+    "itemName": "nvtc_ubarrel_flsh_s1_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d7d93249-f0ef-4b50-803b-781a904a2cef",
+    "name": "FieldLite Flashlight Red",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_ubarrel_flsh_s1_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "The FieldLite Red is a tough and tactical underbarrel flashlight. Featuring a corrosion-proof body and impact resistant lens, NV-TAC tested the attachment across a variety of environments and conditions to ensure it works when needed most. This special Red edition projects a red light in the shape of a circle. Ideal for situations when illumination on close range targets is essential without projecting a bright light that could be easily spotted.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "ports": [
+      {
+        "name": "light_1",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "light_2",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_ubarrel_flsh_s1_04",
+    "itemName": "nvtc_ubarrel_flsh_s1_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1d6b428a-33a8-4074-bd41-fbc6a16c72d1",
+    "name": "FieldLite Flashlight Yellow",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "nvtc_ubarrel_flsh_s1_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "The FieldLite Yellow is a tough and tactical underbarrel flashlight. Featuring a corrosion-proof body and impact resistant lens, NV-TAC tested the attachment across a variety of environments and conditions to ensure it works when needed most. This special Yellow edition projects a scattered yellow starlike pattern making it preferable for target acquisition at medium distance.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "ports": [
+      {
+        "name": "light_1",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "light_2",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "nvtc_ubarrel_flsh_s1_03",
+    "itemName": "nvtc_ubarrel_flsh_s1_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "01ad699f-cf07-4775-b363-75b915094740",
+    "name": "Lux Flashlight",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "volt_ubarrel_flsh_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "Constructed using a reinforced metallic casing and fracture-less glass, VOLT's Lux Flashlight gives you light when you need it most. Once equipped, it is able to communicate with the weapon's own sensors to activate automatically when the weapon is in use.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "ports": [
+      {
+        "name": "light_1",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "light_2",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "volt_ubarrel_flsh_s1",
+    "itemName": "volt_ubarrel_flsh_s1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "14bc8a2c-10f2-4f6e-a45e-eec476367d45",
+    "name": "Tracer Laser Pointer Green",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_ubarrel_lasr_s1_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "Trust Klaus & Werner to manufacture a tactical laser pointer that always hits the mark. The Tracer features a rust and impact resistant casing for an advanced laser diode that produces an efficient and stable beam. This special edition generates a green beam that's easy to see and identify.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_ubarrel_lasr_s1_02",
+    "itemName": "klwe_ubarrel_lasr_s1_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "cdf4adaa-de1e-42cf-8b50-0fd3ad138a10",
+    "name": "Tracer Laser Pointer Orange",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "klwe_ubarrel_lasr_s1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "f113387e-0905-489a-829d-8cebfdc19e66"
+      }
+    ],
+    "type": "WeaponAttachment",
+    "subType": "BottomAttachment",
+    "classification": "FPS.WeaponAttachment.BottomAttachment",
+    "description": "Trust Klaus & Werner to manufacture a tactical laser pointer that always hits the mark. The Tracer features a rust and impact resistant casing for an advanced laser diode that produces an efficient and stable beam. This special edition generates an orange beam that's easy to see and identify.",
+    "manufacturer": {
+      "uuid": "f113387e-0905-489a-829d-8cebfdc19e66",
+      "code": "NVTC",
+      "name": "NV-TAC"
+    },
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 110,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "klwe_ubarrel_lasr_s1",
+    "itemName": "klwe_ubarrel_lasr_s1",
+    "size": 1,
+    "grade": 1
+  }
+]

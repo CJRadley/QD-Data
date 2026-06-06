@@ -1,0 +1,3085 @@
+[
+  {
+    "uuid": "462c1e37-6259-4942-91e1-9c4de47ef0e4",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s03_lephari.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S03_Lephari",
+    "itemName": "radr_wlop_s03_lephari",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "944a73bb-974c-4e4c-ab0f-6f9cd062c5a5",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_gnrp_s03_idris_temp.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GNRP_S03_Idris_TEMP",
+    "itemName": "radr_gnrp_s03_idris_temp",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "a39d0aa5-f1af-49fb-aad0-0c1cde0f133f",
+    "name": null,
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_rsi_s04_polaris.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "manufacturer": {
+      "uuid": "093e6eba-93fa-4dad-b3dd-38966934e34e",
+      "code": "RSI",
+      "name": "Roberts Space Industries"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_RSI_S04_Polaris",
+    "itemName": "radr_rsi_s04_polaris",
+    "size": 4,
+    "grade": 1
+  },
+  {
+    "uuid": "1c6c2145-5f0f-4a69-adf6-82339a0b2559",
+    "name": "Abetti",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s01_abetti.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Supplying high powered detection technology, the Abetti's advanced systems offer a responsive radar experience.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S01_Abetti",
+    "itemName": "radr_wlop_s01_abetti",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "85d23bcf-e781-4321-a4ed-f8cc3e36e299",
+    "name": "Agrippa",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s02_agrippa.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "A superior quality radar able to accurate provide information on your vehicle's surroundings.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S02_Agrippa",
+    "itemName": "radr_wlop_s02_agrippa",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "94e97499-375e-4c63-a2ea-c605a4d3f461",
+    "name": "Agure",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grno_s00_agure.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Trusted by many security firms for their vehicles, this reliable and consistent radar will keep your operation on track.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNO_S00_Agure",
+    "itemName": "radr_grno_s00_agure",
+    "size": 0,
+    "grade": 4
+  },
+  {
+    "uuid": "d3b9d505-5bbc-48cc-b6e3-2ca49ac4a390",
+    "name": "Anysta",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s03_anysta.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Avoid getting tunnel vision with the Anysta radar. Offering exceptional performance all round, this radar will help keep you informed.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S03_Anysta",
+    "itemName": "radr_wlop_s03_anysta",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "5fd25232-339f-4a6b-beba-5e0ee1d83cc8",
+    "name": "Backlund",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s01_backlund.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Wherever you fly, the WillsOp Backlund radar is perfect for gathering information on what's nearby and detecting a variety of emission signatures.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S01_Backlund",
+    "itemName": "radr_wlop_s01_backlund",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "913c5d24-0a71-4c92-b94d-73da62915af7",
+    "name": "Battani",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s02_battani.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Expand your horizons with the WilsOp Battani radar and its advanced passive detection system.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S02_Battani",
+    "itemName": "radr_wlop_s02_battani",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "42fb9080-c177-466a-b843-d3f0e82e1633",
+    "name": "BroadSpec",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s02_broadspec_lite.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Chimera Communications BroadSpec radar has an important job to do and does it well, detecting a wide range of emissions and signatures with a dependability you can count on.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S02_BroadSpec_Lite",
+    "itemName": "radr_chco_s02_broadspec_lite",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "c802e513-66a1-462f-bfef-a4faa1ab5f1a",
+    "name": "BroadSpec",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s03_broudspec.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Chimera Communications BroadSpec radar has an important job to do and does it well, detecting a wide range of emissions and signatures with a dependability you can count on.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S03_BroudSpec",
+    "itemName": "radr_chco_s03_broudspec",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "ad6617d1-ccbf-45e4-9ac3-8bd0bc6b8ff5",
+    "name": "BroadSpec-Go",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s00_broadspecgo.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The BroadSpec-Go was designed with accuracy, reliability, and durability in mind. And that's exactly what this radar provides.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S00_BroadSpecGo",
+    "itemName": "radr_chco_s00_broadspecgo",
+    "size": 0,
+    "grade": 2
+  },
+  {
+    "uuid": "441e0d9d-f432-4e7a-825f-6c4c5e10d9da",
+    "name": "BroadSpec-Max",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s04_broadspecmax.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Keep your eyes on the prize with the BroadSpec-Max. Suitable for the largest of ships, this radar performs effectively without compromise.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 2.1,
+        "SCUConverted": 2100000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S04_BroadSpecMax",
+    "itemName": "radr_chco_s04_broadspecmax",
+    "size": 4,
+    "grade": 2
+  },
+  {
+    "uuid": "22121214-6333-4edd-826a-0d06c15b5636",
+    "name": "Capston",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s01_capstan.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Experience why WillsOp is a premiere manufacturer of ship electronics with their Capston radar. Outfit your ship with one today so you know what's nearby.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S01_Capstan",
+    "itemName": "radr_wlop_s01_capstan",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "9793a9fd-a521-48be-92fe-86da036b8e2a",
+    "name": "Capsulo",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s03_capsulo.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "For a dependable radar with above average performance, the Capsulo is a trustworthy option.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S03_Capsulo",
+    "itemName": "radr_wlop_s03_capsulo",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "f2120aaa-2b36-4d5c-9e08-8a5ab0a2802a",
+    "name": "Cassandra",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_bltr_s02_cassandra.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "When staying undetected is the key to operational security, the Cassandra radar features reduced emissions while still providing above average performance.",
+    "manufacturer": {
+      "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f",
+      "code": "BLTR",
+      "name": "Blue Triangle Inc."
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_BLTR_S02_Cassandra",
+    "itemName": "radr_bltr_s02_cassandra",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "5b0d1308-b34a-4b55-94f5-7270e03ca82a",
+    "name": "Chernykh",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s02_chernykh.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Chernykh is named after the famed 26th century engineer who designed some of the most prized radars of that era. This medium radar from WillsOp celebrates both the look and performance of those classic components.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S02_Chernykh",
+    "itemName": "radr_wlop_s02_chernykh",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "28e81323-a16a-4995-9da5-1aca23b4044c",
+    "name": "Denning",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s00_denning.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "With the Denning, you can now equip an award winning WillsOp radar to your vehicle.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S00_Denning",
+    "itemName": "radr_wlop_s00_denning",
+    "size": 0,
+    "grade": 3
+  },
+  {
+    "uuid": "b3b162b0-e1ac-433c-961b-9494790344d4",
+    "name": "Devoue",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s03_devoue.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Devoue radar is able to render nearby energy emissions accurately and quickly, allowing you to retain control even in the most dire situations.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S03_Devoue",
+    "itemName": "radr_grnp_s03_devoue",
+    "size": 3,
+    "grade": 2
+  },
+  {
+    "uuid": "3e11d2f3-0617-4e42-afd7-72ba8302fcdb",
+    "name": "Ecouter",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s01_ecouter_piercing.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Space is vast and unknowable, that's why discerning pilots rely on the Ecouter small radar from GNP to keep them in the know about what's around them.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S01_Ecouter_Piercing",
+    "itemName": "radr_grnp_s01_ecouter_piercing",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "b0ccd135-4424-417c-95e4-594a88d9b72f",
+    "name": "Ecouter",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s01_ecouter.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Space is vast and unknowable, that's why discerning pilots rely on the Ecouter small radar from GNP to keep them in the know about what's around them.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S01_Ecouter",
+    "itemName": "radr_grnp_s01_ecouter",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "c00521d8-7551-4c26-889f-30bf09d9a821",
+    "name": "Epier",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s02_epier.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "GNP's finely tuned Epier medium radar delivers military grade stats for advanced signature detection wherever your mission takes you.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S02_Epier",
+    "itemName": "radr_grnp_s02_epier",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "5d040910-6c55-453e-970d-842d4b4fd710",
+    "name": "Fabian",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s00_fabian.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Utilizing best-in-class scanning technology, the Fabian radar ensures you won't be caught unaware.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S00_Fabian",
+    "itemName": "radr_wlop_s00_fabian",
+    "size": 0,
+    "grade": 1
+  },
+  {
+    "uuid": "dc56860d-0727-4c69-883c-0606f5307822",
+    "name": "Fawad",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s02_fawad.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Fawad entry-level radar from WillsOp is the perfect choice for someone who is looking for a no-frills signature detection system perfect for everyday use.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S02_Fawad",
+    "itemName": "radr_wlop_s02_fawad",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "a212bfbf-a0d3-439e-86c9-c97078bd0720",
+    "name": "Fidele",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s03_fidele.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Focusing on the core features of a radar, the Fidele operates efficiently even in battle conditions.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S03_Fidele",
+    "itemName": "radr_grnp_s03_fidele",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "5b8750fa-a271-4b5a-a8fd-53c8d06841c9",
+    "name": "Fleming",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s01_fleming.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Fleming is WillsOp's base small radar. What it lacks in bells and whistles, it makes up for with consistent performance.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S01_Fleming",
+    "itemName": "radr_wlop_s01_fleming",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "4e802779-f88e-41d0-b3ba-4dcdd352cd75",
+    "name": "FullSpec",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s02_fullspec.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The FullSpec radar is considered by many to be one of the most dependable radar systems you can equip your rig with on the market today. Chimera Communications has worked hard to reduce false positives while improving consistency over range and the results speak for themselves.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S02_FullSpec",
+    "itemName": "radr_chco_s02_fullspec",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "a4412aa5-2593-4139-b2d8-88b6bd05df07",
+    "name": "FullSpec-Go",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s00_fullspecgo.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Chimera Communications knows that for a high quality radar, consistency is key. The FullSpec-Go, specifically designed to offer clarity in the most hazardous of terrain, guarantees you'll get where you need to go without any surprises.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S00_FullSpecGo",
+    "itemName": "radr_chco_s00_fullspecgo",
+    "size": 0,
+    "grade": 1
+  },
+  {
+    "uuid": "6bd2ac52-cb7d-43b8-8f92-efe11079d914",
+    "name": "FullSpec-Max",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s03_fullspecmax.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Keep your targets in your sights with the FullSpec-Max radar featuring advanced hard-working systems that excel at identifying potential threats.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S03_FullSpecMax",
+    "itemName": "radr_chco_s03_fullspecmax",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "ddc4c394-da22-4ecf-8df9-30db6edc7535",
+    "name": "Hunter",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_bltr_s01_hunter.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "When a low signature is of the utmost importance, the Hunter stealth radar will keep you aware of what's around without getting you found.",
+    "manufacturer": {
+      "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f",
+      "code": "BLTR",
+      "name": "Blue Triangle Inc."
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_BLTR_S01_Hunter",
+    "itemName": "radr_bltr_s01_hunter",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "cb302b31-5ba1-48c1-83e7-6f77f3b1476f",
+    "name": "Mauler Radar",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_vncl_s02_mauler.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Radar system for the Vanduul Mauler allowing it to detect objects large and small for navigational and combat data.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "Mauler Radar",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_VNCL_S02_Mauler",
+    "itemName": "radr_vncl_s02_mauler",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "bf787055-6969-4215-a507-2a3b1dc00eac",
+    "name": "Observer",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s02_observer.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Using formerly classified military technology, this now publically available radar is designed to offer key information to the user.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S02_Observer",
+    "itemName": "radr_chco_s02_observer",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "f28b4e31-b9a2-4b39-8ede-7023985e6cf9",
+    "name": "Observer-Go",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s00_observergo.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Designed to be as accessible as possible, the Observer-Go is a strong entry-level radar for those that want to keep themselves informed without breaking the bank.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S00_ObserverGo",
+    "itemName": "radr_chco_s00_observergo",
+    "size": 0,
+    "grade": 4
+  },
+  {
+    "uuid": "28c7f719-37c3-432e-ab94-59dab4c3a0f7",
+    "name": "Observer-Lite",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s01_observerlite.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Observer-Lite is a no-frills radar ready for those long hauls. Trust the brand that focuses on how good a radar works and not just how it looks.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S01_ObserverLite",
+    "itemName": "radr_chco_s01_observerlite",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "ae505920-b4f2-4a3e-b1fd-ec46fa35ac51",
+    "name": "Observer-Max",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s03_observermax.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Dependable and built to last, the Observer-Max offers standard radar detection.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S03_ObserverMax",
+    "itemName": "radr_chco_s03_observermax",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "62567423-2d97-4515-ab39-b90756c3fe54",
+    "name": "Pelerous",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_bltr_s01_pelerous.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Aggressors can't attack what they can't see, so keep your signature low with the Pelorous stealth radar from Blue Triangle Inc.",
+    "manufacturer": {
+      "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f",
+      "code": "BLTR",
+      "name": "Blue Triangle Inc."
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_BLTR_S01_Pelerous",
+    "itemName": "radr_bltr_s01_pelerous",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8e6d2e32-dce8-4762-9fc5-b9def5e1e2ac",
+    "name": "Predator",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_bltr_s02_predator.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Created for those that want to keep a low profile, the Predator radar operates with low electromagnetic emissions, to help reduce your signature.",
+    "manufacturer": {
+      "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f",
+      "code": "BLTR",
+      "name": "Blue Triangle Inc."
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_BLTR_S02_Predator",
+    "itemName": "radr_bltr_s02_predator",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "d8a9b395-4438-4995-a797-9d984c7fd4c0",
+    "name": "Prevenir",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s00_prevenir.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Prevenir has been refined by extensive military field testing, making it the go-to vehicle radar for many across the UEE.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S00_Prevenir",
+    "itemName": "radr_grnp_s00_prevenir",
+    "size": 0,
+    "grade": 3
+  },
+  {
+    "uuid": "fb4c8baa-4d8e-4a2e-8102-675d3bd72640",
+    "name": "Prophet",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_bltr_s01_prophet.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The art of seeing without being seen has never been better exemplified than by the Prophet radar system. Blue Triangle Inc. has managed to maximize sensitivity while minimizing pulse emissions to create a radar ideal for remaining off other people's.",
+    "manufacturer": {
+      "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f",
+      "code": "BLTR",
+      "name": "Blue Triangle Inc."
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_BLTR_S01_Prophet",
+    "itemName": "radr_bltr_s01_prophet",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "05166c08-0e57-47ca-be82-7b8aee16e831",
+    "name": "Radar",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_default.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_Default",
+    "itemName": "radr_default",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "188ec15a-2fc2-46f4-9679-2b78c86a8a7d",
+    "name": "Resolu",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s03_resolu.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Invented with larger ships in mind, the Resolu radar provides the same level of three-dimensional scanning technology without sacrificing dependability.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S03_Resolu",
+    "itemName": "radr_grnp_s03_resolu",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "55a63f5c-3406-48ef-97fb-b3ced8858069",
+    "name": "SNS-R5x",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_nave_s02_snsr5x.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Perfect for an entry-level pilot, the SNS-R5x trades excessive frills for energy efficiency.",
+    "manufacturer": {
+      "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39",
+      "code": "NAVE",
+      "name": "Nav-E7 Gadgets"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_NAVE_S02_SNSR5x",
+    "itemName": "radr_nave_s02_snsr5x",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "809c5792-ae9b-4a09-8fd2-0001296dfc9b",
+    "name": "SNS-R6",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_nave_s01_snsr6.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Increased power and performance makes the SNS-R6 stand out from other radars in its class. Get yours today to see why pilots the Empire over love components from Nav-E7 Gadgets.",
+    "manufacturer": {
+      "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39",
+      "code": "NAVE",
+      "name": "Nav-E7 Gadgets"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_NAVE_S01_SNSR6",
+    "itemName": "radr_nave_s01_snsr6",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "d048771d-6001-4176-9b48-2788927f5d30",
+    "name": "SNS-R6x",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_nave_s02_sns_r6x.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The SNS-R6x provides certainty when detecting electromagnetic emissions, as well as offering reasonable levels of energy efficiency.",
+    "manufacturer": {
+      "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39",
+      "code": "NAVE",
+      "name": "Nav-E7 Gadgets"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_NAVE_S02_SNS_R6x",
+    "itemName": "radr_nave_s02_sns_r6x",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "01d37caa-d580-4443-b3bd-c1f856ec5bf6",
+    "name": "SNS-R7x",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_nave_s02_snsr7x.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Favoring energy efficiency above all, the SNS-R7x is a radar is ideal for those looking to manage their ship's levels effectively, whilst still providing excellent vision.",
+    "manufacturer": {
+      "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39",
+      "code": "NAVE",
+      "name": "Nav-E7 Gadgets"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_NAVE_S02_SNSR7x",
+    "itemName": "radr_nave_s02_snsr7x",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "7a1e134a-6322-4035-ae65-10af4b0bb545",
+    "name": "SNSR5",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_nave_s01_snsr5.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The SNSR5 radar small size and dependable performance makes it the perfect device for entry-level users.",
+    "manufacturer": {
+      "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39",
+      "code": "NAVE",
+      "name": "Nav-E7 Gadgets"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_NAVE_S01_SNSR5",
+    "itemName": "radr_nave_s01_snsr5",
+    "size": 1,
+    "grade": 4
+  },
+  {
+    "uuid": "c91b0d85-f839-4450-95a4-f98c00ea5e37",
+    "name": "SNSR7",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_nave_s01_snsr7.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Engineered to give your vehicle the edge, the SNSR7 provides real-time tracking information on all surrounding emissions.",
+    "manufacturer": {
+      "uuid": "afff101e-eb2c-4f93-960f-cec9936b9f39",
+      "code": "NAVE",
+      "name": "Nav-E7 Gadgets"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_NAVE_S01_SNSR7",
+    "itemName": "radr_nave_s01_snsr7",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "86c8ec89-6fa6-4bbe-852c-d9e98bb41325",
+    "name": "Savoir",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s02_savoir.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Boasting a decent range and energy efficiency, the Savoir is a radar designed for those that favor reliability.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S02_Savoir",
+    "itemName": "radr_grnp_s02_savoir",
+    "size": 2,
+    "grade": 4
+  },
+  {
+    "uuid": "6259d636-2086-4555-930f-883dcd491ccf",
+    "name": "Sens",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s00_sens.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The cutting-edge GNP Sens design elevates radar technology to meet or exceed the specifications used by most military organizations operating today.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S00_Sens",
+    "itemName": "radr_grnp_s00_sens",
+    "size": 0,
+    "grade": 2
+  },
+  {
+    "uuid": "c2ee37cb-4267-4075-9f50-104c4781e7c6",
+    "name": "Socoria",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s03_socoria.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Socoria is a well-rounded radar providing everything a pilot needs for an effective radar at a reasonable price point.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S03_Socoria",
+    "itemName": "radr_wlop_s03_socoria",
+    "size": 3,
+    "grade": 4
+  },
+  {
+    "uuid": "458ad6a8-b422-412b-b2f4-10ee2a9f5f3b",
+    "name": "Spyglass",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_bltr_s02_spyglass.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Designed to help you remain undetected by hostile parties, the Spyglass radar operates with lower emissions while still giving you the full picture.",
+    "manufacturer": {
+      "uuid": "bcea197e-ac9d-49f4-a692-d77c6927077f",
+      "code": "BLTR",
+      "name": "Blue Triangle Inc."
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_BLTR_S02_Spyglass",
+    "itemName": "radr_bltr_s02_spyglass",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "3260e018-64ca-42e9-b85a-8b80d24d5375",
+    "name": "Surveyor",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s02_surveyor.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Surveyor radar from Chimera Communications does away with all the unnecessary extras other manufacturers hide behind to focus on what matters: signature and emission detection that works the way you need it to.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S02_Surveyor",
+    "itemName": "radr_chco_s02_surveyor",
+    "size": 2,
+    "grade": 3
+  },
+  {
+    "uuid": "e5bccaed-85de-483b-b4b8-dfb62f085b43",
+    "name": "Surveyor-Go",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s00_surveyorgo.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The SurveyorGo is a vehicle-sized version of Chimera Communications' popular line of radars.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S00_SurveyorGo",
+    "itemName": "radr_chco_s00_surveyorgo",
+    "size": 0,
+    "grade": 3
+  },
+  {
+    "uuid": "87008b2d-438a-4091-8ae4-303be47190d8",
+    "name": "Surveyor-Lite",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s01_surveyorlite.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "There's a lot for you to worry about on those long hauls. Don't let your radar's performance be one of them. You can count on the Surveyor-Lite from Chimera Communications to provide the durability and performance that you need.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S01_SurveyorLite",
+    "itemName": "radr_chco_s01_surveyorlite",
+    "size": 1,
+    "grade": 3
+  },
+  {
+    "uuid": "d055fbff-ec64-4a81-8d0b-c6ffcbd2b83e",
+    "name": "Surveyor-Max",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_chco_s03_surveyormax.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Surveyor-Max radar system is designed to effectively identify nearby objects so that you can stay focused on what matters.",
+    "manufacturer": {
+      "uuid": "8af71a8a-7da0-4e31-afc7-648fc916e387",
+      "code": "CHCO",
+      "name": "Chimera Communications"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_CHCO_S03_SurveyorMax",
+    "itemName": "radr_chco_s03_surveyormax",
+    "size": 3,
+    "grade": 3
+  },
+  {
+    "uuid": "bd38baac-4671-4e84-afb5-6b79f62dfaec",
+    "name": "Tige",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s01_tige.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Situational awareness is key when engaging with hostiles. The GNP developed the Tige radar with improved accuracy to helps ensure that any viable contacts are detected.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S01_Tige",
+    "itemName": "radr_grnp_s01_tige",
+    "size": 1,
+    "grade": 2
+  },
+  {
+    "uuid": "ad4f59d3-1fca-470a-bece-a14484e9ff61",
+    "name": "V60-26",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s00_v6026.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Providing crucial information during your operation, the V60-26 radar offers highly accurate and detailed updates on nearby emissions.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S00_V6026",
+    "itemName": "radr_grnp_s00_v6026",
+    "size": 0,
+    "grade": 1
+  },
+  {
+    "uuid": "e0750711-1aba-4141-8470-090b1dfc4a6e",
+    "name": "V801-11",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s01_v80111.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Designed for the battlefield, the V801-11 is a cut above the rest thanks to the rigid, iterative testing, guaranteeing its performance when you need it most.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S01_V80111",
+    "itemName": "radr_grnp_s01_v80111",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "69b8ba78-889f-4547-97eb-1d477002fedc",
+    "name": "V801-12",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s02_vb80112.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "During field operations, the GNP V801-12 radar system allows for increased strategic planning owing to its capability for detecting a wide variety of emission signatures, revealing hazards and hostiles alike.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S02_VB80112",
+    "itemName": "radr_grnp_s02_vb80112",
+    "size": 2,
+    "grade": 1
+  },
+  {
+    "uuid": "5fd1c4a5-853e-4643-ae44-606d03a8edd8",
+    "name": "V880",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s03_v880.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Providing useful assistance when detecting hostiles, the V880 brings the power of military technology to the consumer market.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.756,
+        "SCUConverted": 756000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S03_V880",
+    "itemName": "radr_grnp_s03_v880",
+    "size": 3,
+    "grade": 1
+  },
+  {
+    "uuid": "d395fb78-542f-4cb2-afa4-8e787ec15635",
+    "name": "Vigilance",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s02_vigilance.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "Vigilance means keeping a careful watch for any possible dangerous threats and the GNP radar that bears this name allows you to do just that with its proprietary emission accrual.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0,
+        "SCUConverted": 1,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S02_Vigilance",
+    "itemName": "radr_grnp_s02_vigilance",
+    "size": 2,
+    "grade": 2
+  },
+  {
+    "uuid": "5b19ed1b-c24b-45ef-975a-70630519ea22",
+    "name": "Vogel",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_wlop_s00_vogel.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "As you ride to destinations new and afar, uncover the unknown with the Vogel radar from WillsOp that features innovative signature filtration and detection algorithms.",
+    "manufacturer": {
+      "uuid": "967cd454-20d9-4cb8-8465-990ff1a1f769",
+      "code": "WLOP",
+      "name": "WillsOp"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.021,
+        "SCUConverted": 21000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_WLOP_S00_Vogel",
+    "itemName": "radr_wlop_s00_vogel",
+    "size": 0,
+    "grade": 2
+  },
+  {
+    "uuid": "c0cf2b46-a1d9-4f8c-8ff4-1c8550dbe7e4",
+    "name": "Voir",
+    "sourceKind": "ship-items.json",
+    "sourcePath": "ship-items.json",
+    "sources": [
+      "ship-items.json",
+      "radr_grnp_s01_voir.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900"
+      }
+    ],
+    "type": "Radar",
+    "subType": "MidRangeRadar",
+    "classification": "Ship.Radar.MidRangeRadar",
+    "description": "The Voir is not just for the military anymore. Now you too can attach this small radar to your ship to stay safe.",
+    "manufacturer": {
+      "uuid": "3909dad3-eab3-4da7-9d90-74d7064d5900",
+      "code": "GRNP",
+      "name": "GNP"
+    },
+    "tags": [
+      "flightReady"
+    ],
+    "ports": [
+      {
+        "name": "BatteryPort",
+        "displayName": "@LOC_EMPTY",
+        "size": 2,
+        "minSize": 1,
+        "maxSize": 2,
+        "uneditable": true
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.084,
+        "SCUConverted": 84000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "RADR_GRNP_S01_Voir",
+    "itemName": "radr_grnp_s01_voir",
+    "size": 1,
+    "grade": 4
+  }
+]

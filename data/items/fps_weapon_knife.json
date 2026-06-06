@@ -1,0 +1,1134 @@
+[
+  {
+    "uuid": "e31476a4-dfab-45f5-b914-96d75dec468b",
+    "name": null,
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "vncl_melee_01_tint03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "vncl_melee_01_tint03",
+    "itemName": "vncl_melee_01_tint03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9e8d6cf1-17d6-453e-bfe3-44529969eebf",
+    "name": "Demon Fang Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_melee_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The Demon Fang is a simple yet sinister split blade knife supported by a sturdy and lightly textured handle. Vibrant red cutting edges highlight the knife's unusual and intimidating look, guaranteeing to give anyone second thoughts about getting in its way.",
+    "manufacturer": {
+      "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e",
+      "code": "APAR",
+      "name": "Apocalypse Arms"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_melee_01",
+    "itemName": "apar_melee_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "54e47ec3-7805-4f45-a298-7c92eca2d78e",
+    "name": "Eyaja Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "banu_melee_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Worthy of any celebration, this Banu-crafted knife features a subtle s-curve along its length with a layered hand-forged blade, a central spine finger-hole, and a golden-hued handle. Intricate filigree is woven throughout the piece and a vibrant blue gemstone adorns the pommel.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 198,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "banu_melee_04",
+    "itemName": "banu_melee_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "71c3e4fe-226c-47e7-953c-708493db212b",
+    "name": "FSK-8 \"Bloodline\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "utfl_melee_01_red01_gungame.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The FSK-8 Combat Knife from UltiFlex is as sparse a weapon as you can get. While many become enamored with dazzling tech of modern weaponry, UltiFlex has focused on making a simple effective combat tool. Featuring a balanced 1055 carbon steel blade honed to a razor's edge, this knife is capable of handling all the abuse you can throw at it.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "ports": [
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "utfl_melee_01_red01_gungame",
+    "itemName": "utfl_melee_01_red01_gungame",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9b3ca883-cb09-4124-88af-8e767ca18249",
+    "name": "FSK-8 \"Bloodline\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "utfl_melee_01_red01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The FSK-8 Combat Knife from UltiFlex is as sparse a weapon as you can get. While many become enamored with dazzling tech of modern weaponry, UltiFlex has focused on making a simple effective combat tool. Featuring a balanced 1055 carbon steel blade honed to a razor's edge, this knife is capable of handling all the abuse you can throw at it.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "utfl_melee_01_red01",
+    "itemName": "utfl_melee_01_red01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "e1704491-defc-4b51-ac66-341f9a157767",
+    "name": "FSK-8 \"Bloodline\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "utfl_melee_01_red01_gungame_rotated.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The FSK-8 Combat Knife from UltiFlex is as sparse a weapon as you can get. While many become enamored with dazzling tech of modern weaponry, UltiFlex has focused on making a simple effective combat tool. Featuring a balanced 1055 carbon steel blade honed to a razor's edge, this knife is capable of handling all the abuse you can throw at it.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "ports": [
+      {
+        "name": "optics_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "optics",
+        "uneditable": false
+      },
+      {
+        "name": "barrel_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "barrel",
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "utfl_melee_01_red01_gungame_rotated",
+    "itemName": "utfl_melee_01_red01_gungame_rotated",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "089c5d5f-c3ea-456d-a35f-72bed985dbaf",
+    "name": "FSK-8 \"Ghost\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "utfl_melee_01_grey01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The FSK-8 Combat Knife from UltiFlex is as sparse a weapon as you can get. While many become enamored with dazzling tech of modern weaponry, UltiFlex has focused on making a simple effective combat tool. Featuring a balanced 1055 carbon steel blade honed to a razor's edge, this knife is capable of handling all the abuse you can throw at it.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "utfl_melee_01_grey01",
+    "itemName": "utfl_melee_01_grey01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "4534b4a3-6427-490a-a557-9e7a8114c3e9",
+    "name": "FSK-8 \"Mirage\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "utfl_melee_01_brown01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The FSK-8 Combat Knife from UltiFlex is as sparse a weapon as you can get. While many become enamored with dazzling tech of modern weaponry, UltiFlex has focused on making a simple effective combat tool. Featuring a balanced 1055 carbon steel blade honed to a razor's edge, this knife is capable of handling all the abuse you can throw at it.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "utfl_melee_01_brown01",
+    "itemName": "utfl_melee_01_brown01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "04e84f78-fc3d-4d7e-a678-25e463bfde4f",
+    "name": "FSK-8 Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "utfl_melee_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The FSK-8 Combat Knife from UltiFlex is as sparse a weapon as you can get. While many become enamored with dazzling tech of modern weaponry, UltiFlex has focused on making a simple effective combat tool. Featuring a balanced 1055 carbon steel blade honed to a razor's edge, this knife is capable of handling all the abuse you can throw at it.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "utfl_melee_01",
+    "itemName": "utfl_melee_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9c86b8cf-28de-49fc-aded-5b1a5bff2d42",
+    "name": "FSK-8 Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "utfl_melee_01_gungame.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The FSK-8 Combat Knife from UltiFlex is as sparse a weapon as you can get. While many become enamored with dazzling tech of modern weaponry, UltiFlex has focused on making a simple effective combat tool. Featuring a balanced 1055 carbon steel blade honed to a razor's edge, this knife is capable of handling all the abuse you can throw at it.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "utfl_melee_01_gungame",
+    "itemName": "utfl_melee_01_gungame",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "dbba9ded-9920-4956-ac17-547f1f4226ca",
+    "name": "Myondo Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "banu_melee_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The Myondo is a distinct, curved blade with a notched finger-well and bejeweled pommel. The texture on both the blade and handle come from the unique forging process used by the Banu craftsmen who make them.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 198,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "banu_melee_02",
+    "itemName": "banu_melee_02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a7317ea4-108f-4d54-85b5-5ef9cc3659d8",
+    "name": "Myuda Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "banu_melee_01_red01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "A brutally effective product of Banu engineering, the Myuda knife is a vicious weapon designed for leaving wounds that won't heal easily. The proprietary metal alloy used in the construction of the blade is rust-resistant and remains ultra-sharp even after extensive use. The intricately detailed handle gives it a distinctly Banu style and provides texture to ensure a tight grip.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 198,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "banu_melee_01_red01",
+    "itemName": "banu_melee_01_red01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c5f73e29-47ab-49dd-a571-9d3280d938c8",
+    "name": "Njakte Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "banu_melee_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Banu engineering and ingenuity combine in the Njakte knife. Its distinct curved blade and serrated edge is rust resistant and remains ultra-sharp even after extensive use thanks to a proprietary metal alloy that's a trade secret of the souli that manufacturers it. The intricately detailed handle gives it a distinctly Banu visual style and provides texture to ensure a great grip.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 198,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "banu_melee_01",
+    "itemName": "banu_melee_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1ead23f2-70df-4a7b-8c67-39d6d10ff7f5",
+    "name": "Pambada Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "banu_melee_01_blue01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Honed to a razor-fine edge, the Pambada knife has a wide range of applications. The serrated edge is great for cutting through soft and flexible materials like ropes or fabrics while the gut hook can be used to overcome materials with a tougher resistance. The sharpened angular point of the blade ensures the Pambada can still pierce, rounding out the weapon's versatile toolset. It is made with the same rust-resistant, ultra-sharp metal alloy found in other Banu knives and features an intricately detailed handle of distinctively Banu origin.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 198,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "banu_melee_01_blue01",
+    "itemName": "banu_melee_01_blue01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "a3d5ccf0-3ce1-49fc-aef5-e51ae4ca2c59",
+    "name": "Sawtooth \"Bloodstone\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_melee_01_red01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Don't end up on the wrong side of the Sawtooth combat knife. The blade embodies Kastak Arms' aggressive styling and was designed to stab, slice, or saw. It features a strong tip for piercing, a straight edge for slicing, and a unique serrated edge with microblades for when you really need to rip through something. The blade is also made with a special ceramic polymer coating that enhances its strength and overall wear resistance. For the special Bloodstone edition, a red color was added to the coating to make it even more visually distinct.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_melee_01_red01",
+    "itemName": "ksar_melee_01_red01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "10ff47bc-9384-4133-a916-e7297cb18711",
+    "name": "Sawtooth \"Sirocco\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_melee_01_brown01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Don't end up on the wrong side of the Sawtooth combat knife. The blade embodies Kastak Arms' aggressive styling and was designed to stab, slice, or saw. It features a strong tip for piercing, a straight edge for slicing, and a unique serrated edge with microblades for when you really need to rip through something. The blade is also made with a special ceramic polymer coating that enhances its strength and overall wear resistance. For the special Sirocco edition, a light brown color was added to the coating to make it even more visually distinct.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_melee_01_brown01",
+    "itemName": "ksar_melee_01_brown01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c9c7c287-cf9e-4eff-868a-44082bab9b61",
+    "name": "Sawtooth \"Squall\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_melee_01_blue01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Don't end up on the wrong side of the Sawtooth combat knife. The blade embodies Kastak Arms' aggressive styling and was designed to stab, slice, or saw. It features a strong tip for piercing, a straight edge for slicing, and a unique serrated edge with microblades for when you really need to rip through something. The blade is also made with a special ceramic polymer coating that enhances its strength and overall wear resistance. For the special Squall edition, a light blue color was added to the coating to make it even more visually distinct.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_melee_01_blue01",
+    "itemName": "ksar_melee_01_blue01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ceef3147-5315-4ba2-ae03-7b6b840af2ba",
+    "name": "Sawtooth \"Sunspike\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_melee_01_orange01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Don't end up on the wrong side of the Sawtooth combat knife. The blade embodies Kastak Arms' aggressive styling and was designed to stab, slice, or saw. It features a strong drop tip for piercing, a straight edge for slicing, and a unique serrated edge with microblades for when you really need to rip through something. The blade is also made with a special ceramic polymer coating that enhances its strength and overall wear resistance. For the special Sunspike edition, an orange handle and aged finish was added to make the blade more visually distinct.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_melee_01_orange01",
+    "itemName": "ksar_melee_01_orange01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "ea692f4b-0545-4f0b-8d4f-05f41fa1e876",
+    "name": "Sawtooth Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "ksar_melee_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Don't end up on the wrong side of the Sawtooth combat knife. The blade embodies Kastak Arms' aggressive styling and was designed to stab, slice, or saw. It features a strong tip for piercing, a straight edge for slicing, and a unique serrated edge with microblades for when you really need to rip through something. The blade is also made with a special ceramic polymer coating that enhances its strength and overall wear resistance.",
+    "manufacturer": {
+      "uuid": "709e8255-a0b1-4c5e-8b0e-28781be25984",
+      "code": "KSAR",
+      "name": "Kastak Arms"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "ksar_melee_01",
+    "itemName": "ksar_melee_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "31ef8e9c-1add-414a-87d0-07a38d923ac8",
+    "name": "Shiv",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_melee_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "A deadly, improvised knife made by an industrious prisoner by securing a sharpened piece of metal to an OxyPen with a bit of thin cord. Considered contraband within prison facilities.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "knife",
+      "Stash_Shank"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_melee_01",
+    "itemName": "none_melee_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "84d29f4f-36af-4343-b350-9b1954a07e15",
+    "name": "Sizi Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "banu_melee_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "With its trailing point tip, curved belly, and sturdy spine, the Sizi knife was crafted with meticulous attention to detail, balance, and usability. Featuring an intricate Banu design, additional chromium was added to the metal to ensure long-term resistance against corrosion.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 198,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "banu_melee_03",
+    "itemName": "banu_melee_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "66d9acb9-fea7-439f-a14c-e25e700df65f",
+    "name": "TBF-4 \"Balefire\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "rrs_melee_01_fallout01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "73a6ba90-8f53-423d-ad0b-96e81b7e18a5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Built for combat but ready for everyday use, the TBF-4 \"Balefire\" combat knife will get the job done. Built with an ultrastrong 1055 carbon steel blade, this tactical knife ends with a tanto point perfect for stabbing and penetrating hard surfaces while the serrated spine can be used to slice and shred. Beautifully balanced, the TBF-4 also features a grip with two finger grooves to ensure your hand stays in place during use. The special \"Balefire\" edition features a threatening red blade.",
+    "manufacturer": {
+      "uuid": "73a6ba90-8f53-423d-ad0b-96e81b7e18a5",
+      "code": "RRS",
+      "name": "Roussimoff Rehabilitation Systems"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "rrs_melee_01_fallout01",
+    "itemName": "rrs_melee_01_fallout01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "db9f62ba-509f-4e50-a0d6-293662c6f0eb",
+    "name": "TBF-4 \"Sunspike\" Combat Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "rrs_melee_01_orange01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "73a6ba90-8f53-423d-ad0b-96e81b7e18a5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Built for combat but ready for everyday use, the TBF-4 combat knife will get the job done. Built with an ultrastrong 1055 carbon steel blade, this tactical knife ends with a tanto point perfect for stabbing and penetrating hard surfaces while the serrated spine can be used to slice and shred. Beautifully balanced, the TBF-4 also features a grip with two finger grooves to ensure your hand stays in place during use. The special \"Sunspike\" edition features an orange grip and an aged finish.",
+    "manufacturer": {
+      "uuid": "73a6ba90-8f53-423d-ad0b-96e81b7e18a5",
+      "code": "RRS",
+      "name": "Roussimoff Rehabilitation Systems"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "rrs_melee_01_orange01",
+    "itemName": "rrs_melee_01_orange01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "b368883e-722d-4f11-a139-681612067aeb",
+    "name": "VCK-1 \"Carver\" Blade",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "vncl_melee_01_tint02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Renowned as Humanity's fiercest enemy, the weapons wielded by the Vanduul are some of the most feared in the universe. Taking inspiration from those brutal knives, the VCK-1 from UltiFlex features a split blade, ceremonial detailing, and has been finished with a unique patina that closely resembles the Vanduul's own bespoke alloys.\n\nThe Carver edition features polished metal blade with dark detailing.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "vncl_melee_01_tint02",
+    "itemName": "vncl_melee_01_tint02",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1133333b-84f7-43bb-a833-e2581bbdbe4c",
+    "name": "VCK-1 \"Maul\" Blade",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "vncl_melee_01_tint01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Renowned as Humanity's fiercest enemy, the weapons wielded by the Vanduul are some of the most feared in the universe. Taking inspiration from those brutal knives, the VCK-1 from UltiFlex features a split blade, ceremonial detailing, and has been finished with a unique patina that closely resembles the Vanduul's own bespoke alloys.\n\nThe Maul edition features dark metal and red detailing.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "vncl_melee_01_tint01",
+    "itemName": "vncl_melee_01_tint01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "23934f46-5787-4594-8215-4ffe019345a2",
+    "name": "VCK-1 \"Payback\" Blade",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "vncl_melee_01_store01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Renowned as Humanity's fiercest enemy, the weapons wielded by the Vanduul are some of the most feared in the universe. Taking inspiration from those brutal knives, the VCK-1 from UltiFlex features a split blade, ceremonial detailing, and has been finished with a unique patina that closely resembles the Vanduul's own bespoke alloys.\n\nThe Payback edition features red 'X' markings.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "vncl_melee_01_store01",
+    "itemName": "vncl_melee_01_store01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "dc9d5f24-013f-4925-b06d-4a4102956e69",
+    "name": "VCK-1 Blade",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "vncl_melee_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "Renowned as Humanity's fiercest enemy, the weapons wielded by the Vanduul are some of the most feared in the universe. Taking inspiration from those brutal knives, the VCK-1 from UltiFlex features a split blade, ceremonial detailing, and has been finished with a unique patina that closely resembles the Vanduul's own bespoke alloys.",
+    "manufacturer": {
+      "uuid": "da264d7b-755b-48a2-9580-4adc17ff7ad5",
+      "code": "UTFL",
+      "name": "UltiFlex"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 230,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "vncl_melee_01",
+    "itemName": "vncl_melee_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "d7deee4a-2835-4d44-bfd5-132a0a46181f",
+    "name": "Zogo Knife",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "banu_melee_01_green01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Knife",
+    "classification": "FPS.Weapon.Knife",
+    "description": "The Zogo knife is prized among many soulis for its versatility and cutting edge. The strong tip and wide belly of the blade make the Zogo knife particularly durable, a crucial feature in survival situations in which this blade excels. The proprietary metal alloy used in the knife's design is also rust-resistant and remains ultra-sharp even after extensive use while the intricately detailed handle gives it a distinctly Banu style and provides texture to ensure a tight grip.",
+    "manufacturer": {
+      "uuid": "2b5ba252-e826-4356-ac0d-8d88007ea386",
+      "code": "BANU",
+      "name": "Banu"
+    },
+    "tags": [
+      "knife"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0002,
+        "SCUConverted": 198,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "banu_melee_01_green01",
+    "itemName": "banu_melee_01_green01",
+    "size": 1,
+    "grade": 1
+  }
+]

@@ -1,0 +1,547 @@
+[
+  {
+    "uuid": "730df6fb-1f22-4786-b71a-d9a7cadce8a7",
+    "name": "Decryption Key",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "rclmr_consumable_hackingchip_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "rclmr_consumable_hackingchip_01",
+    "itemName": "rclmr_consumable_hackingchip_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "95c07bf7-7901-4b70-89d5-c5d383eb229c",
+    "name": "FUNT",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_hackingchip_01_debug.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "This powerful cryptokey is considered to be one of the highest caliber hacking tools available. Long rumored to have been originally designed for Advocacy use, these difficult to acquire devices have only recently been making its way into the hands of criminals. Most who have used them say they are worth the effort to acquire. With the cryptokey's official Advocacy designation unknown, the name FUNT is a shortening of the device's common descriptor - 'fast and untraceable.'",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_hackingchip_01_debug",
+    "itemName": "none_consumable_hackingchip_01_debug",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "dd788dd5-a2da-494d-a7de-b60a768f06e2",
+    "name": "FUNT",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_hackingchip_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "This powerful cryptokey is considered to be one of the highest caliber hacking tools available. Long rumored to have been originally designed for Advocacy use, these difficult to acquire devices have only recently been making its way into the hands of criminals. Most who have used them say they are worth the effort to acquire. With the cryptokey's official Advocacy designation unknown, the name FUNT is a shortening of the device's common descriptor - 'fast and untraceable.'",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_hackingchip_01",
+    "itemName": "none_consumable_hackingchip_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "1bdf2214-6e54-44f7-87bd-eef795513078",
+    "name": "Re-Authorizer",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "loco_consumable_hackingchip_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "Released by Lortell Computing as a way to gain access to a system with a lost or forgotten password, the slow but reliable Re-Authorizer cryptokey is considered an affordable option for people who want to attempt to repair their system themselves.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "loco_consumable_hackingchip_01",
+    "itemName": "loco_consumable_hackingchip_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "c4581d0e-20fe-47fd-ab9d-df22f17df9f5",
+    "name": "Ripper",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_hackingchip_03.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "A modified version of the Tigersclaw cryptokey, the Ripper earned its name for being able to \"rip systems apart.' Incredibly fast, what it gains in speed, it also gains in instability as the extra draws on the processor results in greater error frequency.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_hackingchip_03",
+    "itemName": "none_consumable_hackingchip_03",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "3b1d33fb-aaca-4056-a28f-74da168e4070",
+    "name": "Tigersclaw",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "bltr_consumable_hackingchip_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "A standard tool in many IT and CompSec kits, Blue Triangle's Tigersclaw is considered a go-to cryptokey for good reason. With decent speed and reliability, in the hands of a trained operator it can be used to gain admin-level repair privileges to most systems.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "HackingChip"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "bltr_consumable_hackingchip_01",
+    "itemName": "bltr_consumable_hackingchip_01",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "5a2f8d9f-e1f8-4048-8eb5-8f479ca31fc2",
+    "name": "Walesko",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_hackingchip_05.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "Instructions for how to build this simple cryptokey were first published publicly in 2887 by political activist Aris Walesko who had hoped that it would lead to greater governmental transparency. Though not up to the standards of most modern security protocols, this slow and unreliable device it is still in use today owing to its ease of construction and wide availability from numerous small manufacturers.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_hackingchip_05",
+    "itemName": "none_consumable_hackingchip_05",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "61940830-d583-4584-9e15-e2e01a746a5a",
+    "name": "Walesko",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_accesschip_level_1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "Instructions for how to build this simple cryptokey were first published publicly in 2887 by political activist Aris Walesko who had hoped that it would lead to greater governmental transparency. Though not up to the standards of most modern security protocols, this slow and unreliable device it is still in use today owing to its ease of construction and wide availability from numerous small manufacturers.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_accesschip_level_1",
+    "itemName": "none_consumable_accesschip_level_1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "6b1beae0-5c39-478f-9d26-dd2139baf4db",
+    "name": "Walesko",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_accesschip_ghost_level_2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "Instructions for how to build this simple cryptokey were first published publicly in 2887 by political activist Aris Walesko who had hoped that it would lead to greater governmental transparency. Though not up to the standards of most modern security protocols, this slow and unreliable device it is still in use today owing to its ease of construction and wide availability from numerous small manufacturers.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_accesschip_ghost_level_2",
+    "itemName": "none_consumable_accesschip_ghost_level_2",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "8c632754-3e85-42bd-b393-b072c6410808",
+    "name": "Walesko",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_hackingchip_04.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "Instructions for how to build this simple cryptokey were first published publicly in 2887 by political activist Aris Walesko who had hoped that it would lead to greater governmental transparency. Though not up to the standards of most modern security protocols, this slow and unreliable device it is still in use today owing to its ease of construction and wide availability from numerous small manufacturers.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_hackingchip_04",
+    "itemName": "none_consumable_hackingchip_04",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "9b71ffec-2bc6-4d48-bc13-a03f233312de",
+    "name": "Walesko",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_accesschip_ghost_level_3.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "Instructions for how to build this simple cryptokey were first published publicly in 2887 by political activist Aris Walesko who had hoped that it would lead to greater governmental transparency. Though not up to the standards of most modern security protocols, this slow and unreliable device it is still in use today owing to its ease of construction and wide availability from numerous small manufacturers.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_accesschip_ghost_level_3",
+    "itemName": "none_consumable_accesschip_ghost_level_3",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "cb19fec5-5fd6-4e8f-ade6-55ace68b7e69",
+    "name": "Walesko",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_accesschip_ghost_level_1.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "Instructions for how to build this simple cryptokey were first published publicly in 2887 by political activist Aris Walesko who had hoped that it would lead to greater governmental transparency. Though not up to the standards of most modern security protocols, this slow and unreliable device it is still in use today owing to its ease of construction and wide availability from numerous small manufacturers.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_accesschip_ghost_level_1",
+    "itemName": "none_consumable_accesschip_ghost_level_1",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f3f3f5b2-c8d2-43bd-ad68-6871ad3b2a6b",
+    "name": "Walesko",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_consumable_accesschip_level_2.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "Instructions for how to build this simple cryptokey were first published publicly in 2887 by political activist Aris Walesko who had hoped that it would lead to greater governmental transparency. Though not up to the standards of most modern security protocols, this slow and unreliable device it is still in use today owing to its ease of construction and wide availability from numerous small manufacturers.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_consumable_accesschip_level_2",
+    "itemName": "none_consumable_accesschip_level_2",
+    "size": 1,
+    "grade": 1
+  },
+  {
+    "uuid": "f6912bc9-83d8-4424-8579-367f1b2856e3",
+    "name": "icePick",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "mite_consumable_hackingchip_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ],
+    "type": "FPS_Consumable",
+    "subType": "Hacking",
+    "classification": "FPS.Consumable.Hacking",
+    "description": "Initially made to allow microTech customer support technicians to access and diagnose security-locked systems, the icePick cryptokey was named by the team for its ability to \"quickly break through frozen code-blocks.\" Today, the powerful enterprise-level cryptokey has become available for direct purchase, allowing users and private IT professionals to problem solve issues themselves when they cannot be serviced by microTech technician.",
+    "manufacturer": {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "code": "UNKN",
+      "name": "Unknown Manufacturer"
+    },
+    "tags": [
+      "MissionQuestItem"
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.0001,
+        "SCUConverted": 140,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "mite_consumable_hackingchip_01",
+    "itemName": "mite_consumable_hackingchip_01",
+    "size": 1,
+    "grade": 1
+  }
+]

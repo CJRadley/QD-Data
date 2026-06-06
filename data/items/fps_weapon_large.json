@@ -1,0 +1,640 @@
+[
+  {
+    "uuid": "577b8e82-5302-495b-b704-a78d11b7e77b",
+    "name": "Animus \"Quite Useful\" Missile Launcher",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_special_ballistic_02_mat01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Lift the Animus onto your shoulder and level the opposition on the battlefield. This missile launcher from Apocalypse Arms features a rotating barrel that quickly fires three missiles, making it the perfect weapon to obliterate ground forces or damage vehicles and small ships. When you need to sow destruction to save yourself, you can trust Apocalypse Arms to deliver. One of the many items Wikelo has acquired in his travels, the 'Quite Useful' edition is a must have for any serious collector.",
+    "manufacturer": {
+      "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e",
+      "code": "APAR",
+      "name": "Apocalypse Arms"
+    },
+    "tags": [
+      "shouldered",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "missile_attach_01",
+        "displayName": "@Missile 1",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "missile_attach_02",
+        "displayName": "@Missile 2",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "missile_attach_03",
+        "displayName": "@Missile 3",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_special_ballistic_02_mat01",
+    "itemName": "apar_special_ballistic_02_mat01",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "3666c8ac-d552-4006-8c47-7e8f773b11a4",
+    "name": "Animus Missile Launcher",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_special_ballistic_02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Lift the Animus onto your shoulder and level the opposition on the battlefield. This missile launcher from Apocalypse Arms features a rotating barrel that quickly fires three missiles, making it the perfect weapon to obliterate ground forces or damage vehicles and small ships. When you need to sow destruction to save yourself, you can trust Apocalypse Arms to deliver.",
+    "manufacturer": {
+      "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e",
+      "code": "APAR",
+      "name": "Apocalypse Arms"
+    },
+    "tags": [
+      "shouldered",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      },
+      {
+        "name": "missile_attach_01",
+        "displayName": "@Missile 1",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "missile_attach_02",
+        "displayName": "@Missile 2",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      },
+      {
+        "name": "missile_attach_03",
+        "displayName": "@Missile 3",
+        "size": 1,
+        "minSize": 0,
+        "maxSize": 1,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_special_ballistic_02",
+    "itemName": "apar_special_ballistic_02",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "90dc57a7-7377-4956-9d25-152a6c59d873",
+    "name": "Boomtube \"Clanguard\" Rocket Launcher",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_special_ballistic_01_collector01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Who's got time to aim? Once you got enough room to clear the arming distance, just point the Boomtube launcher at whatever you don't like, squeeze the trigger, and watch the triple-grenade rocket thingy take care of the rest. Sometimes simple is best.\n\nThe Clanguard version has been modified with Vanduul materials and alien artifacts.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "shouldered",
+      "none_special_ballistic_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_special_ballistic_01_collector01",
+    "itemName": "none_special_ballistic_01_collector01",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "90dad4d1-76a8-4acf-9ef3-c843e396ed36",
+    "name": "Boomtube \"Mean Green\" Rocket Launcher",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_special_ballistic_01_tint02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Who's got time to aim? Once you got enough room to clear the arming distance, just point the Boomtube launcher at whatever you don't like, squeeze the trigger, and watch the triple-grenade rocket thingy take care of the rest. Sometimes simple is best.\n\nThe Mean Green version features a green tint.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "shouldered",
+      "none_special_ballistic_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_special_ballistic_01_tint02",
+    "itemName": "none_special_ballistic_01_tint02",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "f644aa8e-7025-4411-be18-154a40d59993",
+    "name": "Boomtube \"Ruby\" Rocket Launcher",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_special_ballistic_01_tint01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Who's got time to aim? Once you got enough room to clear the arming distance, just point the Boomtube launcher at whatever you don't like, squeeze the trigger, and watch the triple-grenade rocket thingy take care of the rest. Sometimes simple is best.\n\nThis Ruby variant features a red tint.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "shouldered",
+      "none_special_ballistic_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_special_ballistic_01_tint01",
+    "itemName": "none_special_ballistic_01_tint01",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "70f30988-ff59-4c12-93b4-449b887ac7ca",
+    "name": "Boomtube Rocket Launcher",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "none_special_ballistic_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Who's got time to aim? Once you got enough room to clear the arming distance, just point the Boomtube launcher at whatever you don't like, squeeze the trigger, and watch the triple-grenade rocket thingy take care of the rest. Sometimes simple is best.",
+    "manufacturer": {
+      "uuid": "587a3cae-5e66-4f22-b0fc-1a47d41cafef",
+      "code": "UNKN",
+      "name": "Unknown"
+    },
+    "tags": [
+      "shouldered",
+      "none_special_ballistic_01"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "none_special_ballistic_01",
+    "itemName": "none_special_ballistic_01",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "35e6ac2c-6734-47d7-bc9a-b7e5084dc48e",
+    "name": "Scourge \"Desert Shadow\" Railgun",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_special_ballistic_01_tan01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Equally devastating to larger threats and hostile vehicles, this shoulder mounted railgun from Apocalypse Arms uses electromagnets to deliver its payload accurately over great distances, making it the Scourge of land, air and space.",
+    "manufacturer": {
+      "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e",
+      "code": "APAR",
+      "name": "Apocalypse Arms"
+    },
+    "tags": [
+      "shouldered",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_special_ballistic_01_tan01",
+    "itemName": "apar_special_ballistic_01_tan01",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "517834f4-9343-4aaa-907c-6d911d221936",
+    "name": "Scourge \"Nightstalker\" Railgun",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_special_ballistic_01_black02.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Equally devastating to larger threats and hostile vehicles, this shoulder mounted railgun from Apocalypse Arms uses electromagnets to deliver its payload accurately over great distances, making it the Scourge of land, air and space.",
+    "manufacturer": {
+      "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e",
+      "code": "APAR",
+      "name": "Apocalypse Arms"
+    },
+    "tags": [
+      "shouldered",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_special_ballistic_01_black02",
+    "itemName": "apar_special_ballistic_01_black02",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "26ae7732-1594-476a-a6e7-84f694deba34",
+    "name": "Scourge \"Quite Useful\" Railgun",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_special_ballistic_01_mat01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Equally devastating to larger threats and hostile vehicles, this shoulder mounted railgun from Apocalypse Arms uses electromagnets to deliver its payload accurately over great distances, making it the Scourge of land, air and space. One of the many items Wikelo has acquired in his travels, the 'Quite Useful' edition is a must have for any serious collector.",
+    "manufacturer": {
+      "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e",
+      "code": "APAR",
+      "name": "Apocalypse Arms"
+    },
+    "tags": [
+      "shouldered",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_special_ballistic_01_mat01",
+    "itemName": "apar_special_ballistic_01_mat01",
+    "size": 5,
+    "grade": 1
+  },
+  {
+    "uuid": "699db405-4ca1-4993-ba58-a9f90001ae6b",
+    "name": "Scourge Railgun",
+    "sourceKind": "fps-items.json",
+    "sourcePath": "fps-items.json",
+    "sources": [
+      "fps-items.json",
+      "apar_special_ballistic_01.json"
+    ],
+    "references": [
+      {
+        "kind": "manufacturer",
+        "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e"
+      }
+    ],
+    "type": "WeaponPersonal",
+    "subType": "Large",
+    "classification": "FPS.Weapon.Large",
+    "description": "Equally devastating to larger threats and hostile vehicles, this shoulder mounted railgun from Apocalypse Arms uses electromagnets to deliver its payload accurately over great distances, making it the Scourge of land, air and space.",
+    "manufacturer": {
+      "uuid": "77f7999a-b23b-4812-94c2-09b5e15e1b0e",
+      "code": "APAR",
+      "name": "Apocalypse Arms"
+    },
+    "tags": [
+      "shouldered",
+      "SM_RestrictedWep"
+    ],
+    "ports": [
+      {
+        "name": "magazine_attach",
+        "displayName": "@LOC_EMPTY",
+        "size": 1,
+        "minSize": 1,
+        "maxSize": 1,
+        "position": "magazine_well",
+        "uneditable": false
+      },
+      {
+        "name": "item_grab",
+        "displayName": "@LOC_EMPTY",
+        "size": 0,
+        "minSize": 0,
+        "maxSize": 0,
+        "uneditable": false
+      }
+    ],
+    "inventory": {
+      "volume": {
+        "SCU": 0.035,
+        "SCUConverted": 35000,
+        "Unit": "\u00b5SCU"
+      }
+    },
+    "className": "apar_special_ballistic_01",
+    "itemName": "apar_special_ballistic_01",
+    "size": 5,
+    "grade": 1
+  }
+]
